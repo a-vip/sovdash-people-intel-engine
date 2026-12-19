@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:30:51.402Z",
+  "updatedAt": "2026-12-19T14:25:25.847Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
   "confirmedCount": 32,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T21:55:53.000Z",
       "reportedAt": "2026-12-18T21:55:53.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.509Z"
+      "verifiedAt": "2026-12-19T14:25:19.815Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.536Z"
+      "verifiedAt": "2026-12-19T14:25:19.850Z"
     },
     {
       "id": "vip-fr",
@@ -93,10 +93,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGpzQ1M1Zzc3MTlhbVRlV3lpSHJSR1Mzdk1iaGhzVzNGR1JScFFVZS1xeHR1V3Y5M0JheW5aeVdRUFo0MFhwZXFqUlhuV0FsYWI5MjJoSzhhbktBN0RQc1RIcWNqVHZNQThEV0Z3Z1d0Q3Fud2dTVHJJeGFTLVZLQkwydWR1X2hGNy1BRFc3cw?oc=5",
       "headline": "Zelensky meets with Macron in Paris after G20 summit",
       "evidenceSummary": "The Kyiv Independent report (16 Dec): Zelensky meets with Macron in Paris after G20 summit.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.537Z"
+      "verifiedAt": "2026-12-19T14:25:19.852Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.539Z"
+      "verifiedAt": "2026-12-19T14:25:19.855Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.541Z"
+      "verifiedAt": "2026-12-19T14:25:19.857Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T15:07:55.000Z",
       "reportedAt": "2026-12-17T15:07:55.000Z",
-      "verifiedAt": "2026-12-19T05:30:45.544Z"
+      "verifiedAt": "2026-12-19T14:25:19.860Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.324Z"
+      "verifiedAt": "2026-12-19T14:25:20.828Z"
     },
     {
       "id": "vip-ru",
@@ -241,17 +241,17 @@
       "locationMode": "verified_in_capital",
       "lat": 55.752,
       "lon": 37.6175,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: The Kremlin).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: The Kremlin).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Президент России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLQTcxQzhub0ZrRlQ4MEJ2NGpfSEhHc1E1cGRvRUhsbVNCcjVwWlVJcmZhbHhGVDk0d3J3amZrS1ltRTFtckFMdm1HODdaTzR2SW5rQnppWkR0MUxsYi01QzdOdw?oc=5",
-      "headline": "Vladimir Putin had a telephone conversation with Georgy Kamanin",
-      "evidenceSummary": "Президент России release (16 Dec): Vladimir Putin had a telephone conversation with Georgy Kamanin.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wc1Y0YVloRVdvdnMxWGQxTy1rQjJRVnpDeHJWSG5ra3RJZWtPelVsdE96LU1zTzZoWlNQalNyQmc3eUEzUGlDbmhvY0YtelpOandxdTFOOGZZZw?oc=5",
+      "headline": "On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS Heads of State and a meeting of the Supreme Eurasian Economic Council in St Petersburg",
+      "evidenceSummary": "Президент России release (19 Dec): On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS Heads of State and a meeting of the Supreme Eurasian Economic Council in St Petersburg.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T14:34:11.000Z",
-      "reportedAt": "2026-12-16T14:34:11.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.345Z"
+      "confirmedAt": "2026-12-19T05:22:16.000Z",
+      "reportedAt": "2026-12-19T05:22:16.000Z",
+      "verifiedAt": "2026-12-19T14:25:20.846Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.350Z"
+      "verifiedAt": "2026-12-19T14:25:20.855Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T13:28:12.000Z",
       "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.357Z"
+      "verifiedAt": "2026-12-19T14:25:20.866Z"
     },
     {
       "id": "vip-jp",
@@ -341,10 +341,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWJyRVd0ZEtoZnNUV2dZSkRCZnN6RVZYdGc4QTc0Vk95ZVhzUGVHc3FvYkVPWGxnVjYxRzFHd3I0dk5LdHFhbzlmWTR4YUw2VXM3b2NDUlRyd1lIM01aYmdiYUNUOTJuTWd0UkFKalZjVFQxLTBUMllkeTA0S0dqaXpxRFUzUzcy?oc=5",
       "headline": "South Korea’s Lee meets with Takaichi at G20 summit in Miami",
       "evidenceSummary": "The Japan Times report (16 Dec): South Korea’s Lee meets with Takaichi at G20 summit in Miami.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.360Z"
+      "verifiedAt": "2026-12-19T14:25:20.874Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:46.369Z",
-      "verifiedAt": "2026-12-19T05:30:46.369Z"
+      "reportedAt": "2026-12-19T14:25:20.882Z",
+      "verifiedAt": "2026-12-19T14:25:20.882Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.845Z"
+      "verifiedAt": "2026-12-19T14:25:21.350Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.900Z"
+      "verifiedAt": "2026-12-19T14:25:21.360Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-12T15:34:00.000Z",
       "reportedAt": "2026-12-12T15:34:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.924Z"
+      "verifiedAt": "2026-12-19T14:25:21.397Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T08:00:00.000Z",
       "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.932Z"
+      "verifiedAt": "2026-12-19T14:25:21.400Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.939Z"
+      "verifiedAt": "2026-12-19T14:25:21.419Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:38:09.000Z",
       "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-19T05:30:46.945Z"
+      "verifiedAt": "2026-12-19T14:25:21.432Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.377Z"
+      "verifiedAt": "2026-12-19T14:25:21.882Z"
     },
     {
       "id": "vip-tr",
@@ -616,14 +616,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 14 December (base: Presidential Complex (Beştepe)).",
       "nextScheduledText": "Next: Reported schedule (17 December) — Erdoğan set to visit İzmir, announce investment plans",
       "sourceType": "News",
-      "sourceName": "Hürriyet Daily News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNWItbHdzbkJGT040c2ZVMUhhcC1qYW1Uc2FIa3czRGt1Q1dKLVFTbUFfN2dpdjBkbE85RkdQTTRvNmloNnNOWFFVdXRzUWtQLXE1Tndac0N5ZVpuU1lvV3lZM0c5YVNfU0U0Sjc4NmdST2w0aDZKRU5tb3hFTFFZY0NDMGZJTW1LWmx4cEpReHNUOE94SDhJbDQ4c2dxMFFMdnIydg?oc=5",
-      "headline": "Erdoğan urges EU over ‘Made in Europe’ row",
-      "evidenceSummary": "Hürriyet Daily News report (14 Dec): Erdoğan urges EU over ‘Made in Europe’ row.",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG10VGc0cTduRlU3YkcxVHMzbVVGWmpiU0xRZUpGb2s5ZXhCSGRRT1BGcGRuaFFXRk40V1VzYjR1WDFuQ1VsSE5XQ3RkcjVOeTB1OXlGaEc5SXdwbmdaQzFWZUp2QTNzM2NoQlNObVI5TWRjbFZEMG5ZY09HdzJfai10eVQ0bGdtMERqdWFVRXlsck5nSWVJMmFWMkxta2c4eFU3ODVUNXlmRFg4WmEwS3V3VEtjSHYw0gG-AUFVX3lxTFA3VURLRmlxeWx3TGxHOHcyQm9FTTl2c3U3R2JtZUNPY0N1WnZmaXZwQkZvWEVwV1IyRWxpSng0WDFuNnFaWTdaV0ZUTkUwSFg4bEgxUjlkdE83dXdYcXF4WDRUY1BSeHJNRU5ybm5kZ1A1MGFKNXlyVEFFUF9heE9jQnpTRzFQRTFTcy0yeGVZOGJPWENHUDhxVjV0bUR4NFlVamRHV0gzNk1BZjZfVlNyU09uNkY1V01ldzZ1RXc?oc=5",
+      "headline": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
+      "evidenceSummary": "The Hill report (14 Dec): Trump meets with Erdoğan, Lâm, Modi on sidelines of G20.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-14T16:52:00.000Z",
-      "reportedAt": "2026-12-14T16:52:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.385Z"
+      "confirmedAt": "2026-12-14T18:51:00.000Z",
+      "reportedAt": "2026-12-14T18:51:00.000Z",
+      "verifiedAt": "2026-12-19T14:25:21.883Z"
     },
     {
       "id": "vip-br",
@@ -647,14 +647,14 @@
       "lastSeenText": "Last seen in talks in Beijing, China on 16 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "中华人民共和国驻美利坚合众国大使馆",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZY3U3TndkZzNPQnNxWlFNYTZrb3I3eU5Vd2pnNVNGTWpGanRrZGxzMHV3c1Z6MkR4TUN6ckhYZHZSRnV1X3B2cmN3Vk5KOGZzZGNMNmNKWGljR3h5SXZYdEJkeFU5bnJTdDZ3SUV4Q3Zwd1RMT3F5ODZR?oc=5",
+      "sourceName": "中华人民共和国外交部",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQ1hUSVRuMk1ZdkpNb2NZcWx6MHY4TEY5R21RWklsUWRJSW44UW9jTTJDZWR4aXlySTl0eEF6VGItX3RnZHEyc2RYWk9NTkxWS19BSjZkdjZic0pHN3RqcUdsVjFGcjdIRWpURmNBOGNLWk9rVHc?oc=5",
       "headline": "Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva",
-      "evidenceSummary": "中华人民共和国驻美利坚合众国大使馆 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
+      "evidenceSummary": "中华人民共和国外交部 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T02:45:00.000Z",
-      "reportedAt": "2026-12-16T02:45:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.392Z"
+      "confirmedAt": "2026-12-16T02:56:00.000Z",
+      "reportedAt": "2026-12-16T02:56:00.000Z",
+      "verifiedAt": "2026-12-19T14:25:21.883Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-13T18:56:47.000Z",
       "reportedAt": "2026-12-13T18:56:47.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.405Z"
+      "verifiedAt": "2026-12-19T14:25:21.912Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.472Z"
+      "verifiedAt": "2026-12-19T14:25:21.917Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:47.485Z",
-      "verifiedAt": "2026-12-19T05:30:47.485Z"
+      "reportedAt": "2026-12-19T14:25:21.981Z",
+      "verifiedAt": "2026-12-19T14:25:21.981Z"
     },
     {
       "id": "vip-co",
@@ -778,7 +778,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T10:08:40.000Z",
       "reportedAt": "2026-12-15T10:08:40.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.805Z"
+      "verifiedAt": "2026-12-19T14:25:22.349Z"
     },
     {
       "id": "vip-za",
@@ -799,17 +799,17 @@
       "locationMode": "verified_in_capital",
       "lat": -25.7402,
       "lon": 28.212,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Union Buildings).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: Union Buildings).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "The Presidency",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGFKRGNaNktzQkRpQTM2bWVVM2pDb2Ytbl9aVUFIbDR4em1tRFA4Mk5Mc2JEMzJSdV9mRFgxWGIzUjZrNHl4eU1qYUpuU0tHU2xnckVzNFVqSE1ZaTBMOTBkcDVWVG5pX25WR0lJRVA1NjZwNThhR1hjVno2R3ZER1dJQUg0ZzNNVkFqOFp1cXd1bDRRWG1qSFZtUnVreDRfOFE0WnhpSTBxdUE?oc=5",
-      "headline": "PRESS STATEMENTS BY PRESIDENT CYRIL RAMAPHOSA",
-      "evidenceSummary": "The Presidency release (18 Dec): PRESS STATEMENTS BY PRESIDENT CYRIL RAMAPHOSA.",
+      "sourceName": "South African Government",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3YycE12VlE3YWNOUHVWNlphZEhURElmYWc4M20wcDRZeHk4ZV81Ylg5TEdDQ2h2VVlHTm94cVFUXzdkeXFtZW93cV9tSzJvRS1BR2x1cHlFRUhadXlncjB1NnFqMUNGMXlZRFg2NmJDcHRRN1BJU2RVblNpeWNMdHRTMl9LcDBqN0Q3Tm56XzRCbWoyOUpvWUk0a1p2VGI0N19XYlNTVWxWdW01ZjJDQU9zU2pVbU0?oc=5",
+      "headline": "President Cyril Ramaphosa expresses condolences on the passing of the Most Rev. Makhulu.",
+      "evidenceSummary": "South African Government release (19 Dec): President Cyril Ramaphosa expresses condolences on the passing of the Most Rev. Makhulu..",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T11:26:49.000Z",
-      "reportedAt": "2026-12-18T11:26:49.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.833Z"
+      "confirmedAt": "2026-12-19T12:00:00.000Z",
+      "reportedAt": "2026-12-19T12:00:00.000Z",
+      "verifiedAt": "2026-12-19T14:25:22.372Z"
     },
     {
       "id": "vip-ng",
@@ -830,17 +830,17 @@
       "locationMode": "verified_in_capital",
       "lat": 9.0579,
       "lon": 7.4951,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Aso Rock Presidential Villa).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: Aso Rock Presidential Villa).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "The State House, Abuja",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcV9KbzV6cHJWcXlUQU1tMzRYTVdpaHZudVhJQXlGZk16QVRqbTJZMHlfcEpQY3VyZW1iLTBYUE5WUVdWdGtYUHp3M2dGZ2VSMjFNRmFrUk8wLVZqLTZnSWMzUzg0aTZYbUJCenlIeGVad1hMRG4xRVd6STVWWHl5NmswSWhodXBtV1dkcEhvS3NWbDI5QkdOMXpEejFCTU5iUFA5Rjg3aXBMUkdkNmFjUw?oc=5",
-      "headline": "PRESIDENT TINUBU HAILS OVIE OF UVWIE KINGDOM, DR EMMANUEL SIDESO, ON HIS 83RD BIRTHDAY",
-      "evidenceSummary": "The State House, Abuja release (18 Dec): PRESIDENT TINUBU HAILS OVIE OF UVWIE KINGDOM, DR EMMANUEL SIDESO, ON HIS 83RD BIRTHDAY.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUEp1cFVnc1BLaHBKa0xMWWJxQ3Z4VkdrdmNFY3ZzRFU3MWZfcms5WFpXdG5zRjJtM1o4UzZ5R2g2bE5aNHhTWnZFRC1uXzJyUFVkVnM0M1dLZVUzcTV2YnN6Z2Rsam5BdmpDWGRiNXlUcDdPUHEzSlRJTC1yT0tzS3VrOHpYdEdPZVpuOFFNUmQ?oc=5",
+      "headline": "INCLEMENT WEATHER FORCES PRESIDENT TINUBU TO ABORT KANO TRIP",
+      "evidenceSummary": "The State House, Abuja release (19 Dec): INCLEMENT WEATHER FORCES PRESIDENT TINUBU TO ABORT KANO TRIP.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T17:08:58.000Z",
-      "reportedAt": "2026-12-18T17:08:58.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.850Z"
+      "confirmedAt": "2026-12-19T10:43:27.000Z",
+      "reportedAt": "2026-12-19T10:43:27.000Z",
+      "verifiedAt": "2026-12-19T14:25:22.383Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T07:52:00.000Z",
       "reportedAt": "2026-12-17T07:52:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.852Z"
+      "verifiedAt": "2026-12-19T14:25:22.416Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.930Z"
+      "verifiedAt": "2026-12-19T14:25:22.422Z"
     },
     {
       "id": "vip-et",
@@ -926,14 +926,14 @@
       "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Office of the Prime Minister).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "Digital Ethiopia 2030",
+      "sourceName": "pmo.gov.et",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XT1NBZzNMU0JsNDhla1lrdkpkTS1mVmd2Ty12SVJjVHAtTzd6dHVSd0VtZ3ZzVW9zanhNSmZ1cDVYRVk1VUVvZEZlMDZ0MUF5dFpON0pXSEdlUnBtTnZjN0VmN3duenduWWJMeGFCOHJ6cnVYVmc?oc=5",
       "headline": "Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi",
-      "evidenceSummary": "Digital Ethiopia 2030 release (16 Dec): Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi.",
+      "evidenceSummary": "pmo.gov.et release (16 Dec): Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi.",
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-19T05:30:47.992Z"
+      "verifiedAt": "2026-12-19T14:25:22.435Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-19T05:30:48.323Z"
+      "verifiedAt": "2026-12-19T14:25:22.820Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:48.335Z",
-      "verifiedAt": "2026-12-19T05:30:48.335Z"
+      "reportedAt": "2026-12-19T14:25:22.867Z",
+      "verifiedAt": "2026-12-19T14:25:22.867Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:48.344Z",
-      "verifiedAt": "2026-12-19T05:30:48.344Z"
+      "reportedAt": "2026-12-19T14:25:22.886Z",
+      "verifiedAt": "2026-12-19T14:25:22.886Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:48.389Z",
-      "verifiedAt": "2026-12-19T05:30:48.389Z"
+      "reportedAt": "2026-12-19T14:25:22.910Z",
+      "verifiedAt": "2026-12-19T14:25:22.910Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-19T05:30:48.410Z"
+      "verifiedAt": "2026-12-19T14:25:22.956Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:48.536Z",
-      "verifiedAt": "2026-12-19T05:30:48.536Z"
+      "reportedAt": "2026-12-19T14:25:23.018Z",
+      "verifiedAt": "2026-12-19T14:25:23.018Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:48.724Z"
+      "verifiedAt": "2026-12-19T14:25:23.290Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:48.838Z",
-      "verifiedAt": "2026-12-19T05:30:48.838Z"
+      "reportedAt": "2026-12-19T14:25:23.357Z",
+      "verifiedAt": "2026-12-19T14:25:23.357Z"
     },
     {
       "id": "vip-bd",
@@ -1212,7 +1212,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:29:46.000Z",
       "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-19T05:30:48.845Z"
+      "verifiedAt": "2026-12-19T14:25:23.413Z"
     }
   ]
 }

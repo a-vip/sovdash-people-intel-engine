@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:30:51.402Z",
+  "updatedAt": "2026-12-19T14:25:25.847Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 14,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T12:36:22.000Z",
       "reportedAt": "2026-12-17T12:36:22.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.388Z"
+      "verifiedAt": "2026-12-19T14:25:23.896Z"
     },
     {
       "id": "tech-amodei",
@@ -55,17 +55,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.7905,
       "lon": -122.4005,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Anthropic HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Anthropic HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Axios",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
-      "headline": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
-      "evidenceSummary": "Axios report (15 Dec): Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-15T14:00:55.000Z",
-      "reportedAt": "2026-12-15T14:00:55.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.388Z"
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5",
+      "headline": "Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever",
+      "evidenceSummary": "Business Insider report (18 Dec): Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-18T10:09:00.000Z",
+      "reportedAt": "2026-12-18T10:09:00.000Z",
+      "verifiedAt": "2026-12-19T14:25:23.897Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T06:51:16.000Z",
       "reportedAt": "2026-12-17T06:51:16.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.389Z"
+      "verifiedAt": "2026-12-19T14:25:23.897Z"
     },
     {
       "id": "tech-musk",
@@ -120,14 +120,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
-      "headline": "Elon Musk says SpaceX and he will donate incremental shares monthly",
-      "evidenceSummary": "Reuters report (18 Dec): Elon Musk says SpaceX and he will donate incremental shares monthly.",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1h6VDRvVk82R1duS1VFcWYtNHk4eTFRVFdGM3BOaWIyUUZ3bm4xa3dpcUpFMGVrdzUxbGxsMkU3dnJTOXJmWjZ0TUtjU0paZGN4V2VjM2UxT2FRQXVwR1FtcnRibVI4Zk5sMHRmbnYzem9iejBQRmNvcnp2dkVDak85MTdoc2tzS3B0SDRGZFZwazlJ?oc=5",
+      "headline": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+      "evidenceSummary": "Yahoo Finance report (18 Dec): Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T02:38:00.000Z",
-      "reportedAt": "2026-12-18T02:38:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.389Z"
+      "confirmedAt": "2026-12-18T16:00:08.000Z",
+      "reportedAt": "2026-12-18T16:00:08.000Z",
+      "verifiedAt": "2026-12-19T14:25:23.897Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:49.389Z",
-      "verifiedAt": "2026-12-19T05:30:49.389Z"
+      "reportedAt": "2026-12-19T14:25:23.897Z",
+      "verifiedAt": "2026-12-19T14:25:23.897Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:49.389Z",
-      "verifiedAt": "2026-12-19T05:30:49.389Z"
+      "reportedAt": "2026-12-19T14:25:23.898Z",
+      "verifiedAt": "2026-12-19T14:25:23.898Z"
     },
     {
       "id": "tech-nadella",
@@ -219,8 +219,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:49.847Z",
-      "verifiedAt": "2026-12-19T05:30:49.847Z"
+      "reportedAt": "2026-12-19T14:25:24.293Z",
+      "verifiedAt": "2026-12-19T14:25:24.293Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:05:00.000Z",
       "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.918Z"
+      "verifiedAt": "2026-12-19T14:25:24.425Z"
     },
     {
       "id": "tech-cook",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.936Z"
+      "verifiedAt": "2026-12-19T14:25:24.432Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:49.947Z",
-      "verifiedAt": "2026-12-19T05:30:49.947Z"
+      "reportedAt": "2026-12-19T14:25:24.441Z",
+      "verifiedAt": "2026-12-19T14:25:24.441Z"
     },
     {
       "id": "tech-ellison",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.951Z"
+      "verifiedAt": "2026-12-19T14:25:24.452Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:29:13.000Z",
       "reportedAt": "2026-12-15T22:29:13.000Z",
-      "verifiedAt": "2026-12-19T05:30:49.954Z"
+      "verifiedAt": "2026-12-19T14:25:24.460Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.243Z",
-      "verifiedAt": "2026-12-19T05:30:50.243Z"
+      "reportedAt": "2026-12-19T14:25:24.684Z",
+      "verifiedAt": "2026-12-19T14:25:24.684Z"
     },
     {
       "id": "tech-luckey",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T00:00:00.000Z",
       "reportedAt": "2026-12-16T00:00:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.382Z"
+      "verifiedAt": "2026-12-19T14:25:24.889Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.417Z"
+      "verifiedAt": "2026-12-19T14:25:24.947Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.471Z"
+      "verifiedAt": "2026-12-19T14:25:24.966Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.476Z",
-      "verifiedAt": "2026-12-19T05:30:50.476Z"
+      "reportedAt": "2026-12-19T14:25:24.979Z",
+      "verifiedAt": "2026-12-19T14:25:24.979Z"
     },
     {
       "id": "tech-robinli",
@@ -555,13 +555,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mX3B3ZE1mbEVpN0Z6djdMZ3VtMWVQa0N6WVN6X0dBR0l5al9ER1J4eC11UEVXTUVJNHo4NWZXZk5EQWg0NFV5UkRSVEY0dUF4aEV0X2Y4QllwU3JOakR4R0RmMA?oc=5",
-      "headline": "Li Peizhong（Changsha Tuoxi Community Lei Feng Volunteer）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (18 Dec): Li Peizhong（Changsha Tuoxi Community Lei Feng Volunteer）_Baiduwiki.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sR2hwZVdMVEF2VENHbGhwdnYzREtKMXRHNVhSaE9waUhtcEhibzZPT0dkZEJUWjZ6VHY3d01mMjBkaG9uSHhOY1NnOUpST0prN0FfRVBuSDdtdUZh?oc=5",
+      "headline": "Li Jia（comedian）_Baiduwiki",
+      "evidenceSummary": "百度百科 release (18 Dec): Li Jia（comedian）_Baiduwiki.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T11:14:36.000Z",
-      "reportedAt": "2026-12-18T11:14:36.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.530Z"
+      "confirmedAt": "2026-12-18T15:33:00.000Z",
+      "reportedAt": "2026-12-18T15:33:00.000Z",
+      "verifiedAt": "2026-12-19T14:25:24.987Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.629Z",
-      "verifiedAt": "2026-12-19T05:30:50.629Z"
+      "reportedAt": "2026-12-19T14:25:25.082Z",
+      "verifiedAt": "2026-12-19T14:25:25.082Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T02:33:33.000Z",
       "reportedAt": "2026-12-17T02:33:33.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.770Z"
+      "verifiedAt": "2026-12-19T14:25:25.305Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-19T05:30:50.802Z"
+      "verifiedAt": "2026-12-19T14:25:25.342Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.849Z",
-      "verifiedAt": "2026-12-19T05:30:50.849Z"
+      "reportedAt": "2026-12-19T14:25:25.366Z",
+      "verifiedAt": "2026-12-19T14:25:25.366Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.918Z",
-      "verifiedAt": "2026-12-19T05:30:50.918Z"
+      "reportedAt": "2026-12-19T14:25:25.374Z",
+      "verifiedAt": "2026-12-19T14:25:25.374Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.986Z",
-      "verifiedAt": "2026-12-19T05:30:50.986Z"
+      "reportedAt": "2026-12-19T14:25:25.451Z",
+      "verifiedAt": "2026-12-19T14:25:25.451Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T05:30:50.990Z",
-      "verifiedAt": "2026-12-19T05:30:50.990Z"
+      "reportedAt": "2026-12-19T14:25:25.490Z",
+      "verifiedAt": "2026-12-19T14:25:25.490Z"
     }
   ]
 }
