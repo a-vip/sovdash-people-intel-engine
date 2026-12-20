@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T23:14:17.360Z",
+  "updatedAt": "2026-12-20T05:25:43.994Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
   "confirmedCount": 32,
-  "verifiedTravelCount": 10,
+  "verifiedTravelCount": 9,
   "items": [
     {
       "id": "vip-us",
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T21:55:53.000Z",
       "reportedAt": "2026-12-18T21:55:53.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.811Z"
+      "verifiedAt": "2026-12-20T05:25:38.505Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.833Z"
+      "verifiedAt": "2026-12-20T05:25:38.525Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.834Z"
+      "verifiedAt": "2026-12-20T05:25:38.527Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.836Z"
+      "verifiedAt": "2026-12-20T05:25:38.528Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.838Z"
+      "verifiedAt": "2026-12-20T05:25:38.530Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T20:46:22.000Z",
       "reportedAt": "2026-12-19T20:46:22.000Z",
-      "verifiedAt": "2026-12-19T23:14:11.840Z"
+      "verifiedAt": "2026-12-20T05:25:38.532Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.413Z"
+      "verifiedAt": "2026-12-20T05:25:39.151Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T14:34:11.000Z",
       "reportedAt": "2026-12-16T14:34:11.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.426Z"
+      "verifiedAt": "2026-12-20T05:25:39.179Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.430Z"
+      "verifiedAt": "2026-12-20T05:25:39.189Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T13:28:12.000Z",
       "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.437Z"
+      "verifiedAt": "2026-12-20T05:25:39.194Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.446Z"
+      "verifiedAt": "2026-12-20T05:25:39.200Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:12.455Z",
-      "verifiedAt": "2026-12-19T23:14:12.455Z"
+      "reportedAt": "2026-12-20T05:25:39.228Z",
+      "verifiedAt": "2026-12-20T05:25:39.228Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.917Z"
+      "verifiedAt": "2026-12-20T05:25:39.696Z"
     },
     {
       "id": "vip-au",
@@ -434,10 +434,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
       "headline": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
       "evidenceSummary": "Reuters report (16 Dec): Australia probes criminal links to cyberattacks as Albanese urges AI safeguards.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.936Z"
+      "verifiedAt": "2026-12-20T05:25:39.712Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T12:40:00.000Z",
       "reportedAt": "2026-12-16T12:40:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.938Z"
+      "verifiedAt": "2026-12-20T05:25:39.719Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T08:00:00.000Z",
       "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.956Z"
+      "verifiedAt": "2026-12-20T05:25:39.724Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-19T23:14:12.978Z"
+      "verifiedAt": "2026-12-20T05:25:39.736Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:38:09.000Z",
       "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.036Z"
+      "verifiedAt": "2026-12-20T05:25:39.770Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.407Z"
+      "verifiedAt": "2026-12-20T05:25:40.173Z"
     },
     {
       "id": "vip-tr",
@@ -605,25 +605,25 @@
       "country": "Türkiye",
       "countryCode": "tr",
       "seatVenue": "Presidential Complex (Beştepe)",
-      "venueName": null,
-      "cityCountry": "Istanbul, Turkey",
-      "displayLocation": "Istanbul, Turkey",
-      "locationName": "Istanbul, Turkey",
-      "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 41.0082,
-      "lon": 28.9784,
-      "lastSeenText": "Last seen in talks in Istanbul, Turkey on 13 December; city-level location (event time unspecified).",
+      "venueName": "Presidential Complex (Beştepe)",
+      "cityCountry": "Ankara, Türkiye",
+      "displayLocation": "Presidential Complex (Beştepe), Ankara, Türkiye",
+      "locationName": "Presidential Complex (Beştepe), Ankara, Türkiye",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
+      "lat": 39.931,
+      "lon": 32.7995,
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 14 December (base: Presidential Complex (Beştepe)).",
       "nextScheduledText": "Next: Reported schedule (17 December) — Erdoğan set to visit İzmir, announce investment plans",
       "sourceType": "News",
-      "sourceName": "Hürriyet Daily News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaldkN29YVmpNejVjY3Y2LXlLX05HejlBd0ZUc2RKUXRXTUpBUnlFTHRDMkJkV0pweW5zODA4QXZ0dWRGS3RvZEZIa0hfTjZETWtPVlRvX3hadjU4NVp5T0poaDVyems4RUYzR1d4YllkMHdqTmY0Z2hnVmZQM01pcHhhVWkzc01kR1hkMWRzYzdSR1E?oc=5",
-      "headline": "Erdoğan meets Saudi defense minister in Istanbul",
-      "evidenceSummary": "Hürriyet Daily News report (13 Dec): Erdoğan meets Saudi defense minister in Istanbul.",
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG10VGc0cTduRlU3YkcxVHMzbVVGWmpiU0xRZUpGb2s5ZXhCSGRRT1BGcGRuaFFXRk40V1VzYjR1WDFuQ1VsSE5XQ3RkcjVOeTB1OXlGaEc5SXdwbmdaQzFWZUp2QTNzM2NoQlNObVI5TWRjbFZEMG5ZY09HdzJfai10eVQ0bGdtMERqdWFVRXlsck5nSWVJMmFWMkxta2c4eFU3ODVUNXlmRFg4WmEwS3V3VEtjSHYw0gG-AUFVX3lxTFA3VURLRmlxeWx3TGxHOHcyQm9FTTl2c3U3R2JtZUNPY0N1WnZmaXZwQkZvWEVwV1IyRWxpSng0WDFuNnFaWTdaV0ZUTkUwSFg4bEgxUjlkdE83dXdYcXF4WDRUY1BSeHJNRU5ybm5kZ1A1MGFKNXlyVEFFUF9heE9jQnpTRzFQRTFTcy0yeGVZOGJPWENHUDhxVjV0bUR4NFlVamRHV0gzNk1BZjZfVlNyU09uNkY1V01ldzZ1RXc?oc=5",
+      "headline": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
+      "evidenceSummary": "The Hill report (14 Dec): Trump meets with Erdoğan, Lâm, Modi on sidelines of G20.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-13T04:01:38.000Z",
-      "reportedAt": "2026-12-13T04:01:38.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.413Z"
+      "confirmedAt": "2026-12-14T18:51:00.000Z",
+      "reportedAt": "2026-12-14T18:51:00.000Z",
+      "verifiedAt": "2026-12-20T05:25:40.185Z"
     },
     {
       "id": "vip-br",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T02:56:00.000Z",
       "reportedAt": "2026-12-16T02:56:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.430Z"
+      "verifiedAt": "2026-12-20T05:25:40.204Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-13T18:56:47.000Z",
       "reportedAt": "2026-12-13T18:56:47.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.448Z"
+      "verifiedAt": "2026-12-20T05:25:40.242Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.454Z"
+      "verifiedAt": "2026-12-20T05:25:40.259Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:13.564Z",
-      "verifiedAt": "2026-12-19T23:14:13.564Z"
+      "reportedAt": "2026-12-20T05:25:40.271Z",
+      "verifiedAt": "2026-12-20T05:25:40.271Z"
     },
     {
       "id": "vip-co",
@@ -778,7 +778,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T10:08:40.000Z",
       "reportedAt": "2026-12-15T10:08:40.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.850Z"
+      "verifiedAt": "2026-12-20T05:25:40.608Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.861Z"
+      "verifiedAt": "2026-12-20T05:25:40.613Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T10:43:27.000Z",
       "reportedAt": "2026-12-19T10:43:27.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.882Z"
+      "verifiedAt": "2026-12-20T05:25:40.668Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T03:05:00.000Z",
       "reportedAt": "2026-12-14T03:05:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.920Z"
+      "verifiedAt": "2026-12-20T05:25:40.724Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.960Z"
+      "verifiedAt": "2026-12-20T05:25:40.729Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-19T23:14:13.967Z"
+      "verifiedAt": "2026-12-20T05:25:40.731Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-19T23:14:14.342Z"
+      "verifiedAt": "2026-12-20T05:25:41.056Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:14.362Z",
-      "verifiedAt": "2026-12-19T23:14:14.362Z"
+      "reportedAt": "2026-12-20T05:25:41.083Z",
+      "verifiedAt": "2026-12-20T05:25:41.083Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:14.383Z",
-      "verifiedAt": "2026-12-19T23:14:14.383Z"
+      "reportedAt": "2026-12-20T05:25:41.175Z",
+      "verifiedAt": "2026-12-20T05:25:41.175Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:14.423Z",
-      "verifiedAt": "2026-12-19T23:14:14.423Z"
+      "reportedAt": "2026-12-20T05:25:41.177Z",
+      "verifiedAt": "2026-12-20T05:25:41.177Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-19T23:14:14.428Z"
+      "verifiedAt": "2026-12-20T05:25:41.202Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:14.431Z",
-      "verifiedAt": "2026-12-19T23:14:14.431Z"
+      "reportedAt": "2026-12-20T05:25:41.222Z",
+      "verifiedAt": "2026-12-20T05:25:41.222Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-19T23:14:14.855Z"
+      "verifiedAt": "2026-12-20T05:25:41.526Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-19T23:14:14.916Z",
-      "verifiedAt": "2026-12-19T23:14:14.916Z"
+      "reportedAt": "2026-12-20T05:25:41.527Z",
+      "verifiedAt": "2026-12-20T05:25:41.527Z"
     },
     {
       "id": "vip-bd",
@@ -1212,7 +1212,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:29:46.000Z",
       "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-19T23:14:14.957Z"
+      "verifiedAt": "2026-12-20T05:25:41.548Z"
     }
   ]
 }
