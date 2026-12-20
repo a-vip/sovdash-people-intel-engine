@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T14:41:59.690Z",
+  "updatedAt": "2026-12-20T20:12:28.472Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 31,
-  "verifiedTravelCount": 10,
+  "confirmedCount": 30,
+  "verifiedTravelCount": 8,
   "items": [
     {
       "id": "vip-us",
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T21:55:53.000Z",
       "reportedAt": "2026-12-18T21:55:53.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.722Z"
+      "verifiedAt": "2026-12-20T20:12:22.715Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.750Z"
+      "verifiedAt": "2026-12-20T20:12:22.744Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.751Z"
+      "verifiedAt": "2026-12-20T20:12:22.746Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.754Z"
+      "verifiedAt": "2026-12-20T20:12:22.747Z"
     },
     {
       "id": "vip-it",
@@ -148,17 +148,17 @@
       "locationMode": "verified_in_capital",
       "lat": 41.9012,
       "lon": 12.48,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Palazzo Chigi).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Palazzo Chigi).",
       "nextScheduledText": "Next: Reported schedule (16 December) — President Meloni’s address to the Chamber of Deputies ahead of the European Council meeting of 17-18 December",
       "sourceType": "Official",
       "sourceName": "Governo.it",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hbjdLLVpab0UzN0FIUXEtdTlCdTRnbHRIblhCVmdZRWtydEFhamctZjFMLV9MWE9TX1lDeTJuTjJmNWZBcktrcDBKUDg?oc=5",
-      "headline": "President Meloni expresses condolences following the shipwreck off Lampedusa",
-      "evidenceSummary": "Governo.it release (18 Dec): President Meloni expresses condolences following the shipwreck off Lampedusa.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdFAwZExWY1BkbHVCUkFDdjA5WVU3c3p2RGJxVVVORzJQbERlMFJtRWo0MTl5eUVUWDMwVjVZVkIzQ1doRXk0UXFwS0JkX3ZDU0x3Wl8wbmZvYkdIS1JzcFJkSXBNM3ZJQ3F2X1F1a1dULXM3cEpTczV1ZW1seTNUbTFrTUxreU9vNklEblZ1M1RDRjFoZGRyMg?oc=5",
+      "headline": "President Meloni’s press conference at the G20 Summit in Miami",
+      "evidenceSummary": "Governo.it release (20 Dec): President Meloni’s press conference at the G20 Summit in Miami.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-18T14:11:23.000Z",
-      "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.756Z"
+      "confirmedAt": "2026-12-20T11:48:14.000Z",
+      "reportedAt": "2026-12-20T11:48:14.000Z",
+      "verifiedAt": "2026-12-20T20:12:22.750Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T20:46:22.000Z",
       "reportedAt": "2026-12-19T20:46:22.000Z",
-      "verifiedAt": "2026-12-20T14:41:53.758Z"
+      "verifiedAt": "2026-12-20T20:12:22.752Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.364Z"
+      "verifiedAt": "2026-12-20T20:12:23.424Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T14:34:11.000Z",
       "reportedAt": "2026-12-16T14:34:11.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.382Z"
+      "verifiedAt": "2026-12-20T20:12:23.446Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.388Z"
+      "verifiedAt": "2026-12-20T20:12:23.454Z"
     },
     {
       "id": "vip-in",
@@ -296,24 +296,24 @@
       "countryCode": "in",
       "seatVenue": "7, Lok Kalyan Marg",
       "venueName": null,
-      "cityCountry": "Brussels, Belgium",
-      "displayLocation": "Brussels, Belgium",
-      "locationName": "Brussels, Belgium",
+      "cityCountry": "New Delhi, India",
+      "displayLocation": "New Delhi, India",
+      "locationName": "New Delhi, India",
       "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "lastSeenText": "Last seen in talks in Brussels, Belgium on 17 December; city-level location (event time unspecified).",
+      "locationMode": "verified_in_capital",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "lastSeenText": "Last seen in New Delhi, India on 18 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzBqZUJVdi1Mamo2UjIyWXRPWmV6Z0RrWlZHQXd1YzhoTVRGa1FsQnNJSktpeW1TZDZJS0QxaTlFZTdDeVRremZTV3NvLWc0a2dzQ1l1SmpoXy1DclNGWnBpTGJ3UjJQa0tseHlRbW1BU0pkTDVjQXBGTkotNDF1Q2tYQmp4OUdDZjBieFQxeUNsYmRTMEtFaEFOZw?oc=5",
-      "headline": "India PM Modi meets Ukraine's Zelenskiy in Brussels",
-      "evidenceSummary": "Reuters report (17 Dec): India PM Modi meets Ukraine's Zelenskiy in Brussels.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-17T13:28:12.000Z",
-      "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.398Z"
+      "sourceType": "Official",
+      "sourceName": "Press Information Bureau",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FVEJ3ZExYeF81ajNHc1hyWXJhQ1BoTHpfWXZVM1YydFNVMDZSYTVicU4xSjZLSXdDZFZTNFNJcm1zOVM1REZtaVJ1YUZZVi1DQWxtUFlRMWJSOXVpZldTeXA1dFdzM1pXcFEyM21PT0VocDlIZEdwR01NVXFwUQ?oc=5",
+      "headline": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit",
+      "evidenceSummary": "Press Information Bureau release (18 Dec): ‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-18T10:05:00.000Z",
+      "reportedAt": "2026-12-18T10:05:00.000Z",
+      "verifiedAt": "2026-12-20T20:12:23.463Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.415Z"
+      "verifiedAt": "2026-12-20T20:12:23.467Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:54.567Z",
-      "verifiedAt": "2026-12-20T14:41:54.567Z"
+      "reportedAt": "2026-12-20T20:12:23.474Z",
+      "verifiedAt": "2026-12-20T20:12:23.474Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.930Z"
+      "verifiedAt": "2026-12-20T20:12:23.922Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.951Z"
+      "verifiedAt": "2026-12-20T20:12:23.956Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T23:02:00.000Z",
       "reportedAt": "2026-12-15T23:02:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.960Z"
+      "verifiedAt": "2026-12-20T20:12:23.972Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T12:54:49.000Z",
       "reportedAt": "2026-12-20T12:54:49.000Z",
-      "verifiedAt": "2026-12-20T14:41:54.988Z"
+      "verifiedAt": "2026-12-20T20:12:24.016Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.038Z"
+      "verifiedAt": "2026-12-20T20:12:24.022Z"
     },
     {
       "id": "vip-ae",
@@ -551,17 +551,17 @@
       "locationMode": "verified_in_capital",
       "lat": 24.4539,
       "lon": 54.3773,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: Qasr Al Watan).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Qasr Al Watan).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "www.wam.ae",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSy1FbVUyUTBVLXoza0JWWUFUQ1REVVFFSFZURkZfcjFoRnI4ellfeGRtWUFFUW9XMUJ6c1RhZllZRjFRdVBXQVBNOGxXTXNzSjZ3U2wtWmJKbGZOM0tqdGVZdExfc1djNzhydzRUczhseXJ0NHFuRm1hQ2w0WFBTTkw2MlFBMFBu?oc=5",
-      "headline": "Abdullah bin Zayed receives Israeli Foreign Minister",
-      "evidenceSummary": "www.wam.ae release (17 Dec): Abdullah bin Zayed receives Israeli Foreign Minister.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZTNhbS1SWjNfVXZNYng4SzZtRFdrZXppLTAydEx2YU1qZThTaDlZSl9jOWNLR21CSkcyU3NneHIyMTdkejBvV3lCUVJyb1JFbXhBS2lBSjNlMm1Gb01haURmVzFLRV9Hci03WkQ1UTJnM3YzclBCMnNLT1hWS29ob1FSWmFRbzBQVTBNeDNQTVI?oc=5",
+      "headline": "Abdullah bin Zayed receives US House of Representatives delegation",
+      "evidenceSummary": "www.wam.ae release (20 Dec): Abdullah bin Zayed receives US House of Representatives delegation.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-17T17:38:09.000Z",
-      "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.095Z"
+      "confirmedAt": "2026-12-20T18:08:09.000Z",
+      "reportedAt": "2026-12-20T18:08:09.000Z",
+      "verifiedAt": "2026-12-20T20:12:24.072Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.479Z"
+      "verifiedAt": "2026-12-20T20:12:24.469Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-14T18:51:00.000Z",
       "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.487Z"
+      "verifiedAt": "2026-12-20T20:12:24.485Z"
     },
     {
       "id": "vip-br",
@@ -647,14 +647,14 @@
       "lastSeenText": "Last seen in talks in Beijing, China on 16 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "中华人民共和国外交部",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQ1hUSVRuMk1ZdkpNb2NZcWx6MHY4TEY5R21RWklsUWRJSW44UW9jTTJDZWR4aXlySTl0eEF6VGItX3RnZHEyc2RYWk9NTkxWS19BSjZkdjZic0pHN3RqcUdsVjFGcjdIRWpURmNBOGNLWk9rVHc?oc=5",
+      "sourceName": "中华人民共和国驻南非共和国大使馆",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UWJ5a3RZRzRCUEFpREdLeGlMVlc0cmdGUTJlMnhJWmk5VWpuenloYndoX3VTc0Fwalp1QUVmNUw0QUxHYndtYWxVTnY4dWhxcEdiVFI2aTMtSm9nSU1GTE8wSWxXLXFQNXVsMUpWWUFVYlEtMlZRSWx3?oc=5",
       "headline": "Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva",
-      "evidenceSummary": "中华人民共和国外交部 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
+      "evidenceSummary": "中华人民共和国驻南非共和国大使馆 release (16 Dec): Chinese President Xi Jinping Meets with Brazilian President Luiz Inácio Lula da Silva.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-16T02:56:00.000Z",
-      "reportedAt": "2026-12-16T02:56:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.502Z"
+      "confirmedAt": "2026-12-16T02:45:00.000Z",
+      "reportedAt": "2026-12-16T02:45:00.000Z",
+      "verifiedAt": "2026-12-20T20:12:24.487Z"
     },
     {
       "id": "vip-mx",
@@ -675,17 +675,17 @@
       "locationMode": "verified_in_capital",
       "lat": 19.4326,
       "lon": -99.131,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 13 December (base: Palacio Nacional).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Palacio Nacional).",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Gob MX",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTZlRV9JMkFHVmJxdzdkenM4a2NoYk1NSjB0Ql8xazhJNnJJS0kycWFzOFY5ZUFMSzBaN1NpZnN1T2NFY1JXTXpyeXRUMzgzOUI3VkMyTTdJNTE3bXhzYlRzdmV6Ti05MUoxN1dudC13ZEt4cFRkV2JUOUFycXkwdzZyMXR3aUdQY2s4R1BWQUhFOFlQT0RtYWxKOW9aUUJTeXFFUkVHYVZ5WldrU084TFQxNGV5ZGkzS2ttclhwck0xdHdDSXFwNw?oc=5",
-      "headline": "President Claudia Sheinbaum to Bring Mexico's Agenda for Economic Growth with Well-Being to the G20",
-      "evidenceSummary": "Gob MX release (13 Dec): President Claudia Sheinbaum to Bring Mexico's Agenda for Economic Growth with Well-Being to the G20.",
+      "sourceType": "News",
+      "sourceName": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3F5UDQwem5XZ0RTN1JnVEp3UFhJY0lYclF4VUJKa0E5QU5makl2TnloSEFDbVZQRmtvRjJNRkNSc1JmNTA2Q0c2ZGFYLXR2NUwzRWx5T3pGejFhTjJWMkdfaUhQcFFZTVVqeXNPbUFUMDZ2SjNEcnlLdHVRNUdJaVhVZTFPZHVCdm1FNHJvaFNLaDhMa0kyeW1n?oc=5",
+      "headline": "Mexico’s Sheinbaum responds to Trump’s ballet dancer remarks at G20",
+      "evidenceSummary": "CNN report (16 Dec): Mexico’s Sheinbaum responds to Trump’s ballet dancer remarks at G20.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-13T18:56:47.000Z",
-      "reportedAt": "2026-12-13T18:56:47.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.535Z"
+      "confirmedAt": "2026-12-16T09:38:00.000Z",
+      "reportedAt": "2026-12-16T09:38:00.000Z",
+      "verifiedAt": "2026-12-20T20:12:24.509Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.558Z"
+      "verifiedAt": "2026-12-20T20:12:24.514Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:55.594Z",
-      "verifiedAt": "2026-12-20T14:41:55.594Z"
+      "reportedAt": "2026-12-20T20:12:24.565Z",
+      "verifiedAt": "2026-12-20T20:12:24.565Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:55.935Z",
-      "verifiedAt": "2026-12-20T14:41:55.935Z"
+      "reportedAt": "2026-12-20T20:12:24.912Z",
+      "verifiedAt": "2026-12-20T20:12:24.912Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.961Z"
+      "verifiedAt": "2026-12-20T20:12:24.948Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T10:43:27.000Z",
       "reportedAt": "2026-12-19T10:43:27.000Z",
-      "verifiedAt": "2026-12-20T14:41:55.995Z"
+      "verifiedAt": "2026-12-20T20:12:24.988Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T18:46:00.000Z",
       "reportedAt": "2026-12-14T18:46:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.052Z"
+      "verifiedAt": "2026-12-20T20:12:25.020Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.069Z"
+      "verifiedAt": "2026-12-20T20:12:25.030Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.106Z"
+      "verifiedAt": "2026-12-20T20:12:25.034Z"
     },
     {
       "id": "vip-rw",
@@ -954,17 +954,17 @@
       "locationMode": "verified_in_capital",
       "lat": -1.9441,
       "lon": 30.0619,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Urugwiro Village).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Urugwiro Village).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGtxU2FtNHc1NDlUZ0pVdmZ3TXVJSnlDNFRvOGJHRlVPTGNPQ29OZk81RkxQUG9zSUhzWS03UEgyNVJuZ21xOE5nMzRNaWROc3RZdUppZm1aY3dwNWptT01xc01GUzNOeENhV1VwT2tPcWplMXJKV21Hd2NITWNOZk5oMk9XYWYt?oc=5",
-      "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "evidenceSummary": "Yahoo report (16 Dec): Kagame hits back at EU over sanctions on Rwanda's new mining minister.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-16T07:38:00.000Z",
-      "reportedAt": "2026-12-16T07:38:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.416Z"
+      "sourceType": "Official",
+      "sourceName": "Embassy of Rwanda in USA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0lyNVpNU0dPRC1vSEliWHhSdmE1MjZ2M09sSnl6RFg1d1U0bWtNSGVNYm5reGd4eTI5QW1yMjlLZnpsSFFHWkNfMk1POHFxNkYtMHBoMVd5RThXVnFIMlBNN21RVG5jM0w4ay1ocHAySExOSExiSVROamVkNk5Cb2hyX1FPLXVsZEo4aHduRUkyNVdvbF83d1ZzWVR2MDZaTVdSblFSMA?oc=5",
+      "headline": "President Kagame in conversation with H.R. McMaster",
+      "evidenceSummary": "Embassy of Rwanda in USA release (18 Dec): President Kagame in conversation with H.R. McMaster.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-18T01:53:52.000Z",
+      "reportedAt": "2026-12-18T01:53:52.000Z",
+      "verifiedAt": "2026-12-20T20:12:25.448Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:56.538Z",
-      "verifiedAt": "2026-12-20T14:41:56.538Z"
+      "reportedAt": "2026-12-20T20:12:25.481Z",
+      "verifiedAt": "2026-12-20T20:12:25.481Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:56.571Z",
-      "verifiedAt": "2026-12-20T14:41:56.571Z"
+      "reportedAt": "2026-12-20T20:12:25.487Z",
+      "verifiedAt": "2026-12-20T20:12:25.487Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:56.642Z",
-      "verifiedAt": "2026-12-20T14:41:56.642Z"
+      "reportedAt": "2026-12-20T20:12:25.525Z",
+      "verifiedAt": "2026-12-20T20:12:25.525Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.647Z"
+      "verifiedAt": "2026-12-20T20:12:25.529Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:56.914Z",
-      "verifiedAt": "2026-12-20T14:41:56.914Z"
+      "reportedAt": "2026-12-20T20:12:25.571Z",
+      "verifiedAt": "2026-12-20T20:12:25.571Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:56.994Z"
+      "verifiedAt": "2026-12-20T20:12:25.875Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:57.048Z",
-      "verifiedAt": "2026-12-20T14:41:57.048Z"
+      "reportedAt": "2026-12-20T20:12:25.922Z",
+      "verifiedAt": "2026-12-20T20:12:25.922Z"
     },
     {
       "id": "vip-bd",
@@ -1194,25 +1194,25 @@
       "country": "Bangladesh",
       "countryCode": "bd",
       "seatVenue": "Prime Minister’s Office",
-      "venueName": null,
-      "cityCountry": "New Delhi, India",
-      "displayLocation": "New Delhi, India",
-      "locationName": "New Delhi, India",
-      "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 28.6139,
-      "lon": 77.209,
-      "lastSeenText": "Last seen in New Delhi, India on 17 December; city-level location (event time unspecified).",
-      "nextScheduledText": "Next: Reported schedule (17 December) — Tarique Rahman's Visit To India In 'Pipeline', Says Bangladesh Minister",
-      "sourceType": "News",
-      "sourceName": "NDTV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWxWMXdtS3RFcDFEYmtkS1RYVGFmeVB4d2FZOG9BUlF4Xzdha1FoaHN5bEhxY05KajdyYU5XZll0S1lYbmR0UVRKVDRrVVdiUmdJS0lqRTI3dUtjSmtXeFNMVXBhVUJPdXJHV1BKZXVGWk9PVWlYVE8xOFlWNm1udjM2aWo3TXR6SHV2SUU5MU16VWtIajNqbldrUGdybkhMaGplWTBTNUZWYlpmMWNQSzN0QTVTU2E2NUpoYmRqb9IBxwFBVV95cUxQZG5CdGJVV2tCRmFyeXcyaTdTWVlzYUwyNGlrZDkyZEtJV1FWeUtRSlE2UjFZbXJ0Q2dsMy1aazQybW9zRnhhT0NsOWxwWVhKSVQwSlZrV2xzWEk1ekFtNzBpQWZ1UmtFWmZiQXhXUm5qak1nQzZxVzhxaGh1aVN4X09CamlKaWk3MGoyMzZ3VjQ2TTlsZFBoa1VORTZFTWx6NUhJRnBBWm1PRncxLU9nZTg4U2wtR0h1UFB2X1ZtVjhpZlo3MnpB?oc=5",
-      "headline": "Tarique Rahman's Visit To India In 'Pipeline', Says Bangladesh Minister",
-      "evidenceSummary": "NDTV report (17 Dec): Tarique Rahman's Visit To India In 'Pipeline', Says Bangladesh Minister.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-17T17:29:46.000Z",
-      "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-20T14:41:57.144Z"
+      "venueName": "Prime Minister’s Office",
+      "cityCountry": "Dhaka, Bangladesh",
+      "displayLocation": "Prime Minister’s Office, Dhaka, Bangladesh",
+      "locationName": "Prime Minister’s Office, Dhaka, Bangladesh",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
+      "lat": 23.8103,
+      "lon": 90.4125,
+      "lastSeenText": "Unable to determine current location.",
+      "nextScheduledText": null,
+      "sourceType": "Default",
+      "sourceName": "pmo.gov.bd",
+      "sourceUrl": "https://pmo.gov.bd/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
+      "confidence": "Low",
+      "confirmedAt": null,
+      "reportedAt": "2026-12-20T20:12:25.988Z",
+      "verifiedAt": "2026-12-20T20:12:25.988Z"
     }
   ]
 }

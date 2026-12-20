@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T14:41:59.690Z",
+  "updatedAt": "2026-12-20T20:12:28.472Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 14,
+  "confirmedCount": 13,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T18:22:29.000Z",
       "reportedAt": "2026-12-19T18:22:29.000Z",
-      "verifiedAt": "2026-12-20T14:41:57.638Z"
+      "verifiedAt": "2026-12-20T20:12:26.470Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:09:00.000Z",
       "reportedAt": "2026-12-18T10:09:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:57.638Z"
+      "verifiedAt": "2026-12-20T20:12:26.471Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T06:51:16.000Z",
       "reportedAt": "2026-12-17T06:51:16.000Z",
-      "verifiedAt": "2026-12-20T14:41:57.639Z"
+      "verifiedAt": "2026-12-20T20:12:26.471Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T16:00:08.000Z",
       "reportedAt": "2026-12-18T16:00:08.000Z",
-      "verifiedAt": "2026-12-20T14:41:57.639Z"
+      "verifiedAt": "2026-12-20T20:12:26.471Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:57.639Z",
-      "verifiedAt": "2026-12-20T14:41:57.639Z"
+      "reportedAt": "2026-12-20T20:12:26.471Z",
+      "verifiedAt": "2026-12-20T20:12:26.471Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:57.639Z",
-      "verifiedAt": "2026-12-20T14:41:57.639Z"
+      "reportedAt": "2026-12-20T20:12:26.471Z",
+      "verifiedAt": "2026-12-20T20:12:26.471Z"
     },
     {
       "id": "tech-nadella",
@@ -219,8 +219,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:58.073Z",
-      "verifiedAt": "2026-12-20T14:41:58.073Z"
+      "reportedAt": "2026-12-20T20:12:26.863Z",
+      "verifiedAt": "2026-12-20T20:12:26.863Z"
     },
     {
       "id": "tech-zuck",
@@ -237,21 +237,21 @@
       "cityCountry": "Menlo Park, California, USA",
       "displayLocation": "Meta Menlo Park Campus, Menlo Park, California, USA",
       "locationName": "Meta Menlo Park Campus, Menlo Park, California, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 37.4848,
       "lon": -122.1484,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 13 December (base: Meta Menlo Park Campus).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVzZ2YXFwUFYycklYWjF3Y0YzekJHSl90d3hoal9tM1ZMRzg5N3hTSVdWTDZkeVA5TnNTWGMxcmZfNWhLLUQ2d3VPNWxjcWtMcjBwS2Jld0lIR2xvWk9JU0xSemZjUGhMQVZRa3czTDlOTnlSNWp4S0QwckxpU1U5dHNwR1JXNUd2aFAzb0o3ei1KQWtPR2piU2RzVk9wdw?oc=5",
-      "headline": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
-      "evidenceSummary": "Yahoo Finance report (13 Dec): Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI.",
+      "sourceType": "Default",
+      "sourceName": "about.fb.com",
+      "sourceUrl": "https://about.fb.com/news/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-13T18:00:00.000Z",
-      "reportedAt": "2026-12-13T18:00:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.128Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-20T20:12:26.951Z",
+      "verifiedAt": "2026-12-20T20:12:26.951Z"
     },
     {
       "id": "tech-cook",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.137Z"
+      "verifiedAt": "2026-12-20T20:12:26.996Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:58.192Z",
-      "verifiedAt": "2026-12-20T14:41:58.192Z"
+      "reportedAt": "2026-12-20T20:12:27.007Z",
+      "verifiedAt": "2026-12-20T20:12:27.007Z"
     },
     {
       "id": "tech-ellison",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.217Z"
+      "verifiedAt": "2026-12-20T20:12:27.027Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:29:13.000Z",
       "reportedAt": "2026-12-15T22:29:13.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.253Z"
+      "verifiedAt": "2026-12-20T20:12:27.040Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:58.488Z",
-      "verifiedAt": "2026-12-20T14:41:58.488Z"
+      "reportedAt": "2026-12-20T20:12:27.333Z",
+      "verifiedAt": "2026-12-20T20:12:27.333Z"
     },
     {
       "id": "tech-luckey",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T00:00:00.000Z",
       "reportedAt": "2026-12-16T00:00:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.644Z"
+      "verifiedAt": "2026-12-20T20:12:27.454Z"
     },
     {
       "id": "tech-mensch",
@@ -465,10 +465,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5",
       "headline": "Mistral 5. Nano and Flash",
       "evidenceSummary": "Mistral AI release (17 Dec): Mistral 5. Nano and Flash.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.652Z"
+      "verifiedAt": "2026-12-20T20:12:27.492Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.749Z"
+      "verifiedAt": "2026-12-20T20:12:27.496Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:58.768Z",
-      "verifiedAt": "2026-12-20T14:41:58.768Z"
+      "reportedAt": "2026-12-20T20:12:27.507Z",
+      "verifiedAt": "2026-12-20T20:12:27.507Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T08:02:50.000Z",
       "reportedAt": "2026-12-19T08:02:50.000Z",
-      "verifiedAt": "2026-12-20T14:41:58.773Z"
+      "verifiedAt": "2026-12-20T20:12:27.529Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:58.908Z",
-      "verifiedAt": "2026-12-20T14:41:58.908Z"
+      "reportedAt": "2026-12-20T20:12:27.801Z",
+      "verifiedAt": "2026-12-20T20:12:27.801Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T02:33:33.000Z",
       "reportedAt": "2026-12-17T02:33:33.000Z",
-      "verifiedAt": "2026-12-20T14:41:59.088Z"
+      "verifiedAt": "2026-12-20T20:12:27.807Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-20T14:41:59.124Z"
+      "verifiedAt": "2026-12-20T20:12:27.901Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:59.136Z",
-      "verifiedAt": "2026-12-20T14:41:59.136Z"
+      "reportedAt": "2026-12-20T20:12:27.940Z",
+      "verifiedAt": "2026-12-20T20:12:27.940Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:59.201Z",
-      "verifiedAt": "2026-12-20T14:41:59.201Z"
+      "reportedAt": "2026-12-20T20:12:27.983Z",
+      "verifiedAt": "2026-12-20T20:12:27.983Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:59.223Z",
-      "verifiedAt": "2026-12-20T14:41:59.223Z"
+      "reportedAt": "2026-12-20T20:12:28.087Z",
+      "verifiedAt": "2026-12-20T20:12:28.087Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T14:41:59.315Z",
-      "verifiedAt": "2026-12-20T14:41:59.315Z"
+      "reportedAt": "2026-12-20T20:12:28.110Z",
+      "verifiedAt": "2026-12-20T20:12:28.110Z"
     }
   ]
 }
