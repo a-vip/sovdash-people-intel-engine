@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T05:25:43.994Z",
+  "updatedAt": "2026-12-20T14:41:59.690Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 32,
-  "verifiedTravelCount": 9,
+  "confirmedCount": 31,
+  "verifiedTravelCount": 10,
   "items": [
     {
       "id": "vip-us",
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T21:55:53.000Z",
       "reportedAt": "2026-12-18T21:55:53.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.505Z"
+      "verifiedAt": "2026-12-20T14:41:53.722Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.525Z"
+      "verifiedAt": "2026-12-20T14:41:53.750Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.527Z"
+      "verifiedAt": "2026-12-20T14:41:53.751Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.528Z"
+      "verifiedAt": "2026-12-20T14:41:53.754Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.530Z"
+      "verifiedAt": "2026-12-20T14:41:53.756Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T20:46:22.000Z",
       "reportedAt": "2026-12-19T20:46:22.000Z",
-      "verifiedAt": "2026-12-20T05:25:38.532Z"
+      "verifiedAt": "2026-12-20T14:41:53.758Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.151Z"
+      "verifiedAt": "2026-12-20T14:41:54.364Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T14:34:11.000Z",
       "reportedAt": "2026-12-16T14:34:11.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.179Z"
+      "verifiedAt": "2026-12-20T14:41:54.382Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T14:21:22.000Z",
       "reportedAt": "2026-12-18T14:21:22.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.189Z"
+      "verifiedAt": "2026-12-20T14:41:54.388Z"
     },
     {
       "id": "vip-in",
@@ -310,10 +310,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzBqZUJVdi1Mamo2UjIyWXRPWmV6Z0RrWlZHQXd1YzhoTVRGa1FsQnNJSktpeW1TZDZJS0QxaTlFZTdDeVRremZTV3NvLWc0a2dzQ1l1SmpoXy1DclNGWnBpTGJ3UjJQa0tseHlRbW1BU0pkTDVjQXBGTkotNDF1Q2tYQmp4OUdDZjBieFQxeUNsYmRTMEtFaEFOZw?oc=5",
       "headline": "India PM Modi meets Ukraine's Zelenskiy in Brussels",
       "evidenceSummary": "Reuters report (17 Dec): India PM Modi meets Ukraine's Zelenskiy in Brussels.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-17T13:28:12.000Z",
       "reportedAt": "2026-12-17T13:28:12.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.194Z"
+      "verifiedAt": "2026-12-20T14:41:54.398Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.200Z"
+      "verifiedAt": "2026-12-20T14:41:54.415Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:39.228Z",
-      "verifiedAt": "2026-12-20T05:25:39.228Z"
+      "reportedAt": "2026-12-20T14:41:54.567Z",
+      "verifiedAt": "2026-12-20T14:41:54.567Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.696Z"
+      "verifiedAt": "2026-12-20T14:41:54.930Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.712Z"
+      "verifiedAt": "2026-12-20T14:41:54.951Z"
     },
     {
       "id": "vip-ua",
@@ -450,25 +450,25 @@
       "country": "Ukraine",
       "countryCode": "ua",
       "seatVenue": "Bankova Street (Presidential Office)",
-      "venueName": "Bankova Street (Presidential Office)",
-      "cityCountry": "Kyiv, Ukraine",
-      "displayLocation": "Bankova Street (Presidential Office), Kyiv, Ukraine",
-      "locationName": "Bankova Street (Presidential Office), Kyiv, Ukraine",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
-      "lat": 50.4443,
-      "lon": 30.529,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Bankova Street (Presidential Office)).",
+      "venueName": "European Council (Europa Building)",
+      "cityCountry": "Brussels, Belgium",
+      "displayLocation": "European Council (Europa Building), Brussels, Belgium",
+      "locationName": "European Council (Europa Building), Brussels, Belgium",
+      "locationPrecision": "venue",
+      "locationMode": "verified_travel",
+      "lat": 50.8424,
+      "lon": 4.3812,
+      "lastSeenText": "Last seen at European Council (Europa Building) on 15 December; event time unspecified.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Офіційне інтернет-представництво Президента України",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSTc0RmRLNU5DVmJ5VkJJRGVUdkhMRVlwQ0N4bnZHOHpXOUZORmJVRi1GYmFEcXpnMXMzTjN1N0ZRd3JUbWVRQXVNX2d5OG80ZzdKdkZIMHRkU1ZtTk9LWDdnQ3NQdFFQTzhXM2x1MWJwV1o5VlZnSXdhb1dkaDVlQVl3aE5oUkJDWExHTVZUdGpRZDlaUmJja2lUUzJtdkpyQmt6aEVDTQ?oc=5",
-      "headline": "Volodymyr Zelenskyy and Emmanuel Macron Discussed the Outcomes of the G20 Summit and the Opening of Negotiating Clusters for EU Accession — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України",
-      "evidenceSummary": "Офіційне інтернет-представництво Президента України release (16 Dec): Volodymyr Zelenskyy and Emmanuel Macron Discussed the Outcomes of the G20 Summit and the Opening of Negotiating Clusters for EU Accession — Official website of the President of Ukraine - Офіційне інтернет-представництво Президента України.",
+      "sourceType": "News",
+      "sourceName": "France 24",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaHd1bzk3dGM4OTZiakE2dF9yN1ExWk9nd3pmSDVQOHU2ZW11cVVCcXBjbG9tdlYxSFU5blVsaUsxNkFYUTZxd3E0dHBjdzlNeDNmX2xKMC16V2o0Q2ozMk1sckxJRmRMbmltZUl6c04wOVBRTkYtWVY0QkNxMENGYk96T1dTM3RDV3dTc2Z6Q0ZOLTNPMG5DRW52TmtiVExUZFVkVlJPV1dZRzNYMzRkUDlSY2xkSEwxMzZuMjBqX3QxeGRZcjhzb0JuNE4?oc=5",
+      "headline": "Zelensky joins EU leaders in Brussels summit show of support after G20 snub",
+      "evidenceSummary": "France 24 report (15 Dec): Zelensky joins EU leaders in Brussels summit show of support after G20 snub.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-16T12:40:00.000Z",
-      "reportedAt": "2026-12-16T12:40:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.719Z"
+      "confirmedAt": "2026-12-15T23:02:00.000Z",
+      "reportedAt": "2026-12-15T23:02:00.000Z",
+      "verifiedAt": "2026-12-20T14:41:54.960Z"
     },
     {
       "id": "vip-il",
@@ -489,17 +489,17 @@
       "locationMode": "verified_in_capital",
       "lat": 31.7784,
       "lon": 35.2034,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: Prime Minister’s Office).",
-      "nextScheduledText": "Next: Reported schedule (14 December) — Trump to meet Israel's Prime Minister Gadi Eisenkot",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Prime Minister’s Office).",
+      "nextScheduledText": "Next: Reported schedule (17 December) — Israeli PM Eisenkot to meet Trump on December 22, his office says",
       "sourceType": "Official",
-      "sourceName": "GOV.IL",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uTUc4cFl0WmV3LVA0X0gwMGt2VE5xRXMyUGxDdGtSVGJLeThkakdnYjV6ZW1Qdy1DLXI2QUNtVl9sZkVBSEFqWDZiLWJ5TXlqRXpuNU13V2JNZEg5YUlPdDE1UDVBdw?oc=5",
-      "headline": "PM Eisenkot Holds a Series of Diplomatic Calls with the Leaders of Italy, Ukraine, Greece, and Cyprus",
-      "evidenceSummary": "GOV.IL release (17 Dec): PM Eisenkot Holds a Series of Diplomatic Calls with the Leaders of Italy, Ukraine, Greece, and Cyprus.",
+      "sourceName": "Embassies.gov.il",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3NGRmlub0hiUlRTRUFUQWtwd3Z4MFo0c2JXZ1BsUUJlTGF6MTRodXAzVkdFeVZZU0JfNy1HZDBOYWVsQXB0QUNCZHNSb284bjA4S19DN2xGMTd3eGVMRWNDV3o1SFQxdDdOb0UyNWhLUlZvSHhlYXc0X2s2a1BxUXJKSERIOHcwdG1NczhsaEtScUUtTzNPaXd6UU1MR1M4YmJiNFNFZUI?oc=5",
+      "headline": "PM Eisenkot meets with US Ambassador to Israel Mike Huckabee",
+      "evidenceSummary": "Embassies.gov.il release (20 Dec): PM Eisenkot meets with US Ambassador to Israel Mike Huckabee.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-17T08:00:00.000Z",
-      "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.724Z"
+      "confirmedAt": "2026-12-20T12:54:49.000Z",
+      "reportedAt": "2026-12-20T12:54:49.000Z",
+      "verifiedAt": "2026-12-20T14:41:54.988Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.736Z"
+      "verifiedAt": "2026-12-20T14:41:55.038Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:38:09.000Z",
       "reportedAt": "2026-12-17T17:38:09.000Z",
-      "verifiedAt": "2026-12-20T05:25:39.770Z"
+      "verifiedAt": "2026-12-20T14:41:55.095Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.173Z"
+      "verifiedAt": "2026-12-20T14:41:55.479Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-14T18:51:00.000Z",
       "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.185Z"
+      "verifiedAt": "2026-12-20T14:41:55.487Z"
     },
     {
       "id": "vip-br",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T02:56:00.000Z",
       "reportedAt": "2026-12-16T02:56:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.204Z"
+      "verifiedAt": "2026-12-20T14:41:55.502Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-13T18:56:47.000Z",
       "reportedAt": "2026-12-13T18:56:47.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.242Z"
+      "verifiedAt": "2026-12-20T14:41:55.535Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.259Z"
+      "verifiedAt": "2026-12-20T14:41:55.558Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:40.271Z",
-      "verifiedAt": "2026-12-20T05:25:40.271Z"
+      "reportedAt": "2026-12-20T14:41:55.594Z",
+      "verifiedAt": "2026-12-20T14:41:55.594Z"
     },
     {
       "id": "vip-co",
@@ -764,21 +764,21 @@
       "cityCountry": "Bogotá, Colombia",
       "displayLocation": "Casa de Nariño, Bogotá, Colombia",
       "locationName": "Casa de Nariño, Bogotá, Colombia",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 4.5981,
       "lon": -74.0758,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Casa de Nariño).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkczTXNRa0J4ME11Wi1KcDZRdjVGRVNJNHc2SWlMSndtVGdjbnJmRlVIajViejluQ0RwWDhGT0tQVk45VDFOSG1DbU1GMUtTMW04OGJGeEJwajVqMTltRHRzV2w3VDllWjM5Z3llWXZwVklnU0NpM3V6NjQ3clVrN19IakhGMzJU?oc=5",
-      "headline": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
-      "evidenceSummary": "Yahoo report (15 Dec): Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says.",
+      "sourceType": "Default",
+      "sourceName": "presidencia.gov.co",
+      "sourceUrl": "https://www.presidencia.gov.co/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-15T10:08:40.000Z",
-      "reportedAt": "2026-12-15T10:08:40.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.608Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-20T14:41:55.935Z",
+      "verifiedAt": "2026-12-20T14:41:55.935Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.613Z"
+      "verifiedAt": "2026-12-20T14:41:55.961Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T10:43:27.000Z",
       "reportedAt": "2026-12-19T10:43:27.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.668Z"
+      "verifiedAt": "2026-12-20T14:41:55.995Z"
     },
     {
       "id": "vip-eg",
@@ -861,17 +861,17 @@
       "locationMode": "verified_travel",
       "lat": 25.7617,
       "lon": -80.1918,
-      "lastSeenText": "Last seen arriving in Miami, USA on 14 December; city-level location (event time unspecified).",
+      "lastSeenText": "Last seen in talks in Miami, USA on 14 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "الموقع الرسمي لرئاسة الجمهورية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc2cxY2R1RlRjWDVRN04xQkRmalZybjNVdkViYjNlWElyRXREaGxNWjlaQlNlcE5qWU5FRHRzN2c3RmZOMHpUVVlUdmFuM1VPTjdtcFctWG1pS054RF9pYlhndnFWOU5hT2hWaEt5Q1Bnc1lEdzdGeDF5UnhBNFpJSml0SWlvUnd4UlItR25rRGxub2dzVG9IRnBGMFJHSk5pUHBRYVA2b2Z4Rkp5T2NWQjZDNHhhQk9kaGxuR2Y0R1NycUFGMm1rV1pDbExsdm5hWTBBQ0JkTFF1TDh0ZDJvMERVQS05dHQyRjd2X0xaY3lIRGVVQW02NHZZUnZ6RHpZQXc?oc=5",
-      "headline": "President El-Sisi Arrives in Miami to Participate in the G20 Summit",
-      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Arrives in Miami to Participate in the G20 Summit.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU2dvQm1HSy1ncDZIZXFza2E5enRHTDNQd1l4R0tKSHlUOF9QNkZxUjYxSFVjTzVkYzlYWk8teGZuLVpzaWlsTXliVmdwUThUcDR5NFJod0R6ZTZRSWItd1FVSWx6THJySTYzSTdoamMxcjJITU1EdFZfX01iQlpJZTIyYk4wR3Z5NnN3b3VMVVQ1MmNyXzNUSms3TVY4UFVWclRlbm5TMTVnZ2Q4aHlNM1JjUzF1Vm0xMmVJbnRQMGMzOEdoR0lHSFlkemE5RXZUY1plLW1mV2d1MXJtTmhWU2hMWmVQajNYenhMZlhIWUE4T0xyWENrMkstX2lPYTRkQlhoeQ?oc=5",
+      "headline": "President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida",
+      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-14T03:05:00.000Z",
-      "reportedAt": "2026-12-14T03:05:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.724Z"
+      "confirmedAt": "2026-12-14T18:46:00.000Z",
+      "reportedAt": "2026-12-14T18:46:00.000Z",
+      "verifiedAt": "2026-12-20T14:41:56.052Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.729Z"
+      "verifiedAt": "2026-12-20T14:41:56.069Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-20T05:25:40.731Z"
+      "verifiedAt": "2026-12-20T14:41:56.106Z"
     },
     {
       "id": "vip-rw",
@@ -954,17 +954,17 @@
       "locationMode": "verified_in_capital",
       "lat": -1.9441,
       "lon": 30.0619,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Urugwiro Village).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Urugwiro Village).",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Embassy of Rwanda in USA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0lyNVpNU0dPRC1vSEliWHhSdmE1MjZ2M09sSnl6RFg1d1U0bWtNSGVNYm5reGd4eTI5QW1yMjlLZnpsSFFHWkNfMk1POHFxNkYtMHBoMVd5RThXVnFIMlBNN21RVG5jM0w4ay1ocHAySExOSExiSVROamVkNk5Cb2hyX1FPLXVsZEo4aHduRUkyNVdvbF83d1ZzWVR2MDZaTVdSblFSMA?oc=5",
-      "headline": "President Kagame in conversation with H.R. McMaster",
-      "evidenceSummary": "Embassy of Rwanda in USA release (18 Dec): President Kagame in conversation with H.R. McMaster.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-18T01:53:52.000Z",
-      "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-20T05:25:41.056Z"
+      "sourceType": "News",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGtxU2FtNHc1NDlUZ0pVdmZ3TXVJSnlDNFRvOGJHRlVPTGNPQ29OZk81RkxQUG9zSUhzWS03UEgyNVJuZ21xOE5nMzRNaWROc3RZdUppZm1aY3dwNWptT01xc01GUzNOeENhV1VwT2tPcWplMXJKV21Hd2NITWNOZk5oMk9XYWYt?oc=5",
+      "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "evidenceSummary": "Yahoo report (16 Dec): Kagame hits back at EU over sanctions on Rwanda's new mining minister.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-16T07:38:00.000Z",
+      "reportedAt": "2026-12-16T07:38:00.000Z",
+      "verifiedAt": "2026-12-20T14:41:56.416Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:41.083Z",
-      "verifiedAt": "2026-12-20T05:25:41.083Z"
+      "reportedAt": "2026-12-20T14:41:56.538Z",
+      "verifiedAt": "2026-12-20T14:41:56.538Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:41.175Z",
-      "verifiedAt": "2026-12-20T05:25:41.175Z"
+      "reportedAt": "2026-12-20T14:41:56.571Z",
+      "verifiedAt": "2026-12-20T14:41:56.571Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:41.177Z",
-      "verifiedAt": "2026-12-20T05:25:41.177Z"
+      "reportedAt": "2026-12-20T14:41:56.642Z",
+      "verifiedAt": "2026-12-20T14:41:56.642Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-20T05:25:41.202Z"
+      "verifiedAt": "2026-12-20T14:41:56.647Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:41.222Z",
-      "verifiedAt": "2026-12-20T05:25:41.222Z"
+      "reportedAt": "2026-12-20T14:41:56.914Z",
+      "verifiedAt": "2026-12-20T14:41:56.914Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:41.526Z"
+      "verifiedAt": "2026-12-20T14:41:56.994Z"
     },
     {
       "id": "vip-pk",
@@ -1172,7 +1172,7 @@
       "lat": 33.6844,
       "lon": 73.0479,
       "lastSeenText": "Unable to determine current location.",
-      "nextScheduledText": null,
+      "nextScheduledText": "Next: Reported schedule (20 December) — Pakistan's Shehbaz Sharif to visit Oman for key talks",
       "sourceType": "Default",
       "sourceName": "pmo.gov.pk",
       "sourceUrl": "https://pmo.gov.pk/",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:41.527Z",
-      "verifiedAt": "2026-12-20T05:25:41.527Z"
+      "reportedAt": "2026-12-20T14:41:57.048Z",
+      "verifiedAt": "2026-12-20T14:41:57.048Z"
     },
     {
       "id": "vip-bd",
@@ -1212,7 +1212,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T17:29:46.000Z",
       "reportedAt": "2026-12-17T17:29:46.000Z",
-      "verifiedAt": "2026-12-20T05:25:41.548Z"
+      "verifiedAt": "2026-12-20T14:41:57.144Z"
     }
   ]
 }

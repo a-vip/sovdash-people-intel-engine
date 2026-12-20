@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:25:43.994Z",
+  "updatedAt": "2026-12-20T14:41:59.690Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 14,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T18:22:29.000Z",
       "reportedAt": "2026-12-19T18:22:29.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.054Z"
+      "verifiedAt": "2026-12-20T14:41:57.638Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:09:00.000Z",
       "reportedAt": "2026-12-18T10:09:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.054Z"
+      "verifiedAt": "2026-12-20T14:41:57.638Z"
     },
     {
       "id": "tech-huang",
@@ -86,17 +86,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.3708,
       "lon": -122.0375,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 19 December (base: NVIDIA Voyager Campus).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Fortune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTHFXcWI2eVdCSzkyWFdQVm5WUGlreGlxVzhEdEJLaGFUZWFkeVlwcHdCdnpXbmx1VkVUYTl2WVY5anRVTDN5TjFKMUxwWEdzUkdmdGNtX2tLd2JHeWVNNUt4SXk3dzNPd0ZjZTNIWk1Va3NzVG1VUVJ2cmRHYVVpOGVZS2Q1Z24wd1g4aWlfNjgxdDFB?oc=5",
-      "headline": "Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?",
-      "evidenceSummary": "Fortune report (19 Dec): Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day?.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-19T11:00:00.000Z",
-      "reportedAt": "2026-12-19T11:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.054Z"
+      "sourceType": "Official",
+      "sourceName": "NVIDIA Newsroom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1hDZUpabjBkak15UEJfMFozMEIwd2FKc3hxRDh4MkV5X3ZUZTdTcjVCMGJubmc5ODRxTDV4NGM1TklRQzhGaHFUaVN0R0Zzd1hCemswRzBZTFNheXlZSk1scDU4X0prVVp1NFFfdl9IMTNOOTlsY29sdFBZZUpPaVd4RQ?oc=5",
+      "headline": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+      "evidenceSummary": "NVIDIA Newsroom release (17 Dec): NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-17T06:51:16.000Z",
+      "reportedAt": "2026-12-17T06:51:16.000Z",
+      "verifiedAt": "2026-12-20T14:41:57.639Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T16:00:08.000Z",
       "reportedAt": "2026-12-18T16:00:08.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.054Z"
+      "verifiedAt": "2026-12-20T14:41:57.639Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:42.054Z",
-      "verifiedAt": "2026-12-20T05:25:42.054Z"
+      "reportedAt": "2026-12-20T14:41:57.639Z",
+      "verifiedAt": "2026-12-20T14:41:57.639Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:42.055Z",
-      "verifiedAt": "2026-12-20T05:25:42.055Z"
+      "reportedAt": "2026-12-20T14:41:57.639Z",
+      "verifiedAt": "2026-12-20T14:41:57.639Z"
     },
     {
       "id": "tech-nadella",
@@ -219,8 +219,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:42.466Z",
-      "verifiedAt": "2026-12-20T05:25:42.466Z"
+      "reportedAt": "2026-12-20T14:41:58.073Z",
+      "verifiedAt": "2026-12-20T14:41:58.073Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-13T18:00:00.000Z",
       "reportedAt": "2026-12-13T18:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.548Z"
+      "verifiedAt": "2026-12-20T14:41:58.128Z"
     },
     {
       "id": "tech-cook",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.565Z"
+      "verifiedAt": "2026-12-20T14:41:58.137Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:42.576Z",
-      "verifiedAt": "2026-12-20T05:25:42.576Z"
+      "reportedAt": "2026-12-20T14:41:58.192Z",
+      "verifiedAt": "2026-12-20T14:41:58.192Z"
     },
     {
       "id": "tech-ellison",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.615Z"
+      "verifiedAt": "2026-12-20T14:41:58.217Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:29:13.000Z",
       "reportedAt": "2026-12-15T22:29:13.000Z",
-      "verifiedAt": "2026-12-20T05:25:42.635Z"
+      "verifiedAt": "2026-12-20T14:41:58.253Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:42.849Z",
-      "verifiedAt": "2026-12-20T05:25:42.849Z"
+      "reportedAt": "2026-12-20T14:41:58.488Z",
+      "verifiedAt": "2026-12-20T14:41:58.488Z"
     },
     {
       "id": "tech-luckey",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T00:00:00.000Z",
       "reportedAt": "2026-12-16T00:00:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.017Z"
+      "verifiedAt": "2026-12-20T14:41:58.644Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.022Z"
+      "verifiedAt": "2026-12-20T14:41:58.652Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.040Z"
+      "verifiedAt": "2026-12-20T14:41:58.749Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.105Z",
-      "verifiedAt": "2026-12-20T05:25:43.105Z"
+      "reportedAt": "2026-12-20T14:41:58.768Z",
+      "verifiedAt": "2026-12-20T14:41:58.768Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T08:02:50.000Z",
       "reportedAt": "2026-12-19T08:02:50.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.165Z"
+      "verifiedAt": "2026-12-20T14:41:58.773Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.257Z",
-      "verifiedAt": "2026-12-20T05:25:43.257Z"
+      "reportedAt": "2026-12-20T14:41:58.908Z",
+      "verifiedAt": "2026-12-20T14:41:58.908Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T02:33:33.000Z",
       "reportedAt": "2026-12-17T02:33:33.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.413Z"
+      "verifiedAt": "2026-12-20T14:41:59.088Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-20T05:25:43.417Z"
+      "verifiedAt": "2026-12-20T14:41:59.124Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.482Z",
-      "verifiedAt": "2026-12-20T05:25:43.482Z"
+      "reportedAt": "2026-12-20T14:41:59.136Z",
+      "verifiedAt": "2026-12-20T14:41:59.136Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.517Z",
-      "verifiedAt": "2026-12-20T05:25:43.517Z"
+      "reportedAt": "2026-12-20T14:41:59.201Z",
+      "verifiedAt": "2026-12-20T14:41:59.201Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.566Z",
-      "verifiedAt": "2026-12-20T05:25:43.566Z"
+      "reportedAt": "2026-12-20T14:41:59.223Z",
+      "verifiedAt": "2026-12-20T14:41:59.223Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T05:25:43.636Z",
-      "verifiedAt": "2026-12-20T05:25:43.636Z"
+      "reportedAt": "2026-12-20T14:41:59.315Z",
+      "verifiedAt": "2026-12-20T14:41:59.315Z"
     }
   ]
 }
