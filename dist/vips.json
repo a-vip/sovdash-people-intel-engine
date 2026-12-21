@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T23:44:13.752Z",
+  "updatedAt": "2026-12-21T05:58:28.893Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 30,
+  "confirmedCount": 31,
   "verifiedTravelCount": 7,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T22:13:03.000Z",
       "reportedAt": "2026-12-20T22:13:03.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.481Z"
+      "verifiedAt": "2026-12-21T05:58:23.393Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.503Z"
+      "verifiedAt": "2026-12-21T05:58:23.416Z"
     },
     {
       "id": "vip-fr",
@@ -87,7 +87,7 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "lastSeenText": "Last seen in talks in Paris, France on 16 December; city-level location (event time unspecified).",
-      "nextScheduledText": "Next: Reported schedule (20 December) — French President Macron to visit Lebanon for talks with top officials",
+      "nextScheduledText": "Next: Reported schedule (20 December) — Macron expected to visit French UN peacekeepers in Lebanon on Monday",
       "sourceType": "News",
       "sourceName": "The Kyiv Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGpzQ1M1Zzc3MTlhbVRlV3lpSHJSR1Mzdk1iaGhzVzNGR1JScFFVZS1xeHR1V3Y5M0JheW5aeVdRUFo0MFhwZXFqUlhuV0FsYWI5MjJoSzhhbktBN0RQc1RIcWNqVHZNQThEV0Z3Z1d0Q3Fud2dTVHJJeGFTLVZLQkwydWR1X2hGNy1BRFc3cw?oc=5",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.505Z"
+      "verifiedAt": "2026-12-21T05:58:23.418Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.507Z"
+      "verifiedAt": "2026-12-21T05:58:23.419Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T11:48:14.000Z",
       "reportedAt": "2026-12-20T11:48:14.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.508Z"
+      "verifiedAt": "2026-12-21T05:58:23.421Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T07:15:13.000Z",
       "reportedAt": "2026-12-18T07:15:13.000Z",
-      "verifiedAt": "2026-12-20T23:44:08.510Z"
+      "verifiedAt": "2026-12-21T05:58:23.423Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.113Z"
+      "verifiedAt": "2026-12-21T05:58:24.022Z"
     },
     {
       "id": "vip-ru",
@@ -241,17 +241,17 @@
       "locationMode": "verified_in_capital",
       "lat": 55.752,
       "lon": 37.6175,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: The Kremlin).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: The Kremlin).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Президент России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLQTcxQzhub0ZrRlQ4MEJ2NGpfSEhHc1E1cGRvRUhsbVNCcjVwWlVJcmZhbHhGVDk0d3J3amZrS1ltRTFtckFMdm1HODdaTzR2SW5rQnppWkR0MUxsYi01QzdOdw?oc=5",
-      "headline": "Vladimir Putin had a telephone conversation with Georgy Kamanin",
-      "evidenceSummary": "Президент России release (16 Dec): Vladimir Putin had a telephone conversation with Georgy Kamanin.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-16T14:34:11.000Z",
-      "reportedAt": "2026-12-16T14:34:11.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.126Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fVHZFZVJaNGM3NnFOaEJ1ZnJ1U2JSajM5WWtTdWlqeW0ya3hvQ0E2MDZ2TnFId3RKM3RaMnlNOVdyclZSSlRpWGs0R05DWTNkam4wTEJFMzR4M01U?oc=5",
+      "headline": "On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS leaders and a meeting of the Supreme Eurasian Economic Council in St Petersburg",
+      "evidenceSummary": "Президент России release (19 Dec): On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS leaders and a meeting of the Supreme Eurasian Economic Council in St Petersburg.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-19T04:37:18.000Z",
+      "reportedAt": "2026-12-19T04:37:18.000Z",
+      "verifiedAt": "2026-12-21T05:58:24.033Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-17T07:09:00.000Z",
       "reportedAt": "2026-12-17T07:09:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.135Z"
+      "verifiedAt": "2026-12-21T05:58:24.052Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:05:00.000Z",
       "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.140Z"
+      "verifiedAt": "2026-12-21T05:58:24.058Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.148Z"
+      "verifiedAt": "2026-12-21T05:58:24.068Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:09.199Z",
-      "verifiedAt": "2026-12-20T23:44:09.199Z"
+      "reportedAt": "2026-12-21T05:58:24.082Z",
+      "verifiedAt": "2026-12-21T05:58:24.082Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.591Z"
+      "verifiedAt": "2026-12-21T05:58:24.544Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.642Z"
+      "verifiedAt": "2026-12-21T05:58:24.573Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T23:02:00.000Z",
       "reportedAt": "2026-12-15T23:02:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.647Z"
+      "verifiedAt": "2026-12-21T05:58:24.584Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T18:17:54.000Z",
       "reportedAt": "2026-12-20T18:17:54.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.663Z"
+      "verifiedAt": "2026-12-21T05:58:24.591Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.672Z"
+      "verifiedAt": "2026-12-21T05:58:24.597Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T18:08:09.000Z",
       "reportedAt": "2026-12-20T18:08:09.000Z",
-      "verifiedAt": "2026-12-20T23:44:09.675Z"
+      "verifiedAt": "2026-12-21T05:58:24.628Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.066Z"
+      "verifiedAt": "2026-12-21T05:58:25.049Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-14T18:51:00.000Z",
       "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.104Z"
+      "verifiedAt": "2026-12-21T05:58:25.057Z"
     },
     {
       "id": "vip-br",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T02:45:00.000Z",
       "reportedAt": "2026-12-16T02:45:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.143Z"
+      "verifiedAt": "2026-12-21T05:58:25.066Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T09:38:00.000Z",
       "reportedAt": "2026-12-16T09:38:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.149Z"
+      "verifiedAt": "2026-12-21T05:58:25.086Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.154Z"
+      "verifiedAt": "2026-12-21T05:58:25.089Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:10.186Z",
-      "verifiedAt": "2026-12-20T23:44:10.186Z"
+      "reportedAt": "2026-12-21T05:58:25.104Z",
+      "verifiedAt": "2026-12-21T05:58:25.104Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:10.492Z",
-      "verifiedAt": "2026-12-20T23:44:10.492Z"
+      "reportedAt": "2026-12-21T05:58:25.438Z",
+      "verifiedAt": "2026-12-21T05:58:25.438Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.519Z"
+      "verifiedAt": "2026-12-21T05:58:25.531Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T10:43:27.000Z",
       "reportedAt": "2026-12-19T10:43:27.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.580Z"
+      "verifiedAt": "2026-12-21T05:58:25.559Z"
     },
     {
       "id": "vip-eg",
@@ -861,17 +861,17 @@
       "locationMode": "verified_travel",
       "lat": 25.7617,
       "lon": -80.1918,
-      "lastSeenText": "Last seen arriving in Miami, USA on 14 December; city-level location (event time unspecified).",
+      "lastSeenText": "Last seen in talks in Miami, USA on 14 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "الموقع الرسمي لرئاسة الجمهورية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc2cxY2R1RlRjWDVRN04xQkRmalZybjNVdkViYjNlWElyRXREaGxNWjlaQlNlcE5qWU5FRHRzN2c3RmZOMHpUVVlUdmFuM1VPTjdtcFctWG1pS054RF9pYlhndnFWOU5hT2hWaEt5Q1Bnc1lEdzdGeDF5UnhBNFpJSml0SWlvUnd4UlItR25rRGxub2dzVG9IRnBGMFJHSk5pUHBRYVA2b2Z4Rkp5T2NWQjZDNHhhQk9kaGxuR2Y0R1NycUFGMm1rV1pDbExsdm5hWTBBQ0JkTFF1TDh0ZDJvMERVQS05dHQyRjd2X0xaY3lIRGVVQW02NHZZUnZ6RHpZQXc?oc=5",
-      "headline": "President El-Sisi Arrives in Miami to Participate in the G20 Summit",
-      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Arrives in Miami to Participate in the G20 Summit.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU2dvQm1HSy1ncDZIZXFza2E5enRHTDNQd1l4R0tKSHlUOF9QNkZxUjYxSFVjTzVkYzlYWk8teGZuLVpzaWlsTXliVmdwUThUcDR5NFJod0R6ZTZRSWItd1FVSWx6THJySTYzSTdoamMxcjJITU1EdFZfX01iQlpJZTIyYk4wR3Z5NnN3b3VMVVQ1MmNyXzNUSms3TVY4UFVWclRlbm5TMTVnZ2Q4aHlNM1JjUzF1Vm0xMmVJbnRQMGMzOEdoR0lHSFlkemE5RXZUY1plLW1mV2d1MXJtTmhWU2hMWmVQajNYenhMZlhIWUE4T0xyWENrMkstX2lPYTRkQlhoeQ?oc=5",
+      "headline": "President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida",
+      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-14T03:05:00.000Z",
-      "reportedAt": "2026-12-14T03:05:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.604Z"
+      "confirmedAt": "2026-12-14T18:46:00.000Z",
+      "reportedAt": "2026-12-14T18:46:00.000Z",
+      "verifiedAt": "2026-12-21T05:58:25.560Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.609Z"
+      "verifiedAt": "2026-12-21T05:58:25.599Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.680Z"
+      "verifiedAt": "2026-12-21T05:58:25.631Z"
     },
     {
       "id": "vip-rw",
@@ -961,10 +961,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0lyNVpNU0dPRC1vSEliWHhSdmE1MjZ2M09sSnl6RFg1d1U0bWtNSGVNYm5reGd4eTI5QW1yMjlLZnpsSFFHWkNfMk1POHFxNkYtMHBoMVd5RThXVnFIMlBNN21RVG5jM0w4ay1ocHAySExOSExiSVROamVkNk5Cb2hyX1FPLXVsZEo4aHduRUkyNVdvbF83d1ZzWVR2MDZaTVdSblFSMA?oc=5",
       "headline": "President Kagame in conversation with H.R. McMaster",
       "evidenceSummary": "Embassy of Rwanda in USA release (18 Dec): President Kagame in conversation with H.R. McMaster.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-20T23:44:10.946Z"
+      "verifiedAt": "2026-12-21T05:58:25.959Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.000Z",
-      "verifiedAt": "2026-12-20T23:44:11.000Z"
+      "reportedAt": "2026-12-21T05:58:26.002Z",
+      "verifiedAt": "2026-12-21T05:58:26.002Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.091Z",
-      "verifiedAt": "2026-12-20T23:44:11.091Z"
+      "reportedAt": "2026-12-21T05:58:26.029Z",
+      "verifiedAt": "2026-12-21T05:58:26.029Z"
     },
     {
       "id": "vip-my",
@@ -1043,21 +1043,21 @@
       "cityCountry": "Putrajaya / Kuala Lumpur, Malaysia",
       "displayLocation": "Perdana Putra, Putrajaya / Kuala Lumpur, Malaysia",
       "locationName": "Perdana Putra, Putrajaya / Kuala Lumpur, Malaysia",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 2.9264,
       "lon": 101.6964,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 17 December (base: Perdana Putra).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "pmo.gov.my",
-      "sourceUrl": "https://www.pmo.gov.my/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Hindustan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWZ5OEE3dlM4djkyellnSldOOHJjRUc4OU9ycEZnWENKLUNTaFNUaTdjSFEzdi1mbGgxUm9LOVdYSk9YcnNUNUF3MmV3bTYxcElxSENTU1ZPLW94dHFPT3RMYTlXU1NWSUpvUEM3Vkd4OHZjcWN3MjBGU3JYcFRuUGpMTng1ODlRanNJdDNJOVc5RHBybFpjZ2NUYnd0U1F2S2JOVWJfT0Z0aDNnaTA4b0NzSDVZV2VHeGZ1QlBER3NIcUdZdi1yWXQ5QXA0MEI2cnfSAdcBQVVfeXFMTjVQMU9WdW53Tmx4UGNOTGJrbXNET1RKaXowMmFRUmoxX2xNUkVIbUdqZXI5amhvNVlwLUJOU2ozd3FScWdaazZfcmV3QndaYXpNNkMyQlllY19TeWdlX01Pek9RRkhkVzZveGtoNTJFel9PcTZYN1hyQjc0LTMtaEphamp0Ti1fZnJrdEpNVE54YjlMWTNKV2pSc0ZIRFJhVnFJaWg0NUxiY2RPTEJ4dEo0TlYzV0hIMlBESnF5bEFzZFRWRW8tMXBudHlKV3hjS2c0ZE5qY2M?oc=5",
+      "headline": "Malaysian PM Anwar Ibrahim says attempts to topple government ‘put on hold’ | World News",
+      "evidenceSummary": "Hindustan Times report (17 Dec): Malaysian PM Anwar Ibrahim says attempts to topple government ‘put on hold’ | World News.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.130Z",
-      "verifiedAt": "2026-12-20T23:44:11.130Z"
+      "confirmedAt": "2026-12-17T08:10:17.000Z",
+      "reportedAt": "2026-12-17T08:10:17.000Z",
+      "verifiedAt": "2026-12-21T05:58:26.080Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-20T23:44:11.153Z"
+      "verifiedAt": "2026-12-21T05:58:26.097Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.180Z",
-      "verifiedAt": "2026-12-20T23:44:11.180Z"
+      "reportedAt": "2026-12-21T05:58:26.119Z",
+      "verifiedAt": "2026-12-21T05:58:26.119Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-20T23:44:11.385Z"
+      "verifiedAt": "2026-12-21T05:58:26.402Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.451Z",
-      "verifiedAt": "2026-12-20T23:44:11.451Z"
+      "reportedAt": "2026-12-21T05:58:26.468Z",
+      "verifiedAt": "2026-12-21T05:58:26.468Z"
     },
     {
       "id": "vip-bd",
@@ -1211,8 +1211,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-20T23:44:11.453Z",
-      "verifiedAt": "2026-12-20T23:44:11.453Z"
+      "reportedAt": "2026-12-21T05:58:26.486Z",
+      "verifiedAt": "2026-12-21T05:58:26.486Z"
     }
   ]
 }
