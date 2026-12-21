@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T05:58:28.893Z",
+  "updatedAt": "2026-12-21T18:00:35.546Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 14,
+  "confirmedCount": 15,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T05:29:42.000Z",
       "reportedAt": "2026-12-21T05:29:42.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.956Z"
+      "verifiedAt": "2026-12-21T18:00:33.503Z"
     },
     {
       "id": "tech-amodei",
@@ -62,10 +62,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5",
       "headline": "Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever",
       "evidenceSummary": "Business Insider report (18 Dec): Anthropic CEO Dario Amodei says he thinks of Claude as a golden retriever.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-18T10:09:00.000Z",
       "reportedAt": "2026-12-18T10:09:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.957Z"
+      "verifiedAt": "2026-12-21T18:00:33.504Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T06:51:16.000Z",
       "reportedAt": "2026-12-17T06:51:16.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.957Z"
+      "verifiedAt": "2026-12-21T18:00:33.504Z"
     },
     {
       "id": "tech-musk",
@@ -124,10 +124,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1h6VDRvVk82R1duS1VFcWYtNHk4eTFRVFdGM3BOaWIyUUZ3bm4xa3dpcUpFMGVrdzUxbGxsMkU3dnJTOXJmWjZ0TUtjU0paZGN4V2VjM2UxT2FRQXVwR1FtcnRibVI4Zk5sMHRmbnYzem9iejBQRmNvcnp2dkVDak85MTdoc2tzS3B0SDRGZFZwazlJ?oc=5",
       "headline": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
       "evidenceSummary": "Yahoo Finance report (18 Dec): Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-18T16:00:08.000Z",
       "reportedAt": "2026-12-18T16:00:08.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.957Z"
+      "verifiedAt": "2026-12-21T18:00:33.504Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.957Z",
-      "verifiedAt": "2026-12-21T05:58:26.957Z"
+      "reportedAt": "2026-12-21T18:00:33.504Z",
+      "verifiedAt": "2026-12-21T18:00:33.504Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.957Z",
-      "verifiedAt": "2026-12-21T05:58:26.957Z"
+      "reportedAt": "2026-12-21T18:00:33.504Z",
+      "verifiedAt": "2026-12-21T18:00:33.504Z"
     },
     {
       "id": "tech-nadella",
@@ -206,21 +206,21 @@
       "cityCountry": "Redmond / Seattle, USA",
       "displayLocation": "Microsoft Redmond Campus, Redmond / Seattle, USA",
       "locationName": "Microsoft Redmond Campus, Redmond / Seattle, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 47.674,
       "lon": -122.1215,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Microsoft Redmond Campus).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "news.microsoft.com",
-      "sourceUrl": "https://news.microsoft.com/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:27.344Z",
-      "verifiedAt": "2026-12-21T05:58:27.344Z"
+      "sourceType": "News",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVpoOUdiX252N3JzZkxyNUlFc3l3N2J5Tk5mblJFUk52cW9XcnRLWEdzbnkyU0U5YUxySUdUdXdqMGNLRVBTRWhiT2RqNk9wMFhTYXpfekxneHB4YTNGMnBodTgzUDhSN3RidC10TnhVTWVPRjhlclRMMTY1N3ljZ1ZSM2pZMXBKNkVodEVpcUVQRlg3b3l3?oc=5",
+      "headline": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’",
+      "evidenceSummary": "Yahoo Finance report (21 Dec): Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-21T04:13:00.000Z",
+      "reportedAt": "2026-12-21T04:13:00.000Z",
+      "verifiedAt": "2026-12-21T18:00:33.887Z"
     },
     {
       "id": "tech-zuck",
@@ -245,13 +245,13 @@
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEhHRTFFb0UzM2lUZjZmT01ZbGRtSDBwVzNMWDVYOGdxRXo1N0VhTmNsMFBsOGp6U2h0WXdudnBCaS15cW1FdmF5VjV2VDZ4R2dDQTJNa1RzSVdwV2tIVHV4OWtublZVbk02RXBGRFMyUmpvZlc0R2w3c3NoSFV4WjczODF2X3MxVkE5cWlHVmIyRVdJdld2ODJn?oc=5",
-      "headline": "Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person",
-      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-18T10:05:00.000Z",
-      "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.445Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW9yT1l2cVRwZkNwZFZoblAwWmVoN1JNbWg1cjd2V2NwTTE1YS1seC14ZzEtWVpVNER6MG81ZGptc3dsWkduVTlqZUEySDBVV2lTaENHQzJiZTZWZGdiblpWQ0Vrc3lBek5jY2d1UjhhU211OWJIcFV6OVpqMUhhRVdYZnJRMmo3YXdoaVRBczlUNHhaQkpr?oc=5",
+      "headline": "Mark Zuckerberg announces the birth of his son and shares baby’s name",
+      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces the birth of his son and shares baby’s name.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-18T10:38:00.000Z",
+      "reportedAt": "2026-12-18T10:38:00.000Z",
+      "verifiedAt": "2026-12-21T18:00:34.000Z"
     },
     {
       "id": "tech-cook",
@@ -273,7 +273,7 @@
       "lat": 37.3346,
       "lon": -122.009,
       "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Apple Park).",
-      "nextScheduledText": "Next: Reported schedule (14 December) — Apple CEO Tim Cook meets PM Modi in Miami ahead of G20 summit | #shorts | Hindustan Times",
+      "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Yahoo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU05ncVd0NG5sTmJpb0hhWEFPZ0twek1kSF9kQmhxajZlVkRadVZva2ItVUxTbFExdVFlUW9MM1E2WnQzWEh5aUh0QnFXTk14YjJGTkRGVXM4aW9HSUxmRFFZSzRCSUttakJPSEVuZm1KWmhJbEgtVmFzamI2bmdlUUduNkV0QkNyZjNrWUp3?oc=5",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.459Z"
+      "verifiedAt": "2026-12-21T18:00:34.006Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:27.465Z",
-      "verifiedAt": "2026-12-21T05:58:27.465Z"
+      "reportedAt": "2026-12-21T18:00:34.011Z",
+      "verifiedAt": "2026-12-21T18:00:34.011Z"
     },
     {
       "id": "tech-ellison",
@@ -335,7 +335,7 @@
       "lat": 30.242,
       "lon": -97.721,
       "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Oracle Austin Campus).",
-      "nextScheduledText": "Next: Reported schedule (14 December) — Larry Ellison Back In Top-10 Richest As Oracle Rallies Ahead Of Earnings—Adding $5 Billion To His Net Worth",
+      "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Forbes",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWFRLTBTUkhnZVEyNDBOSWNzSWtDQklVbVh6Z1VkQ0QyZm5TR25hVUJ2bUFYWEJqZ1pPTEJEMUtBSzZOWVlpWXJDaTNEZGRUMEU2aTcwT0ZPVFRBX3BlYzBwR2N2SG02bjVXbWdnVGFENVltN1hoVjFIbzVDU0ZOSE1yUWVxSWJENVluR0htdTBnemR3Rzg2M0xhMXJmcjZsQ0EzRVJKeWlwN1VuaHlzNENjN3lldi1qTkZhQndMZTBiVjJKWEhFZWVjWXhyNGlUM3A0?oc=5",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.469Z"
+      "verifiedAt": "2026-12-21T18:00:34.032Z"
     },
     {
       "id": "tech-karp",
@@ -365,17 +365,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.7392,
       "lon": -104.9903,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 15 December (base: Palantir HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Palantir HQ).",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Palantir Investor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY05ZcVcxZ3lpOWVDZzhlWTBaYUJGSHBQX0lhTDVGc1JzS3pYMkd6ck5jbmpldXFIZm1oaEY5c1B2d2p0T21xcGJReTgxVlc5dGJaVTN4OXdwaDZuVE9sd3NtMnpCdG5sWWx3SExfLUhKRFdnbmZqS25fbDV4WGx6VVZvX1BoU3JzMzdtXzAzV3JWR0c0U3FJLVpremxqVXNOSmlOTVhFTUZWVFNBVnlCbDZjYjJCbmtlSWlpMzBadThjb1BPYjNHcEh3S3d1eFdoS2lvMDB5WEJfSG4yTUpsSWNwTjdUYkJOSDBDOGhjRGNRU3d2bzRJ?oc=5",
-      "headline": "Palantir IR",
-      "evidenceSummary": "Palantir Investor release (15 Dec): Palantir IR.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-15T22:29:13.000Z",
-      "reportedAt": "2026-12-15T22:29:13.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.476Z"
+      "sourceType": "News",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
+      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
+      "evidenceSummary": "Business Insider report (21 Dec): Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-21T15:51:00.000Z",
+      "reportedAt": "2026-12-21T15:51:00.000Z",
+      "verifiedAt": "2026-12-21T18:00:34.060Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:27.806Z",
-      "verifiedAt": "2026-12-21T05:58:27.806Z"
+      "reportedAt": "2026-12-21T18:00:34.409Z",
+      "verifiedAt": "2026-12-21T18:00:34.409Z"
     },
     {
       "id": "tech-luckey",
@@ -430,14 +430,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Anduril Costa Mesa HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Bloomberg",
+      "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGt6Rk8wUlpEejQzV2l3eWRzR2JpNEhyRkN5YkMtd0Y1elJEQy1wWFFDdzFHUWVyOWdiN1hab09LQTdqNFI2bkR0VGx2YXI5UjM1OHZoU0xfaE1td2hXSHVkcGJGODBxazhYM0JFTmRJTFZJdUJudWdRRkNjZGZzeFVQSzk4RDlBY3RpMzFJc1pEYW1uSmNENGQyc2ZoNTZBdFYtdVNQUQ?oc=5",
       "headline": "Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China",
-      "evidenceSummary": "Bloomberg report (16 Dec): Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China.",
+      "evidenceSummary": "Bloomberg.com report (16 Dec): Watch Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-16T00:00:00.000Z",
-      "reportedAt": "2026-12-16T00:00:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.911Z"
+      "confirmedAt": "2026-12-16T17:08:53.000Z",
+      "reportedAt": "2026-12-16T17:08:53.000Z",
+      "verifiedAt": "2026-12-21T18:00:34.470Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.961Z"
+      "verifiedAt": "2026-12-21T18:00:34.491Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:27.964Z"
+      "verifiedAt": "2026-12-21T18:00:34.514Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:27.975Z",
-      "verifiedAt": "2026-12-21T05:58:27.975Z"
+      "reportedAt": "2026-12-21T18:00:34.553Z",
+      "verifiedAt": "2026-12-21T18:00:34.553Z"
     },
     {
       "id": "tech-robinli",
@@ -551,17 +551,17 @@
       "locationMode": "verified_in_capital",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: Baidu Campus).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Baidu Campus).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vS1FscmdwYkhuX3hqRUpwblU2aTVISE1sZkZ1YWFOaTRuSFRtd2RIcE9MS2tuekRBZGxkQTZMUXNGa2dicVJwN1hHZm81dFhoOFVMYmRtSEJzMWVtTHk4cTh3?oc=5",
-      "headline": "Li Shangyi（Comedian）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (19 Dec): Li Shangyi（Comedian）_Baiduwiki.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bF9tWXAwZGVjU2R0NENXbktudzRTZGNDZXJSZmR2X1hTYm1sVVVqbjMyelByUEdEdnRsN0VIWHlHTWVldkdoUjFGX3NFa044QUtraTV5UkRZQnhjMXlNOQ?oc=5",
+      "headline": "Li Weiwei（Lyricist of the Large-Scale National Symphonic Work The Long March）_Baiduwiki",
+      "evidenceSummary": "百度百科 release (20 Dec): Li Weiwei（Lyricist of the Large-Scale National Symphonic Work The Long March）_Baiduwiki.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-19T08:02:50.000Z",
-      "reportedAt": "2026-12-19T08:02:50.000Z",
-      "verifiedAt": "2026-12-21T05:58:28.022Z"
+      "confirmedAt": "2026-12-20T14:31:18.000Z",
+      "reportedAt": "2026-12-20T14:31:18.000Z",
+      "verifiedAt": "2026-12-21T18:00:34.575Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:28.278Z",
-      "verifiedAt": "2026-12-21T05:58:28.278Z"
+      "reportedAt": "2026-12-21T18:00:34.825Z",
+      "verifiedAt": "2026-12-21T18:00:34.825Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T12:00:00.000Z",
       "reportedAt": "2026-12-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:28.292Z"
+      "verifiedAt": "2026-12-21T18:00:34.865Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:28.366Z"
+      "verifiedAt": "2026-12-21T18:00:34.898Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:28.376Z",
-      "verifiedAt": "2026-12-21T05:58:28.376Z"
+      "reportedAt": "2026-12-21T18:00:35.025Z",
+      "verifiedAt": "2026-12-21T18:00:35.025Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:28.489Z",
-      "verifiedAt": "2026-12-21T05:58:28.489Z"
+      "reportedAt": "2026-12-21T18:00:35.030Z",
+      "verifiedAt": "2026-12-21T18:00:35.030Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:28.508Z",
-      "verifiedAt": "2026-12-21T05:58:28.508Z"
+      "reportedAt": "2026-12-21T18:00:35.057Z",
+      "verifiedAt": "2026-12-21T18:00:35.057Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:28.566Z",
-      "verifiedAt": "2026-12-21T05:58:28.566Z"
+      "reportedAt": "2026-12-21T18:00:35.181Z",
+      "verifiedAt": "2026-12-21T18:00:35.181Z"
     }
   ]
 }

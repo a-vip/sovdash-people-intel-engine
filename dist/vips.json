@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T05:58:28.893Z",
+  "updatedAt": "2026-12-21T18:00:35.546Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 31,
+  "confirmedCount": 32,
   "verifiedTravelCount": 7,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T22:13:03.000Z",
       "reportedAt": "2026-12-20T22:13:03.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.393Z"
+      "verifiedAt": "2026-12-21T18:00:29.562Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T22:38:11.000Z",
       "reportedAt": "2026-12-15T22:38:11.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.416Z"
+      "verifiedAt": "2026-12-21T18:00:29.589Z"
     },
     {
       "id": "vip-fr",
@@ -87,7 +87,7 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "lastSeenText": "Last seen in talks in Paris, France on 16 December; city-level location (event time unspecified).",
-      "nextScheduledText": "Next: Reported schedule (20 December) — Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "nextScheduledText": "Next: Reported schedule (21 December) — France’s Macron to visit peacekeepers as tension rises in Lebanon",
       "sourceType": "News",
       "sourceName": "The Kyiv Independent",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGpzQ1M1Zzc3MTlhbVRlV3lpSHJSR1Mzdk1iaGhzVzNGR1JScFFVZS1xeHR1V3Y5M0JheW5aeVdRUFo0MFhwZXFqUlhuV0FsYWI5MjJoSzhhbktBN0RQc1RIcWNqVHZNQThEV0Z3Z1d0Q3Fud2dTVHJJeGFTLVZLQkwydWR1X2hGNy1BRFc3cw?oc=5",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T11:24:50.000Z",
       "reportedAt": "2026-12-16T11:24:50.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.418Z"
+      "verifiedAt": "2026-12-21T18:00:29.591Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T15:11:00.000Z",
       "reportedAt": "2026-12-15T15:11:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.419Z"
+      "verifiedAt": "2026-12-21T18:00:29.593Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T11:48:14.000Z",
       "reportedAt": "2026-12-20T11:48:14.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.421Z"
+      "verifiedAt": "2026-12-21T18:00:29.596Z"
     },
     {
       "id": "vip-eu",
@@ -189,7 +189,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-18T07:15:13.000Z",
       "reportedAt": "2026-12-18T07:15:13.000Z",
-      "verifiedAt": "2026-12-21T05:58:23.423Z"
+      "verifiedAt": "2026-12-21T18:00:29.598Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.022Z"
+      "verifiedAt": "2026-12-21T18:00:30.315Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T04:37:18.000Z",
       "reportedAt": "2026-12-19T04:37:18.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.033Z"
+      "verifiedAt": "2026-12-21T18:00:30.316Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-17T07:09:00.000Z",
       "reportedAt": "2026-12-17T07:09:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.052Z"
+      "verifiedAt": "2026-12-21T18:00:30.329Z"
     },
     {
       "id": "vip-in",
@@ -304,7 +304,7 @@
       "lat": 28.6139,
       "lon": 77.209,
       "lastSeenText": "Last seen in New Delhi, India on 18 December; city-level location (event time unspecified).",
-      "nextScheduledText": null,
+      "nextScheduledText": "Next: Reported schedule (21 December) — Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament",
       "sourceType": "Official",
       "sourceName": "Press Information Bureau",
       "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FVEJ3ZExYeF81ajNHc1hyWXJhQ1BoTHpfWXZVM1YydFNVMDZSYTVicU4xSjZLSXdDZFZTNFNJcm1zOVM1REZtaVJ1YUZZVi1DQWxtUFlRMWJSOXVpZldTeXA1dFdzM1pXcFEyM21PT0VocDlIZEdwR01NVXFwUQ?oc=5",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:05:00.000Z",
       "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.058Z"
+      "verifiedAt": "2026-12-21T18:00:30.341Z"
     },
     {
       "id": "vip-jp",
@@ -335,7 +335,7 @@
       "lat": 25.7617,
       "lon": -80.1918,
       "lastSeenText": "Last seen in talks in Miami, USA on 16 December; city-level location (event time unspecified).",
-      "nextScheduledText": "Next: Reported schedule (14 December) — Exclusive: Japan’s PM Sanae Takaichi sends crisis warning ahead of G20",
+      "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "The Japan Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWJyRVd0ZEtoZnNUV2dZSkRCZnN6RVZYdGc4QTc0Vk95ZVhzUGVHc3FvYkVPWGxnVjYxRzFHd3I0dk5LdHFhbzlmWTR4YUw2VXM3b2NDUlRyd1lIM01aYmdiYUNUOTJuTWd0UkFKalZjVFQxLTBUMllkeTA0S0dqaXpxRFUzUzcy?oc=5",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T10:53:00.000Z",
       "reportedAt": "2026-12-16T10:53:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.068Z"
+      "verifiedAt": "2026-12-21T18:00:30.415Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:24.082Z",
-      "verifiedAt": "2026-12-21T05:58:24.082Z"
+      "reportedAt": "2026-12-21T18:00:30.442Z",
+      "verifiedAt": "2026-12-21T18:00:30.442Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-14T22:45:00.000Z",
       "reportedAt": "2026-12-14T22:45:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.544Z"
+      "verifiedAt": "2026-12-21T18:00:30.811Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T23:32:36.000Z",
       "reportedAt": "2026-12-16T23:32:36.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.573Z"
+      "verifiedAt": "2026-12-21T18:00:30.903Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T23:02:00.000Z",
       "reportedAt": "2026-12-15T23:02:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.584Z"
+      "verifiedAt": "2026-12-21T18:00:30.910Z"
     },
     {
       "id": "vip-il",
@@ -481,25 +481,25 @@
       "country": "Israel",
       "countryCode": "il",
       "seatVenue": "Prime Minister’s Office",
-      "venueName": "Prime Minister’s Office",
-      "cityCountry": "Jerusalem, Israel",
-      "displayLocation": "Prime Minister’s Office, Jerusalem, Israel",
-      "locationName": "Prime Minister’s Office, Jerusalem, Israel",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
-      "lat": 31.7784,
-      "lon": 35.2034,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Prime Minister’s Office).",
+      "venueName": "Mar-a-Lago",
+      "cityCountry": "Palm Beach, Florida, USA",
+      "displayLocation": "Mar-a-Lago, Palm Beach, Florida, USA",
+      "locationName": "Mar-a-Lago, Palm Beach, Florida, USA",
+      "locationPrecision": "venue",
+      "locationMode": "verified_travel",
+      "lat": 26.6771,
+      "lon": -80.037,
+      "lastSeenText": "Last seen at Mar-a-Lago on 21 December; event time unspecified.",
       "nextScheduledText": "Next: Reported schedule (17 December) — Israeli PM Eisenkot to meet Trump on December 22, his office says",
-      "sourceType": "Official",
-      "sourceName": "GOV.IL",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GMlFqS1BQcjlHWW92NW93TjBGLTc2eEJpaUFPeGNrRVdyUWxPTHRfYUdzaDl4Q1h1cnYyS0RUcW1jU3ZGVks2ZHJfWFNQSENBdklBdA?oc=5",
-      "headline": "PM Eisenkot Meets with Outgoing Israeli Ambassador to the US Yechiel Leiter Prime Minister's Office",
-      "evidenceSummary": "GOV.IL release (20 Dec): PM Eisenkot Meets with Outgoing Israeli Ambassador to the US Yechiel Leiter Prime Minister's Office.",
+      "sourceType": "News",
+      "sourceName": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrbllVYm5nNHdJOHVMT3lrMDI0ZGp1NkpPQlc2OTludFBzcTZ5dWkzN0tRcXRscFBoTlNfdEh1MUZVNVEtTTkzOGxOekdVYU5qU1JNYWV3Nl9jeG5FdEJkdkwwdzlBODZkOGV5VlIzajJGcVBTYXh1bg?oc=5",
+      "headline": "Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting",
+      "evidenceSummary": "CNN report (21 Dec): Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-20T18:17:54.000Z",
-      "reportedAt": "2026-12-20T18:17:54.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.591Z"
+      "confirmedAt": "2026-12-21T15:31:49.000Z",
+      "reportedAt": "2026-12-21T15:31:49.000Z",
+      "verifiedAt": "2026-12-21T18:00:30.947Z"
     },
     {
       "id": "vip-sa",
@@ -527,10 +527,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtWFAwdF9CbnBiNWxjN1NBTTF2Q3JHRG9odXM3MWtsc3dOSFlLN1V4ZVFRQTRkcGtfQnAzY19hbDZGS3k2RFNnNzdn?oc=5",
       "headline": "Prince Mohammed bin Salman Arabic Calligraphy Center Advances Arabic Script and Global Training",
       "evidenceSummary": "وكالة الأنباء السعودية release (18 Dec): Prince Mohammed bin Salman Arabic Calligraphy Center Advances Arabic Script and Global Training.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.597Z"
+      "verifiedAt": "2026-12-21T18:00:30.979Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T18:08:09.000Z",
       "reportedAt": "2026-12-20T18:08:09.000Z",
-      "verifiedAt": "2026-12-21T05:58:24.628Z"
+      "verifiedAt": "2026-12-21T18:00:31.068Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T11:35:39.000Z",
       "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.049Z"
+      "verifiedAt": "2026-12-21T18:00:31.338Z"
     },
     {
       "id": "vip-tr",
@@ -613,17 +613,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.931,
       "lon": 32.7995,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 14 December (base: Presidential Complex (Beştepe)).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Presidential Complex (Beştepe)).",
       "nextScheduledText": "Next: Reported schedule (17 December) — Erdoğan set to visit İzmir, announce investment plans",
       "sourceType": "News",
-      "sourceName": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG10VGc0cTduRlU3YkcxVHMzbVVGWmpiU0xRZUpGb2s5ZXhCSGRRT1BGcGRuaFFXRk40V1VzYjR1WDFuQ1VsSE5XQ3RkcjVOeTB1OXlGaEc5SXdwbmdaQzFWZUp2QTNzM2NoQlNObVI5TWRjbFZEMG5ZY09HdzJfai10eVQ0bGdtMERqdWFVRXlsck5nSWVJMmFWMkxta2c4eFU3ODVUNXlmRFg4WmEwS3V3VEtjSHYw0gG-AUFVX3lxTFA3VURLRmlxeWx3TGxHOHcyQm9FTTl2c3U3R2JtZUNPY0N1WnZmaXZwQkZvWEVwV1IyRWxpSng0WDFuNnFaWTdaV0ZUTkUwSFg4bEgxUjlkdE83dXdYcXF4WDRUY1BSeHJNRU5ybm5kZ1A1MGFKNXlyVEFFUF9heE9jQnpTRzFQRTFTcy0yeGVZOGJPWENHUDhxVjV0bUR4NFlVamRHV0gzNk1BZjZfVlNyU09uNkY1V01ldzZ1RXc?oc=5",
-      "headline": "Trump meets with Erdoğan, Lâm, Modi on sidelines of G20",
-      "evidenceSummary": "The Hill report (14 Dec): Trump meets with Erdoğan, Lâm, Modi on sidelines of G20.",
+      "sourceName": "Hürriyet Daily News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQczBCOXY0d2xyemRhWFJrSzhWejAzT2tnS2g3Y29mdWVjM0Q3Y1IwcHVHbVI3N0ZTWEU0OGZTdm9SZ2k3Qi1SajNwX1JZSGktY1JVR0xMQVJYTzJVVk9kYkZoNERwQlhuUmEyQktmaGZmZHJUSVhCdk9ZX0RLQ1FRYzhwb2NYbUZZVlhuNjNR?oc=5",
+      "headline": "Erdoğan to chair year’s final Cabinet meeting",
+      "evidenceSummary": "Hürriyet Daily News report (21 Dec): Erdoğan to chair year’s final Cabinet meeting.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-14T18:51:00.000Z",
-      "reportedAt": "2026-12-14T18:51:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.057Z"
+      "confirmedAt": "2026-12-21T03:28:48.000Z",
+      "reportedAt": "2026-12-21T03:28:48.000Z",
+      "verifiedAt": "2026-12-21T18:00:31.447Z"
     },
     {
       "id": "vip-br",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T02:45:00.000Z",
       "reportedAt": "2026-12-16T02:45:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.066Z"
+      "verifiedAt": "2026-12-21T18:00:31.466Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T09:38:00.000Z",
       "reportedAt": "2026-12-16T09:38:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.086Z"
+      "verifiedAt": "2026-12-21T18:00:31.516Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T21:45:43.000Z",
       "reportedAt": "2026-12-16T21:45:43.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.089Z"
+      "verifiedAt": "2026-12-21T18:00:31.525Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:25.104Z",
-      "verifiedAt": "2026-12-21T05:58:25.104Z"
+      "reportedAt": "2026-12-21T18:00:31.616Z",
+      "verifiedAt": "2026-12-21T18:00:31.616Z"
     },
     {
       "id": "vip-co",
@@ -764,21 +764,21 @@
       "cityCountry": "Bogotá, Colombia",
       "displayLocation": "Casa de Nariño, Bogotá, Colombia",
       "locationName": "Casa de Nariño, Bogotá, Colombia",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 4.5981,
       "lon": -74.0758,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: Casa de Nariño).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "presidencia.gov.co",
-      "sourceUrl": "https://www.presidencia.gov.co/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZkczTXNRa0J4ME11Wi1KcDZRdjVGRVNJNHc2SWlMSndtVGdjbnJmRlVIajViejluQ0RwWDhGT0tQVk45VDFOSG1DbU1GMUtTMW04OGJGeEJwajVqMTltRHRzV2w3VDllWjM5Z3llWXZwVklnU0NpM3V6NjQ3clVrN19IakhGMzJU?oc=5",
+      "headline": "Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says",
+      "evidenceSummary": "Yahoo report (15 Dec): Colombia cuts diplomatic ties with Cuba and Nicaragua, president de la Espriella says.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:25.438Z",
-      "verifiedAt": "2026-12-21T05:58:25.438Z"
+      "confirmedAt": "2026-12-15T10:08:40.000Z",
+      "reportedAt": "2026-12-15T10:08:40.000Z",
+      "verifiedAt": "2026-12-21T18:00:31.913Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.531Z"
+      "verifiedAt": "2026-12-21T18:00:31.924Z"
     },
     {
       "id": "vip-ng",
@@ -830,17 +830,17 @@
       "locationMode": "verified_in_capital",
       "lat": 9.0579,
       "lon": 7.4951,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 19 December (base: Aso Rock Presidential Villa).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Aso Rock Presidential Villa).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "The State House, Abuja",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUEp1cFVnc1BLaHBKa0xMWWJxQ3Z4VkdrdmNFY3ZzRFU3MWZfcms5WFpXdG5zRjJtM1o4UzZ5R2g2bE5aNHhTWnZFRC1uXzJyUFVkVnM0M1dLZVUzcTV2YnN6Z2Rsam5BdmpDWGRiNXlUcDdPUHEzSlRJTC1yT0tzS3VrOHpYdEdPZVpuOFFNUmQ?oc=5",
-      "headline": "INCLEMENT WEATHER FORCES PRESIDENT TINUBU TO ABORT KANO TRIP",
-      "evidenceSummary": "The State House, Abuja release (19 Dec): INCLEMENT WEATHER FORCES PRESIDENT TINUBU TO ABORT KANO TRIP.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVYwUXNLeU1ZWTRYRXJRa2VobE1rMjMzbVUwWHIyYUloSnJKOFplNmxURzVRSV9ETlg3WXI0X1c4UGZPTnRTejJxNGc5c094aGhBMVJsVnpsbTBWNWJmNXU5enpTNjRwMnhjNFVkdFRQUnpUV3RCTVdQMHpiOVh2emRqb1o0M0VrdGZ3RDczMXNPMGJWU3hvT1hR?oc=5",
+      "headline": "PRESIDENT TINUBU CELEBRATES EKITI GOVERNOR OYEBANJI ON HIS BIRTHDAY",
+      "evidenceSummary": "The State House, Abuja release (21 Dec): PRESIDENT TINUBU CELEBRATES EKITI GOVERNOR OYEBANJI ON HIS BIRTHDAY.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-19T10:43:27.000Z",
-      "reportedAt": "2026-12-19T10:43:27.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.559Z"
+      "confirmedAt": "2026-12-21T15:11:15.000Z",
+      "reportedAt": "2026-12-21T15:11:15.000Z",
+      "verifiedAt": "2026-12-21T18:00:31.942Z"
     },
     {
       "id": "vip-eg",
@@ -853,25 +853,25 @@
       "country": "Egypt",
       "countryCode": "eg",
       "seatVenue": "Al-Ittihadiya Palace",
-      "venueName": null,
-      "cityCountry": "Miami, USA",
-      "displayLocation": "Miami, USA",
-      "locationName": "Miami, USA",
-      "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 25.7617,
-      "lon": -80.1918,
-      "lastSeenText": "Last seen in talks in Miami, USA on 14 December; city-level location (event time unspecified).",
+      "venueName": "Al-Ittihadiya Palace",
+      "cityCountry": "Cairo, Egypt",
+      "displayLocation": "Al-Ittihadiya Palace, Cairo, Egypt",
+      "locationName": "Al-Ittihadiya Palace, Cairo, Egypt",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Al-Ittihadiya Palace).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "الموقع الرسمي لرئاسة الجمهورية",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU2dvQm1HSy1ncDZIZXFza2E5enRHTDNQd1l4R0tKSHlUOF9QNkZxUjYxSFVjTzVkYzlYWk8teGZuLVpzaWlsTXliVmdwUThUcDR5NFJod0R6ZTZRSWItd1FVSWx6THJySTYzSTdoamMxcjJITU1EdFZfX01iQlpJZTIyYk4wR3Z5NnN3b3VMVVQ1MmNyXzNUSms3TVY4UFVWclRlbm5TMTVnZ2Q4aHlNM1JjUzF1Vm0xMmVJbnRQMGMzOEdoR0lHSFlkemE5RXZUY1plLW1mV2d1MXJtTmhWU2hMWmVQajNYenhMZlhIWUE4T0xyWENrMkstX2lPYTRkQlhoeQ?oc=5",
-      "headline": "President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida",
-      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (14 Dec): President El-Sisi Meets World Leaders on Sidelines of G20 Summit in Miami, Florida.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVnVnaG15blBEM1hVb1c1QnBuTS1hY0VzbnZWMjhvZ1h4TmxXQmlKRklnakJDSmU3Z2hTa3daVnJIWHlpbGl1SDZ1anhkT1JLN3RRMmZEbkVnYmhnUGx1eDJKaUFySVpEb1BKVFRSVEI4NEJjMm9oMjEwMmx2aU9Xc0lsNG9SUEx2cUp5U0tYSjVKeDEwbnozS3VIWElGX1BNY3dmOVptYTBTM2VlVWNEREg4MGZsRW41djItOEtpNEpqdE9jTUNyT3huRkJPbXAtaUVFTDBoM0V6eFc1elJRSVZIRnFLMDFxVGc3bGZSSjNQWjQxUWFfLXoxbjZ0YzVLVDNmSg?oc=5",
+      "headline": "President El-Sisi Mourns the Passing of Great Artist Mohamed Mounir",
+      "evidenceSummary": "الموقع الرسمي لرئاسة الجمهورية release (21 Dec): President El-Sisi Mourns the Passing of Great Artist Mohamed Mounir.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-14T18:46:00.000Z",
-      "reportedAt": "2026-12-14T18:46:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.560Z"
+      "confirmedAt": "2026-12-21T10:35:00.000Z",
+      "reportedAt": "2026-12-21T10:35:00.000Z",
+      "verifiedAt": "2026-12-21T18:00:31.977Z"
     },
     {
       "id": "vip-ke",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.599Z"
+      "verifiedAt": "2026-12-21T18:00:32.011Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.631Z"
+      "verifiedAt": "2026-12-21T18:00:32.048Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-21T05:58:25.959Z"
+      "verifiedAt": "2026-12-21T18:00:32.428Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.002Z",
-      "verifiedAt": "2026-12-21T05:58:26.002Z"
+      "reportedAt": "2026-12-21T18:00:32.446Z",
+      "verifiedAt": "2026-12-21T18:00:32.446Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.029Z",
-      "verifiedAt": "2026-12-21T05:58:26.029Z"
+      "reportedAt": "2026-12-21T18:00:32.528Z",
+      "verifiedAt": "2026-12-21T18:00:32.528Z"
     },
     {
       "id": "vip-my",
@@ -1047,17 +1047,17 @@
       "locationMode": "verified_in_capital",
       "lat": 2.9264,
       "lon": 101.6964,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 17 December (base: Perdana Putra).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Perdana Putra).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Hindustan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWZ5OEE3dlM4djkyellnSldOOHJjRUc4OU9ycEZnWENKLUNTaFNUaTdjSFEzdi1mbGgxUm9LOVdYSk9YcnNUNUF3MmV3bTYxcElxSENTU1ZPLW94dHFPT3RMYTlXU1NWSUpvUEM3Vkd4OHZjcWN3MjBGU3JYcFRuUGpMTng1ODlRanNJdDNJOVc5RHBybFpjZ2NUYnd0U1F2S2JOVWJfT0Z0aDNnaTA4b0NzSDVZV2VHeGZ1QlBER3NIcUdZdi1yWXQ5QXA0MEI2cnfSAdcBQVVfeXFMTjVQMU9WdW53Tmx4UGNOTGJrbXNET1RKaXowMmFRUmoxX2xNUkVIbUdqZXI5amhvNVlwLUJOU2ozd3FScWdaazZfcmV3QndaYXpNNkMyQlllY19TeWdlX01Pek9RRkhkVzZveGtoNTJFel9PcTZYN1hyQjc0LTMtaEphamp0Ti1fZnJrdEpNVE54YjlMWTNKV2pSc0ZIRFJhVnFJaWg0NUxiY2RPTEJ4dEo0TlYzV0hIMlBESnF5bEFzZFRWRW8tMXBudHlKV3hjS2c0ZE5qY2M?oc=5",
-      "headline": "Malaysian PM Anwar Ibrahim says attempts to topple government ‘put on hold’ | World News",
-      "evidenceSummary": "Hindustan Times report (17 Dec): Malaysian PM Anwar Ibrahim says attempts to topple government ‘put on hold’ | World News.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-17T08:10:17.000Z",
-      "reportedAt": "2026-12-17T08:10:17.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.080Z"
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazJ3UmZmUWxRZVlMYzFEWHNpVl85b0xaQi1Td01fblBpSUVqMGNBc21WSHQ1R1ZYcHdlZE1wQkdNdFY3UkRIbGktZGplZ3ZSNHJiY09OVmVheENfYVpGTEtmdTlGMUFnTThael80R25iM1V6ellsMWFRTVlHbm5EendnUFJIRktSRGQ2ZDdlelBNTzZuZ2VyY0F3SXlOUjdSWEJzV1RlWmN0NW82ZlHSAbMBQVVfeXFMTW0xaHd2M2FpcGI2bEFZSVpOUzZlUkdfclFiYlp4Zjg3blZ1N2xVSFZ6c1U3bU5GYzRDUl9HT2Q5eElzZnlaX2ZRdnAtcFJGYmVQMWZ0N196YzJ1UWNVMFA0aGdyZXI3Mkl6QzIwS3pMV0xVOGtLcm5MM1phbkx3YzJETjViYkRZZ05KLWRQcDlFenM1dGVBTDkzQktueDZYMndMYkdrcHVaWG4yUmQzNlFKdVk?oc=5",
+      "headline": "Malaysian PM Anwar Ibrahim says government still has ‘comfortable majority’",
+      "evidenceSummary": "Al Jazeera report (21 Dec): Malaysian PM Anwar Ibrahim says government still has ‘comfortable majority’.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-21T12:38:42.000Z",
+      "reportedAt": "2026-12-21T12:38:42.000Z",
+      "verifiedAt": "2026-12-21T18:00:32.529Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.097Z"
+      "verifiedAt": "2026-12-21T18:00:32.557Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.119Z",
-      "verifiedAt": "2026-12-21T05:58:26.119Z"
+      "reportedAt": "2026-12-21T18:00:32.598Z",
+      "verifiedAt": "2026-12-21T18:00:32.598Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T22:09:00.000Z",
       "reportedAt": "2026-12-18T22:09:00.000Z",
-      "verifiedAt": "2026-12-21T05:58:26.402Z"
+      "verifiedAt": "2026-12-21T18:00:32.910Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.468Z",
-      "verifiedAt": "2026-12-21T05:58:26.468Z"
+      "reportedAt": "2026-12-21T18:00:32.926Z",
+      "verifiedAt": "2026-12-21T18:00:32.926Z"
     },
     {
       "id": "vip-bd",
@@ -1211,8 +1211,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T05:58:26.486Z",
-      "verifiedAt": "2026-12-21T05:58:26.486Z"
+      "reportedAt": "2026-12-21T18:00:32.928Z",
+      "verifiedAt": "2026-12-21T18:00:32.928Z"
     }
   ]
 }
