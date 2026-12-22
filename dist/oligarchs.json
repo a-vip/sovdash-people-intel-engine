@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:22:52.991Z",
+  "updatedAt": "2026-12-22T02:16:20.877Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 16,
+  "confirmedCount": 14,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T05:29:42.000Z",
       "reportedAt": "2026-12-21T05:29:42.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.010Z"
+      "verifiedAt": "2026-12-22T02:16:18.832Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T09:09:00.000Z",
       "reportedAt": "2026-12-20T09:09:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.011Z"
+      "verifiedAt": "2026-12-22T02:16:18.833Z"
     },
     {
       "id": "tech-huang",
@@ -89,14 +89,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
-      "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "evidenceSummary": "The New York Times report (21 Dec): Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back.",
+      "sourceName": "Bloomberg.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
+      "headline": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+      "evidenceSummary": "Bloomberg.com report (21 Dec): Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-21T19:31:00.000Z",
-      "reportedAt": "2026-12-21T19:31:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.011Z"
+      "confirmedAt": "2026-12-21T18:41:14.000Z",
+      "reportedAt": "2026-12-21T18:41:14.000Z",
+      "verifiedAt": "2026-12-22T02:16:18.833Z"
     },
     {
       "id": "tech-musk",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 30.2672,
       "lon": -97.7431,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Gigafactory Texas).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1h6VDRvVk82R1duS1VFcWYtNHk4eTFRVFdGM3BOaWIyUUZ3bm4xa3dpcUpFMGVrdzUxbGxsMkU3dnJTOXJmWjZ0TUtjU0paZGN4V2VjM2UxT2FRQXVwR1FtcnRibVI4Zk5sMHRmbnYzem9iejBQRmNvcnp2dkVDak85MTdoc2tzS3B0SDRGZFZwazlJ?oc=5",
-      "headline": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
-      "evidenceSummary": "Yahoo Finance report (18 Dec): Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-18T16:00:08.000Z",
-      "reportedAt": "2026-12-18T16:00:08.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.011Z"
+      "sourceName": "The Hill",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXRMSmRUMmNKRGxiY0xMMmdzTlEzMHBWWDJLTVI2S2g3Z3hOYWk2SllaaHNoanpPR0lRS0tHdUN4NGR2VW1hdTlzZmppa2ktWTVOZXgxTjVtMzhuZzA2eWN6dnFEOE5IRGpiMGE3OTA5a2dDemN1blkzQllMQW9XOE9PbEprSlZTaGNqZjJ6cDZ5eDTSAZgBQVVfeXFMUGtSWDc4M19iWk9mZXNoR1BUVEp2SHZaUXY2YWtLeFlUSDY2TEhubHNJRG8zLUJrN1F0UlN2eVZOOEVKTEdYMEFRUjN0UVp6YXg4WXpubVRPekh4Nzh6UDNsNnRmYXRrY3kxc0Y3MVBHSEhXazYzemJiZUJlaV9BUWNUWlkzOGwzNHJvdHJYWFJpREpmWGZ0Ymo?oc=5",
+      "headline": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent",
+      "evidenceSummary": "The Hill report (21 Dec): Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-21T22:25:00.000Z",
+      "reportedAt": "2026-12-21T22:25:00.000Z",
+      "verifiedAt": "2026-12-22T02:16:18.833Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:51.012Z",
-      "verifiedAt": "2026-12-21T20:22:51.012Z"
+      "reportedAt": "2026-12-22T02:16:18.834Z",
+      "verifiedAt": "2026-12-22T02:16:18.834Z"
     },
     {
       "id": "tech-pichai",
@@ -175,21 +175,21 @@
       "cityCountry": "Mountain View, California, USA",
       "displayLocation": "Googleplex, Mountain View, California, USA",
       "locationName": "Googleplex, Mountain View, California, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 37.422,
       "lon": -122.0841,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 19 December (base: Googleplex).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "HT Tech",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ0ZFTDJRNkdsN1Zub1NUVTQ2a3RvTnRqWXhYazFGZk1VZnVJUnpGbW9hT3drSUhPbXVVVkwxNThwV1FickxEQ1otdWZGR2JadXYxb1ptSnBzOHk0MWhwQS1xNjhDakVYUm5WMy1zcVdwUGszWVE1WS10MUdEYlI5d2xuV3VhMGlQRzlCSXV2VEVGNkttYXdwZWNpdThXQ1ZWQlNEZm5HUTBNc1M5MlE3c05wMUs5VWpyQ3luZ0pZb25SZ0MtZDNobDJPTnVkMHJHYTFjUjY0SnU5d2hG?oc=5",
-      "headline": "Google brings artist formerly known as Bard, into Gemini era; Sundar Pichai says supports 'entire ecosystem'",
-      "evidenceSummary": "HT Tech report (19 Dec): Google brings artist formerly known as Bard, into Gemini era; Sundar Pichai says supports 'entire ecosystem'.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-19T00:53:27.000Z",
-      "reportedAt": "2026-12-19T00:53:27.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.012Z"
+      "sourceType": "Default",
+      "sourceName": "blog.google",
+      "sourceUrl": "https://blog.google/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
+      "confidence": "Low",
+      "confirmedAt": null,
+      "reportedAt": "2026-12-22T02:16:18.834Z",
+      "verifiedAt": "2026-12-22T02:16:18.834Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T04:13:00.000Z",
       "reportedAt": "2026-12-21T04:13:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.386Z"
+      "verifiedAt": "2026-12-22T02:16:19.252Z"
     },
     {
       "id": "tech-zuck",
@@ -237,21 +237,21 @@
       "cityCountry": "Menlo Park, California, USA",
       "displayLocation": "Meta Menlo Park Campus, Menlo Park, California, USA",
       "locationName": "Meta Menlo Park Campus, Menlo Park, California, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 37.4848,
       "lon": -122.1484,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Meta Menlo Park Campus).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEhHRTFFb0UzM2lUZjZmT01ZbGRtSDBwVzNMWDVYOGdxRXo1N0VhTmNsMFBsOGp6U2h0WXdudnBCaS15cW1FdmF5VjV2VDZ4R2dDQTJNa1RzSVdwV2tIVHV4OWtublZVbk02RXBGRFMyUmpvZlc0R2w3c3NoSFV4WjczODF2X3MxVkE5cWlHVmIyRVdJdld2ODJn?oc=5",
-      "headline": "Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person",
-      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person.",
+      "sourceType": "Default",
+      "sourceName": "about.fb.com",
+      "sourceUrl": "https://about.fb.com/news/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-18T10:05:00.000Z",
-      "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.511Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-22T02:16:19.338Z",
+      "verifiedAt": "2026-12-22T02:16:19.338Z"
     },
     {
       "id": "tech-cook",
@@ -282,7 +282,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T12:45:00.000Z",
       "reportedAt": "2026-12-15T12:45:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.560Z"
+      "verifiedAt": "2026-12-22T02:16:19.340Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:51.565Z",
-      "verifiedAt": "2026-12-21T20:22:51.565Z"
+      "reportedAt": "2026-12-22T02:16:19.346Z",
+      "verifiedAt": "2026-12-22T02:16:19.346Z"
     },
     {
       "id": "tech-ellison",
@@ -344,7 +344,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T17:12:31.000Z",
       "reportedAt": "2026-12-15T17:12:31.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.576Z"
+      "verifiedAt": "2026-12-22T02:16:19.437Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T15:51:00.000Z",
       "reportedAt": "2026-12-21T15:51:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:51.594Z"
+      "verifiedAt": "2026-12-22T02:16:19.446Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:51.918Z",
-      "verifiedAt": "2026-12-21T20:22:51.918Z"
+      "reportedAt": "2026-12-22T02:16:19.731Z",
+      "verifiedAt": "2026-12-22T02:16:19.731Z"
     },
     {
       "id": "tech-luckey",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T17:08:53.000Z",
       "reportedAt": "2026-12-16T17:08:53.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.015Z"
+      "verifiedAt": "2026-12-22T02:16:19.833Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T18:27:54.000Z",
       "reportedAt": "2026-12-17T18:27:54.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.038Z"
+      "verifiedAt": "2026-12-22T02:16:19.865Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T08:03:00.000Z",
       "reportedAt": "2026-12-15T08:03:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.051Z"
+      "verifiedAt": "2026-12-22T02:16:19.867Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.061Z",
-      "verifiedAt": "2026-12-21T20:22:52.061Z"
+      "reportedAt": "2026-12-22T02:16:19.927Z",
+      "verifiedAt": "2026-12-22T02:16:19.927Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T14:31:18.000Z",
       "reportedAt": "2026-12-20T14:31:18.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.116Z"
+      "verifiedAt": "2026-12-22T02:16:19.949Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.340Z",
-      "verifiedAt": "2026-12-21T20:22:52.340Z"
+      "reportedAt": "2026-12-22T02:16:20.220Z",
+      "verifiedAt": "2026-12-22T02:16:20.220Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T12:00:00.000Z",
       "reportedAt": "2026-12-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.365Z"
+      "verifiedAt": "2026-12-22T02:16:20.229Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T05:15:00.000Z",
       "reportedAt": "2026-12-16T05:15:00.000Z",
-      "verifiedAt": "2026-12-21T20:22:52.450Z"
+      "verifiedAt": "2026-12-22T02:16:20.267Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.455Z",
-      "verifiedAt": "2026-12-21T20:22:52.455Z"
+      "reportedAt": "2026-12-22T02:16:20.296Z",
+      "verifiedAt": "2026-12-22T02:16:20.296Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.574Z",
-      "verifiedAt": "2026-12-21T20:22:52.574Z"
+      "reportedAt": "2026-12-22T02:16:20.351Z",
+      "verifiedAt": "2026-12-22T02:16:20.351Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.581Z",
-      "verifiedAt": "2026-12-21T20:22:52.581Z"
+      "reportedAt": "2026-12-22T02:16:20.396Z",
+      "verifiedAt": "2026-12-22T02:16:20.396Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-21T20:22:52.653Z",
-      "verifiedAt": "2026-12-21T20:22:52.653Z"
+      "reportedAt": "2026-12-22T02:16:20.512Z",
+      "verifiedAt": "2026-12-22T02:16:20.512Z"
     }
   ]
 }
