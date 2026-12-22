@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T02:16:20.877Z",
+  "updatedAt": "2026-12-22T11:53:39.226Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
   "confirmedCount": 30,
-  "verifiedTravelCount": 3,
+  "verifiedTravelCount": 2,
   "items": [
     {
       "id": "vip-us",
@@ -25,7 +25,7 @@
       "lat": 26.6771,
       "lon": -80.037,
       "lastSeenText": "Last seen at Mar-a-Lago on 21 December; event time unspecified.",
-      "nextScheduledText": "Next: Reported schedule (21 December) — President Herzog Meets With Prime Minister Eisenkot Prior to His Departure to Meet With President Trump",
+      "nextScheduledText": "Next: Reported schedule (22 December) — New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
       "sourceType": "News",
       "sourceName": "The Jerusalem Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xWXpqTndVbHBTZV9HbFRtTzdyaGV1c2lXVGt5X1p5YzZhZFJDeVg4Q1BJV0VMVlVzeWVUQl9TMGEzZjZOd0IySVJzQjgwTnVaYXI3Q3YwSHRXZlVOZnpnTU5MQTYwaFgxdVVlb29QaEdhdFBjYmNTS2NoYw?oc=5",
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T20:03:36.000Z",
       "reportedAt": "2026-12-21T20:03:36.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.698Z"
+      "verifiedAt": "2026-12-22T11:53:32.949Z"
     },
     {
       "id": "vip-uk",
@@ -55,17 +55,17 @@
       "locationMode": "verified_in_capital",
       "lat": 51.5034,
       "lon": -0.1276,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: 10 Downing Street).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 15 December (base: 10 Downing Street).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXRYT1hLNmp3NXRaMVVldGV5TFZmd1J2aW5KVGpEZW9TQ3J0VWZCQmxmVS12VFZqNDhnRk00QVJRSXJMdVJHVzJVUGtyM09MNUpHYTBQRWVRRW1Val9WZGRCTXJsWnVDVF85cXdpN0RBaTZxSzhrZ3hiUEdWd19FanlGZy0wNDN2b1RGbDNBek9mUFpiN1NlcDFNNldxOVQzVThWa19nV1IxVWF4TjZDMnR1WnlRc2pXTmpz?oc=5",
-      "headline": "Andy Burnham pledges to take action against those briefing against the King",
-      "evidenceSummary": "The Independent report (21 Dec): Andy Burnham pledges to take action against those briefing against the King.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-21T13:38:00.000Z",
-      "reportedAt": "2026-12-21T13:38:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.734Z"
+      "sourceType": "Official",
+      "sourceName": "GOV.UK",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEhFT19OTGFnZmZwMEtoVWl5eWxHNzVfZk5sQktNTEoxZXV6WGhqRVB1WjJCeUlxUFByTlRWR1Z2S1M0YXU0b08yUV9wRnpUQUgzbGx5WGFoRGo2b0R6c3hyTTYtRUNWdDZ6ZjdQTURRQU41VHVhWmZGekIwWmRsQUctNjVHSTV2bDF4ejdyNHBycjg?oc=5",
+      "headline": "Cabinet Office - The Rt Hon Andy Burnham MP Hospitality - November 2026",
+      "evidenceSummary": "GOV.UK release (15 Dec): Cabinet Office - The Rt Hon Andy Burnham MP Hospitality - November 2026.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-15T22:38:11.000Z",
+      "reportedAt": "2026-12-15T22:38:11.000Z",
+      "verifiedAt": "2026-12-22T11:53:32.978Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-21T20:55:49.000Z",
       "reportedAt": "2026-12-21T20:55:49.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.738Z"
+      "verifiedAt": "2026-12-22T11:53:32.981Z"
     },
     {
       "id": "vip-de",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 52.52,
       "lon": 13.3694,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 16 December (base: Federal Chancellery).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: Federal Chancellery).",
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "DW.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeC1ELUtXc0hXcUg1NTRibFBVNlhKTHotTEVsdE1xbUpNTEhGVWZ5Ymg0aXZGNzQ3TVllYmhQS2dzVnJRWUdSV1NJeUFDNDY1SWExVnlpbHhFMFZUMFVKdkNRcFpnVHZYeHNkTE4xZUdOc3lxVUZfM2oya3BvLW1xRnpwaXh6TlI2Wk50THo1WnBRdlota0VpMHBGclk?oc=5",
-      "headline": "Even Trump noticed Merz's tough talk on Russia at G20 summit",
-      "evidenceSummary": "DW.com report (16 Dec): Even Trump noticed Merz's tough talk on Russia at G20 summit.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-16T08:54:12.000Z",
-      "reportedAt": "2026-12-16T08:54:12.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.743Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT01ycXNZM3licXJzTlcwTk8zWEVpbWUxa1VWZXNmcDh0NXJLWXpjdGFGMGdxU1ZOd2otLUsxMUNwenRkeFBCWWpXejRVM3ltcTdfY2U0VnlaaVo3cmF5RlRRaWFFd1AySVljSW55dXV3UzhPaWZwaUpJaVlyaFBaVHhYS0YtUkFrTjk1VGE0LXUzUThGRlE4?oc=5",
+      "headline": "Merz rejects joint federal-state working group on banning AfD, says states can act alone",
+      "evidenceSummary": "DW.com report (22 Dec): Merz rejects joint federal-state working group on banning AfD, says states can act alone.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-22T08:40:37.000Z",
+      "reportedAt": "2026-12-22T08:40:37.000Z",
+      "verifiedAt": "2026-12-22T11:53:32.986Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T14:11:23.000Z",
       "reportedAt": "2026-12-18T14:11:23.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.745Z"
+      "verifiedAt": "2026-12-22T11:53:32.988Z"
     },
     {
       "id": "vip-eu",
@@ -171,25 +171,25 @@
       "country": "European Union",
       "countryCode": "eu",
       "seatVenue": "Berlaymont Building",
-      "venueName": "Berlaymont Building",
+      "venueName": "European Council (Europa Building)",
       "cityCountry": "Brussels, Belgium",
-      "displayLocation": "Berlaymont Building, Brussels, Belgium",
-      "locationName": "Berlaymont Building, Brussels, Belgium",
-      "locationPrecision": "seat_inferred",
+      "displayLocation": "European Council (Europa Building), Brussels, Belgium",
+      "locationName": "European Council (Europa Building), Brussels, Belgium",
+      "locationPrecision": "venue",
       "locationMode": "verified_in_capital",
-      "lat": 50.8438,
-      "lon": 4.3826,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Berlaymont Building).",
+      "lat": 50.8424,
+      "lon": 4.3812,
+      "lastSeenText": "Last seen at European Council (Europa Building) on 18 December; event time unspecified.",
       "nextScheduledText": "Next: Reported schedule (16 December) — President von der Leyen and Commissioner Kos to visit Serbia following explosion in Barič",
       "sourceType": "Official",
-      "sourceName": "Офіційне інтернет-представництво Президента України",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX184U3RvX0JvOWpPXzdpbUJwdTBzNzVmR3VCUHJzeUEyRTNncm51TzJ2RjBaYmhqZmNya0J2R0ctaFdnN2V3dFBVbktlRWNSa25wNGl5bklQNTF0Y0dfakV2a2tzcEJDb2h2VzBrd1pScGFUUm1hdDRYbDVoUU1DY3ZfeGtfX1dZNDIzSThIZFc5Zzg4TnRkRlY1TFgxT0xaUXlncmhKTQ?oc=5",
-      "headline": "All Negotiating Clusters on Ukraine’s Accession to the European Union Will Be Opened by the End of This Year – President Following His Meeting with António Costa and Ursula von der Leyen - Офіційне інтернет-представництво Президента України",
-      "evidenceSummary": "Офіційне інтернет-представництво Президента України release (16 Dec): All Negotiating Clusters on Ukraine’s Accession to the European Union Will Be Opened by the End of This Year – President Following His Meeting with António Costa and Ursula von der Leyen - Офіційне інтернет-представництво Президента України.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-16T23:09:00.000Z",
-      "reportedAt": "2026-12-16T23:09:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:14.747Z"
+      "sourceName": "Audiovisual Service",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GQXJnenVhX3hmZUlmMmlWbUJLcGNNRVZUQjFBUGhVakt5bkhXSFhpZTk2TzdRbEZ4WHUtbmVhSW1rc0NsZXdBS1M0YlJ2Ml9NRjBGY1dSUnZoNG0xUGlqY3BhZldFV2M?oc=5",
+      "headline": "European Council President António COSTA, President of the European Council and European Commission President Ursula von der LEYEN receives the President of Ukraine Volodymyr ZELENSKYY",
+      "evidenceSummary": "Audiovisual Service release (18 Dec): European Council President António COSTA, President of the European Council and European Commission President Ursula von der LEYEN receives the President of Ukraine Volodymyr ZELENSKYY.",
+      "confidence": "High",
+      "confirmedAt": "2026-12-18T07:15:13.000Z",
+      "reportedAt": "2026-12-18T07:15:13.000Z",
+      "verifiedAt": "2026-12-22T11:53:32.990Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-16T05:00:00.000Z",
       "reportedAt": "2026-12-16T05:00:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:15.817Z"
+      "verifiedAt": "2026-12-22T11:53:33.635Z"
     },
     {
       "id": "vip-ru",
@@ -245,13 +245,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Президент России",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fVHZFZVJaNGM3NnFOaEJ1ZnJ1U2JSajM5WWtTdWlqeW0ya3hvQ0E2MDZ2TnFId3RKM3RaMnlNOVdyclZSSlRpWGs0R05DWTNkam4wTEJFMzR4M01U?oc=5",
-      "headline": "On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS leaders and a meeting of the Supreme Eurasian Economic Council in St Petersburg",
-      "evidenceSummary": "Президент России release (19 Dec): On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS leaders and a meeting of the Supreme Eurasian Economic Council in St Petersburg.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-19T04:37:18.000Z",
-      "reportedAt": "2026-12-19T04:37:18.000Z",
-      "verifiedAt": "2026-12-22T02:16:15.859Z"
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wc1Y0YVloRVdvdnMxWGQxTy1rQjJRVnpDeHJWSG5ra3RJZWtPelVsdE96LU1zTzZoWlNQalNyQmc3eUEzUGlDbmhvY0YtelpOandxdTFOOGZZZw?oc=5",
+      "headline": "On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS Heads of State and a meeting of the Supreme Eurasian Economic Council in St Petersburg",
+      "evidenceSummary": "Президент России release (19 Dec): On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS Heads of State and a meeting of the Supreme Eurasian Economic Council in St Petersburg.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-19T05:22:16.000Z",
+      "reportedAt": "2026-12-19T05:22:16.000Z",
+      "verifiedAt": "2026-12-22T11:53:33.653Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-17T07:33:00.000Z",
       "reportedAt": "2026-12-17T07:33:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:15.866Z"
+      "verifiedAt": "2026-12-22T11:53:33.661Z"
     },
     {
       "id": "vip-in",
@@ -307,13 +307,13 @@
       "nextScheduledText": "Next: Reported schedule (21 December) — Prime Minister Shri Narendra Modi addresses media ahead of the start of the Winter Session of Parliament",
       "sourceType": "Official",
       "sourceName": "Press Information Bureau",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NM1N0Q2U4VE5zZ25JbEpKdFRsRXI1RXF4bk8yRkJNdkxVUFhVMjZwdENHMjJ5WGtMejNUNUxkTFBpTGVOY09pX1NNaGZxVnZMcGhYQUlqa2VxeFlGSHNVRDNGb1BTaHB3VmpLNWtLQW0yRXFwYnlYVDA0TQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUEl5b0VHMG84MWRhX1FGcGFfdDdVQUEtcXlQWl9iSDRpUkJYTnM0YS02dWlucGRkd1pjSm42YnFnVHdERmM4WUtqQnBpQWo3ZlJFN014bmtOREMtYUY3cVNZbHB4dkoxUGR5eTJXS1hqd3lWN2lwa2VLdy0tdw?oc=5",
       "headline": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit",
       "evidenceSummary": "Press Information Bureau release (18 Dec): ‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit.",
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T10:05:00.000Z",
       "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:15.875Z"
+      "verifiedAt": "2026-12-22T11:53:33.671Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-20T20:00:00.000Z",
       "reportedAt": "2026-12-20T20:00:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:15.879Z"
+      "verifiedAt": "2026-12-22T11:53:33.717Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:15.885Z",
-      "verifiedAt": "2026-12-22T02:16:15.885Z"
+      "reportedAt": "2026-12-22T11:53:33.723Z",
+      "verifiedAt": "2026-12-22T11:53:33.723Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-18T00:46:56.000Z",
       "reportedAt": "2026-12-18T00:46:56.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.346Z"
+      "verifiedAt": "2026-12-22T11:53:34.126Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T16:30:42.000Z",
       "reportedAt": "2026-12-16T16:30:42.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.372Z"
+      "verifiedAt": "2026-12-22T11:53:34.205Z"
     },
     {
       "id": "vip-ua",
@@ -450,25 +450,25 @@
       "country": "Ukraine",
       "countryCode": "ua",
       "seatVenue": "Bankova Street (Presidential Office)",
-      "venueName": null,
-      "cityCountry": "Berlin, Germany",
-      "displayLocation": "Berlin, Germany",
-      "locationName": "Berlin, Germany",
-      "locationPrecision": "city",
-      "locationMode": "verified_travel",
-      "lat": 52.52,
-      "lon": 13.405,
-      "lastSeenText": "Last seen arriving in Berlin, Germany on 20 December; city-level location (event time unspecified).",
+      "venueName": "Bankova Street (Presidential Office)",
+      "cityCountry": "Kyiv, Ukraine",
+      "displayLocation": "Bankova Street (Presidential Office), Kyiv, Ukraine",
+      "locationName": "Bankova Street (Presidential Office), Kyiv, Ukraine",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
+      "lat": 50.4443,
+      "lon": 30.529,
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Bankova Street (Presidential Office)).",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "The Kyiv Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1wdVV0bkExY2xzQUxHSXdkcU5VdjBBdVVhNlhTeTNtWWlDVi1qLUJyQmVYVmhoZHU4UU83WFhuM2N1Tk9USDFaZ1Bfd0hDd0hwMmRUNEdVaGxnZzd4S3BWdjN3WlRSeDhxdXkwVERiQlpDSnBLV0xKTkNPejl2UmZpejJtZjh0Z1VqYURSNENCOFZfdEFFR2lpQTZVekJwaV9JX1BSYw?oc=5",
-      "headline": "New German IRIS-T air defense system arrives in Ukraine, Zelensky says",
-      "evidenceSummary": "The Kyiv Independent report (20 Dec): New German IRIS-T air defense system arrives in Ukraine, Zelensky says.",
+      "sourceType": "Official",
+      "sourceName": "Офіційне інтернет-представництво Президента України",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXRIY3ozYzZqXzN3NVZWOEUtdjdIODg2dDNGNk9LZFBoT1hrRmkzMWRmZVNCTWRZQmFURnZTNUh0bzJFYjhzR0ljU3RuTkFRckxTeGxORVN5TnFxQVA2cC1PNzg1aGoyMzZ0bVVYbF9ydmxnMXpYUGxMa0x3dHEtMmxnLTJ6bHRxVXNzZGU1UWI1b2VqMGZaam5vdUxHT3lxbHBnR0hPOA?oc=5",
+      "headline": "Volodymyr Zelenskyy and Mark Rutte Discussed Diplomatic Efforts and Strengthening Ukraine’s Air Defense - Офіційне інтернет-представництво Президента України",
+      "evidenceSummary": "Офіційне інтернет-представництво Президента України release (21 Dec): Volodymyr Zelenskyy and Mark Rutte Discussed Diplomatic Efforts and Strengthening Ukraine’s Air Defense - Офіційне інтернет-представництво Президента України.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-20T17:31:06.000Z",
-      "reportedAt": "2026-12-20T17:31:06.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.454Z"
+      "confirmedAt": "2026-12-21T19:34:00.000Z",
+      "reportedAt": "2026-12-21T19:34:00.000Z",
+      "verifiedAt": "2026-12-22T11:53:34.226Z"
     },
     {
       "id": "vip-il",
@@ -490,7 +490,7 @@
       "lat": 31.7784,
       "lon": 35.2034,
       "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Prime Minister’s Office).",
-      "nextScheduledText": "Next: Reported schedule (22 December) — Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+      "nextScheduledText": "Next: Reported schedule (22 December) — Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
       "sourceType": "Official",
       "sourceName": "GOV.IL",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4MFdTMEZxZnZhcFRrb21BeVZjYndRYXBUVDVBMG5JX2ctaWFheHhUTV9tdE0xTnhuZ0xsY2JndXNSNzdWUDBKRDZ5dGI3M2VlUkNGN19PTWFpMVFpaTJpM29UUlo?oc=5",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T23:42:35.000Z",
       "reportedAt": "2026-12-21T23:42:35.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.473Z"
+      "verifiedAt": "2026-12-22T11:53:34.236Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T09:10:23.000Z",
       "reportedAt": "2026-12-18T09:10:23.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.506Z"
+      "verifiedAt": "2026-12-22T11:53:34.240Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T18:20:22.000Z",
       "reportedAt": "2026-12-21T18:20:22.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.566Z"
+      "verifiedAt": "2026-12-22T11:53:34.247Z"
     },
     {
       "id": "vip-ir",
@@ -578,21 +578,21 @@
       "cityCountry": "Tehran, Iran",
       "displayLocation": "Presidential Office, Tehran, Iran",
       "locationName": "Presidential Office, Tehran, Iran",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 35.6892,
       "lon": 51.389,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 15 December (base: Presidential Office).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "ریاست جمهوری",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiZlQ4cmVmNVBfa0l0c1UxeGIzTFF5bEJsZmQwV2lMWGFoVVByZldqaFBuRmtwQlNGUnZaR1R1Vjl2eWlD?oc=5",
-      "headline": "President Pezeshkian commends Pope Leo XIV for anti-war stance",
-      "evidenceSummary": "ریاست جمهوری release (15 Dec): President Pezeshkian commends Pope Leo XIV for anti-war stance.",
+      "sourceType": "Default",
+      "sourceName": "president.ir",
+      "sourceUrl": "https://www.president.ir/en",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-15T11:35:39.000Z",
-      "reportedAt": "2026-12-15T11:35:39.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.874Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-22T11:53:34.629Z",
+      "verifiedAt": "2026-12-22T11:53:34.629Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T09:30:45.000Z",
       "reportedAt": "2026-12-21T09:30:45.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.895Z"
+      "verifiedAt": "2026-12-22T11:53:34.667Z"
     },
     {
       "id": "vip-br",
@@ -651,10 +651,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQUVCM1ZfRjF4YXJmTU9vY25HOFVka2I2YUk0QXlkZ3Y3d1RIZEZMUExfLWlZTGowdHU3b0lRQjFpbHJxNE1JSlNUek9BbzJRNDVGOHZQMzlzcXFrMlc2bXhLRXEtYXpJVVY5d2VKWk5GNjdid3dFdnN4eTJVVVJ3c3RvWlBfRHhtNXk3V0FfVVlSNkRGTWxySHg5TWFvbUh6WWh1RVF6bVdZRlVtMUVxSEhHdEM1cVdBSEhWUmNCR1N6TjJEQkpjSTlLTE9JdEt1NVFXZER3QQ?oc=5",
       "headline": "Speech by President Lula at the IBSA Summit in South Africa — Planalto",
       "evidenceSummary": "www.gov.br release (19 Dec): Speech by President Lula at the IBSA Summit in South Africa — Planalto.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-19T04:21:36.000Z",
       "reportedAt": "2026-12-19T04:21:36.000Z",
-      "verifiedAt": "2026-12-22T02:16:16.996Z"
+      "verifiedAt": "2026-12-22T11:53:34.729Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T18:20:00.000Z",
       "reportedAt": "2026-12-21T18:20:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.040Z"
+      "verifiedAt": "2026-12-22T11:53:34.741Z"
     },
     {
       "id": "vip-ar",
@@ -702,21 +702,21 @@
       "cityCountry": "Buenos Aires, Argentina",
       "displayLocation": "Casa Rosada, Buenos Aires, Argentina",
       "locationName": "Casa Rosada, Buenos Aires, Argentina",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": -34.6083,
       "lon": -58.3712,
-      "lastSeenText": "Unable to determine current location.",
-      "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "casarosada.gob.ar",
-      "sourceUrl": "https://www.casarosada.gob.ar/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Casa Rosada).",
+      "nextScheduledText": "Next: Reported schedule (21 December) — Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
+      "sourceType": "News",
+      "sourceName": "Buenos Aires Herald",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmtHLW9xaGxOSDdIbGhDVGxKT25JaG5DWEp0OGdacExUSTVsVkFiZ2NJZW5fZEhWSk85dkFQX2V5bGk1enZXVjJINF9SUDVHMWNfVzBzVXc1b2pQV2pWOEhBYVJNNHN1TnBYRmd2a29xNGxpNGRKNnBTbTRlMkdJeUF1NHUxWEhDWmxwR2VaZWhwbG9XbWJNTzVTMGJmMlVKX1RZ?oc=5",
+      "headline": "Senate greenlights Milei’s 2027 budget, goes back to lower house",
+      "evidenceSummary": "Buenos Aires Herald report (18 Dec): Senate greenlights Milei’s 2027 budget, goes back to lower house.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:17.042Z",
-      "verifiedAt": "2026-12-22T02:16:17.042Z"
+      "confirmedAt": "2026-12-18T14:08:24.000Z",
+      "reportedAt": "2026-12-18T14:08:24.000Z",
+      "verifiedAt": "2026-12-22T11:53:34.767Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:17.065Z",
-      "verifiedAt": "2026-12-22T02:16:17.065Z"
+      "reportedAt": "2026-12-22T11:53:34.813Z",
+      "verifiedAt": "2026-12-22T11:53:34.813Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:17.349Z",
-      "verifiedAt": "2026-12-22T02:16:17.349Z"
+      "reportedAt": "2026-12-22T11:53:35.155Z",
+      "verifiedAt": "2026-12-22T11:53:35.155Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.401Z"
+      "verifiedAt": "2026-12-22T11:53:35.170Z"
     },
     {
       "id": "vip-ng",
@@ -830,17 +830,17 @@
       "locationMode": "verified_in_capital",
       "lat": 9.0579,
       "lon": 7.4951,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Aso Rock Presidential Villa).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 22 December (base: Aso Rock Presidential Villa).",
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "The State House, Abuja",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVYwUXNLeU1ZWTRYRXJRa2VobE1rMjMzbVUwWHIyYUloSnJKOFplNmxURzVRSV9ETlg3WXI0X1c4UGZPTnRTejJxNGc5c094aGhBMVJsVnpsbTBWNWJmNXU5enpTNjRwMnhjNFVkdFRQUnpUV3RCTVdQMHpiOVh2emRqb1o0M0VrdGZ3RDczMXNPMGJWU3hvT1hR?oc=5",
-      "headline": "PRESIDENT TINUBU CELEBRATES EKITI GOVERNOR OYEBANJI ON HIS BIRTHDAY",
-      "evidenceSummary": "The State House, Abuja release (21 Dec): PRESIDENT TINUBU CELEBRATES EKITI GOVERNOR OYEBANJI ON HIS BIRTHDAY.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTndqUXBWVng4UXMzYmUtTjZ3UmJyOWZidVE2RWVWTjU0ZjBKUkpfNnIwLUF0ZE9uSFhqR0J1ZWdDVUZPak54VElWS01OUkV1Z25wYU1yQV92NklrRFZ0dWFJd3lYM21GcTV1di05Z1FUb3Y0RXYxdTRSaEp6LUgtWEZwTk5HanQxeUZueWxqOGFLaFBWYnFBdmxB?oc=5",
+      "headline": "RESIDENT TINUBU ASSURES FCT RESIDENTS OF PROSPERITY, SAYS OPPOSITION",
+      "evidenceSummary": "The State House, Abuja release (22 Dec): RESIDENT TINUBU ASSURES FCT RESIDENTS OF PROSPERITY, SAYS OPPOSITION.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-21T15:11:15.000Z",
-      "reportedAt": "2026-12-21T15:11:15.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.478Z"
+      "confirmedAt": "2026-12-22T10:09:28.000Z",
+      "reportedAt": "2026-12-22T10:09:28.000Z",
+      "verifiedAt": "2026-12-22T11:53:35.187Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T10:35:00.000Z",
       "reportedAt": "2026-12-21T10:35:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.482Z"
+      "verifiedAt": "2026-12-22T11:53:35.197Z"
     },
     {
       "id": "vip-ke",
@@ -893,7 +893,7 @@
       "lat": -1.2921,
       "lon": 36.8219,
       "lastSeenText": "No foreign travel reported; latest news activity logged on 15 December (base: State House).",
-      "nextScheduledText": "Next: Reported schedule (15 December) — Ruto, AU align priorities ahead of G20 talks",
+      "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Daily Nation",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWFMbG1icWlDalNfZUQ4SnpsY0QwUjJhcDZUNWlGUWsxZkxZNkx6WGV2eGpqV2k4OXVSM3NRbGg0SXU3MXI5emhOVkI1QWVIa1RmS1M2aWl5ZXVIOXZlU2xlTWRGSldxMHRUTnU4NzliamNVWDE1a3RoYi1RRXYzZ09KSTc4aFcxQU1pWlVCYTZTS1lsUERzTUtWVFhBRDhsMC1ZemZwS1V0WTR5VWlkOUtyT0E?oc=5",
@@ -902,7 +902,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-15T13:35:19.000Z",
       "reportedAt": "2026-12-15T13:35:19.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.558Z"
+      "verifiedAt": "2026-12-22T11:53:35.287Z"
     },
     {
       "id": "vip-et",
@@ -926,14 +926,14 @@
       "lastSeenText": "No foreign travel reported; latest official activity logged on 16 December (base: Office of the Prime Minister).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "pmo.gov.et",
+      "sourceName": "Digital Ethiopia 2030",
       "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XT1NBZzNMU0JsNDhla1lrdkpkTS1mVmd2Ty12SVJjVHAtTzd6dHVSd0VtZ3ZzVW9zanhNSmZ1cDVYRVk1VUVvZEZlMDZ0MUF5dFpON0pXSEdlUnBtTnZjN0VmN3duenduWWJMeGFCOHJ6cnVYVmc?oc=5",
       "headline": "Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi",
-      "evidenceSummary": "pmo.gov.et release (16 Dec): Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi.",
+      "evidenceSummary": "Digital Ethiopia 2030 release (16 Dec): Investment and Industry: Prime Minister Abiy Ahmed Visits Africa Farming Industries at Bole Lemi.",
       "confidence": "Low",
       "confirmedAt": "2026-12-16T04:20:09.000Z",
       "reportedAt": "2026-12-16T04:20:09.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.663Z"
+      "verifiedAt": "2026-12-22T11:53:35.362Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-22T02:16:17.807Z"
+      "verifiedAt": "2026-12-22T11:53:35.590Z"
     },
     {
       "id": "vip-id",
@@ -994,8 +994,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:17.863Z",
-      "verifiedAt": "2026-12-22T02:16:17.863Z"
+      "reportedAt": "2026-12-22T11:53:35.689Z",
+      "verifiedAt": "2026-12-22T11:53:35.689Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:17.974Z",
-      "verifiedAt": "2026-12-22T02:16:17.974Z"
+      "reportedAt": "2026-12-22T11:53:35.830Z",
+      "verifiedAt": "2026-12-22T11:53:35.830Z"
     },
     {
       "id": "vip-my",
@@ -1054,10 +1054,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazJ3UmZmUWxRZVlMYzFEWHNpVl85b0xaQi1Td01fblBpSUVqMGNBc21WSHQ1R1ZYcHdlZE1wQkdNdFY3UkRIbGktZGplZ3ZSNHJiY09OVmVheENfYVpGTEtmdTlGMUFnTThael80R25iM1V6ellsMWFRTVlHbm5EendnUFJIRktSRGQ2ZDdlelBNTzZuZ2VyY0F3SXlOUjdSWEJzV1RlWmN0NW82ZlHSAbMBQVVfeXFMTW0xaHd2M2FpcGI2bEFZSVpOUzZlUkdfclFiYlp4Zjg3blZ1N2xVSFZ6c1U3bU5GYzRDUl9HT2Q5eElzZnlaX2ZRdnAtcFJGYmVQMWZ0N196YzJ1UWNVMFA0aGdyZXI3Mkl6QzIwS3pMV0xVOGtLcm5MM1phbkx3YzJETjViYkRZZ05KLWRQcDlFenM1dGVBTDkzQktueDZYMndMYkdrcHVaWG4yUmQzNlFKdVk?oc=5",
       "headline": "Malaysian PM Anwar Ibrahim says government still has ‘comfortable majority’",
       "evidenceSummary": "Al Jazeera report (21 Dec): Malaysian PM Anwar Ibrahim says government still has ‘comfortable majority’.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-21T12:38:42.000Z",
       "reportedAt": "2026-12-21T12:38:42.000Z",
-      "verifiedAt": "2026-12-22T02:16:18.022Z"
+      "verifiedAt": "2026-12-22T11:53:36.096Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T01:56:57.000Z",
       "reportedAt": "2026-12-18T01:56:57.000Z",
-      "verifiedAt": "2026-12-22T02:16:18.084Z"
+      "verifiedAt": "2026-12-22T11:53:36.166Z"
     },
     {
       "id": "vip-ph",
@@ -1118,8 +1118,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:18.136Z",
-      "verifiedAt": "2026-12-22T02:16:18.136Z"
+      "reportedAt": "2026-12-22T11:53:36.208Z",
+      "verifiedAt": "2026-12-22T11:53:36.208Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-21T22:13:00.000Z",
       "reportedAt": "2026-12-21T22:13:00.000Z",
-      "verifiedAt": "2026-12-22T02:16:18.308Z"
+      "verifiedAt": "2026-12-22T11:53:36.485Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:18.328Z",
-      "verifiedAt": "2026-12-22T02:16:18.328Z"
+      "reportedAt": "2026-12-22T11:53:36.513Z",
+      "verifiedAt": "2026-12-22T11:53:36.513Z"
     },
     {
       "id": "vip-bd",
@@ -1211,8 +1211,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T02:16:18.334Z",
-      "verifiedAt": "2026-12-22T02:16:18.334Z"
+      "reportedAt": "2026-12-22T11:53:36.621Z",
+      "verifiedAt": "2026-12-22T11:53:36.621Z"
     }
   ]
 }
