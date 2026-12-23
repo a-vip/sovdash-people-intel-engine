@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T19:30:31.704Z",
+  "updatedAt": "2026-12-23T00:36:17.260Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 14,
+  "confirmedCount": 10,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T05:29:42.000Z",
       "reportedAt": "2026-12-21T05:29:42.000Z",
-      "verifiedAt": "2026-12-22T19:30:29.618Z"
+      "verifiedAt": "2026-12-23T00:36:15.211Z"
     },
     {
       "id": "tech-amodei",
@@ -51,21 +51,21 @@
       "cityCountry": "San Francisco, USA",
       "displayLocation": "Anthropic HQ, San Francisco, USA",
       "locationName": "Anthropic HQ, San Francisco, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 37.7905,
       "lon": -122.4005,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Anthropic HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Business Insider Africa",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ2JNNWUxdE12ejlkMzY5RjVaS3FJd2NkZGlkRUp2ekRmZnlTRnlaTFZyYm9ZeVBtYkVzN0Q4NnUyc1Z1MmJNbW5VdVNmaDZGa1l6V3dJenJaR1MxZkNwR01CUHBTOEh2dVpfMUZKVEpnVnd2bFY4ZEw5dVc5c05Jc3hkS0RBNUtocVg5U1g0SVRSOFhaME84YmJ6M1E2aFZKbWhEX0ctRnhuVFVsR3Y1bGNBQ2NodmhfQnRZN1h6aF9mbk9YVjl5WnoxOU8?oc=5",
-      "headline": "Dario Amodei told staff Sam Altman wasn't a good guy, former Anthropic researcher says",
-      "evidenceSummary": "Business Insider Africa report (18 Dec): Dario Amodei told staff Sam Altman wasn't a good guy, former Anthropic researcher says.",
+      "sourceType": "Default",
+      "sourceName": "anthropic.com",
+      "sourceUrl": "https://www.anthropic.com/news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-18T18:04:26.000Z",
-      "reportedAt": "2026-12-18T18:04:26.000Z",
-      "verifiedAt": "2026-12-22T19:30:29.619Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-23T00:36:15.212Z",
+      "verifiedAt": "2026-12-23T00:36:15.212Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T13:24:00.000Z",
       "reportedAt": "2026-12-22T13:24:00.000Z",
-      "verifiedAt": "2026-12-22T19:30:29.619Z"
+      "verifiedAt": "2026-12-23T00:36:15.212Z"
     },
     {
       "id": "tech-musk",
@@ -120,14 +120,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
-      "headline": "Elon Musk says SpaceX and he will donate incremental shares monthly",
-      "evidenceSummary": "Reuters report (18 Dec): Elon Musk says SpaceX and he will donate incremental shares monthly.",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1h6VDRvVk82R1duS1VFcWYtNHk4eTFRVFdGM3BOaWIyUUZ3bm4xa3dpcUpFMGVrdzUxbGxsMkU3dnJTOXJmWjZ0TUtjU0paZGN4V2VjM2UxT2FRQXVwR1FtcnRibVI4Zk5sMHRmbnYzem9iejBQRmNvcnp2dkVDak85MTdoc2tzS3B0SDRGZFZwazlJ?oc=5",
+      "headline": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+      "evidenceSummary": "Yahoo Finance report (18 Dec): Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-18T02:38:00.000Z",
-      "reportedAt": "2026-12-18T02:38:00.000Z",
-      "verifiedAt": "2026-12-22T19:30:29.619Z"
+      "confirmedAt": "2026-12-18T16:00:08.000Z",
+      "reportedAt": "2026-12-18T16:00:08.000Z",
+      "verifiedAt": "2026-12-23T00:36:15.213Z"
     },
     {
       "id": "tech-hassabis",
@@ -158,7 +158,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T08:00:00.000Z",
       "reportedAt": "2026-12-18T08:00:00.000Z",
-      "verifiedAt": "2026-12-22T19:30:29.619Z"
+      "verifiedAt": "2026-12-23T00:36:15.213Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:29.620Z",
-      "verifiedAt": "2026-12-22T19:30:29.620Z"
+      "reportedAt": "2026-12-23T00:36:15.213Z",
+      "verifiedAt": "2026-12-23T00:36:15.213Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T10:02:30.000Z",
       "reportedAt": "2026-12-22T10:02:30.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.042Z"
+      "verifiedAt": "2026-12-23T00:36:15.623Z"
     },
     {
       "id": "tech-zuck",
@@ -245,13 +245,13 @@
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "The Independent",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEhHRTFFb0UzM2lUZjZmT01ZbGRtSDBwVzNMWDVYOGdxRXo1N0VhTmNsMFBsOGp6U2h0WXdudnBCaS15cW1FdmF5VjV2VDZ4R2dDQTJNa1RzSVdwV2tIVHV4OWtublZVbk02RXBGRFMyUmpvZlc0R2w3c3NoSFV4WjczODF2X3MxVkE5cWlHVmIyRVdJdld2ODJn?oc=5",
-      "headline": "Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person",
-      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces birth of fourth child as he becomes world’s third-richest person.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW9yT1l2cVRwZkNwZFZoblAwWmVoN1JNbWg1cjd2V2NwTTE1YS1seC14ZzEtWVpVNER6MG81ZGptc3dsWkduVTlqZUEySDBVV2lTaENHQzJiZTZWZGdiblpWQ0Vrc3lBek5jY2d1UjhhU211OWJIcFV6OVpqMUhhRVdYZnJRMmo3YXdoaVRBczlUNHhaQkpr?oc=5",
+      "headline": "Mark Zuckerberg announces the birth of his son and shares baby’s name",
+      "evidenceSummary": "The Independent report (18 Dec): Mark Zuckerberg announces the birth of his son and shares baby’s name.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-18T10:05:00.000Z",
-      "reportedAt": "2026-12-18T10:05:00.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.107Z"
+      "confirmedAt": "2026-12-18T10:38:00.000Z",
+      "reportedAt": "2026-12-18T10:38:00.000Z",
+      "verifiedAt": "2026-12-23T00:36:15.734Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:30.129Z",
-      "verifiedAt": "2026-12-22T19:30:30.129Z"
+      "reportedAt": "2026-12-23T00:36:15.739Z",
+      "verifiedAt": "2026-12-23T00:36:15.739Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:30.146Z",
-      "verifiedAt": "2026-12-22T19:30:30.146Z"
+      "reportedAt": "2026-12-23T00:36:15.755Z",
+      "verifiedAt": "2026-12-23T00:36:15.755Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:30.181Z",
-      "verifiedAt": "2026-12-22T19:30:30.181Z"
+      "reportedAt": "2026-12-23T00:36:15.766Z",
+      "verifiedAt": "2026-12-23T00:36:15.766Z"
     },
     {
       "id": "tech-karp",
@@ -361,21 +361,21 @@
       "cityCountry": "Denver, Colorado, USA",
       "displayLocation": "Palantir HQ, Denver, Colorado, USA",
       "locationName": "Palantir HQ, Denver, Colorado, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 39.7392,
       "lon": -104.9903,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 19 December (base: Palantir HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkYxeXlPZGYybHpLbnNaTW9MbG1OZHBweFpuMFlaR1lIV1VsMk9pNml4UkhOeDRHRzdWY0t5ZTk3b2xHSkNoRVZfOWhKdlN3SGxuWkJzQzItd1VpakhSVGoyRFJlUmRYN2xWVTI3NmlVSVpscDdfWUt3bWUxQUllWHZqYVhaXzV3bG1nN2tiWDl6MmE4ZHRwVFpLNEZYcFAw?oc=5",
-      "headline": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
-      "evidenceSummary": "Yahoo Finance report (19 Dec): Palantir's Stock Is Back Where It Started 2026. Its Business Isn't..",
+      "sourceType": "Default",
+      "sourceName": "palantir.com",
+      "sourceUrl": "https://www.palantir.com/newsroom/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-19T23:24:02.000Z",
-      "reportedAt": "2026-12-19T23:24:02.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.200Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-23T00:36:15.774Z",
+      "verifiedAt": "2026-12-23T00:36:15.774Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:30.602Z",
-      "verifiedAt": "2026-12-22T19:30:30.602Z"
+      "reportedAt": "2026-12-23T00:36:16.102Z",
+      "verifiedAt": "2026-12-23T00:36:16.102Z"
     },
     {
       "id": "tech-luckey",
@@ -437,7 +437,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-16T15:33:13.000Z",
       "reportedAt": "2026-12-16T15:33:13.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.603Z"
+      "verifiedAt": "2026-12-23T00:36:16.189Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.626Z"
+      "verifiedAt": "2026-12-23T00:36:16.209Z"
     },
     {
       "id": "tech-liang",
@@ -493,13 +493,13 @@
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "South China Morning Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhqV1FDTjF2Sl9XdFRYaHY2WVpld3RnSE0ybkcwOU1UR1VuWVlIaHFJc0tYUFdmempoNmlzT291VFkzNFVXMElQNnI2WTdLa0VaaE9Oa2Rsc3dKbkgxZjlrLUxEMm5Ud3dZNG1NaGl0bDlLeDVhdTdiTzlzckhYTElmeDFvdGRPVWgwTjNGSlNKV1FMLThvYWhydC1pWE5OQ1AxWmxMSHdVY3BLMXN1S3FYaC1ad2dFTjhNSU9MRlRSQdIBwgFBVV95cUxOaGJfQk1OR2EzYlJwblNfV2RyMzNoQWNiUjBJbXZhMTBmWXlyV1Z1XzROX3AtbkQ5WVlvSXVZbzFuR0NpSmNYLVUyUWNySTZJa3hPU2ctVklRRWNnM0gtWmtXd01qS0h5djFHbG00ak44Ui00dnhja2NZZkIzb05PRkx2QUFxbW8wOUVBX0lEaDVDNHg4enJmN2lGZkp2M1p6UHZhOUxVRlFvdWQtNEhvbE5vVFdZMEdQcXRvOHFuVzNQUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhqV1FDTjF2Sl9XdFRYaHY2WVpld3RnSE0ybkcwOU1UR1VuWVlIaHFJc0tYUFdmempoNmlzT291VFkzNFVXMElQNnI2WTdLa0VaaE9Oa2Rsc3dKbkgxZjlrLUxEMm5Ud3dZNG1NaGl0bDlLeDVhdTdiTzlzckhYTElmeDFvdGRPVWgwTjNGSlNKV1FMLThvYWhydC1pWE5OQ1AxWmxMSHdVY3BLMXN1S3FYaC1ad2dFTjhNSU9MRlRSQQ?oc=5",
       "headline": "US commerce chief says trade team spared CXMT and DeepSeek from blacklist",
       "evidenceSummary": "South China Morning Post report (18 Dec): US commerce chief says trade team spared CXMT and DeepSeek from blacklist.",
       "confidence": "Low",
       "confirmedAt": "2026-12-18T06:00:07.000Z",
       "reportedAt": "2026-12-18T06:00:07.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.630Z"
+      "verifiedAt": "2026-12-23T00:36:16.216Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:30.678Z",
-      "verifiedAt": "2026-12-22T19:30:30.678Z"
+      "reportedAt": "2026-12-23T00:36:16.275Z",
+      "verifiedAt": "2026-12-23T00:36:16.275Z"
     },
     {
       "id": "tech-robinli",
@@ -547,21 +547,21 @@
       "cityCountry": "Beijing, China",
       "displayLocation": "Baidu Campus, Beijing, China",
       "locationName": "Baidu Campus, Beijing, China",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 22 December (base: Baidu Campus).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TbTU4MzBmZUZFUFVGdjVmUnhOWkpzSFpmM3FZd2R0Y1JOaEY1MmtfQUFzYjdfZXV3ak05UEZyMmg2ZUF6QXE4b3lVbVVKb0l5eWROZGd6SlhHak9yMGVv?oc=5",
-      "headline": "Li Zheyu（Chinese street dance athlete）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (22 Dec): Li Zheyu（Chinese street dance athlete）_Baiduwiki.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-22T14:10:52.000Z",
-      "reportedAt": "2026-12-22T14:10:52.000Z",
-      "verifiedAt": "2026-12-22T19:30:30.718Z"
+      "sourceType": "Default",
+      "sourceName": "ir.baidu.com",
+      "sourceUrl": "https://ir.baidu.com/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
+      "confidence": "Low",
+      "confirmedAt": null,
+      "reportedAt": "2026-12-23T00:36:16.295Z",
+      "verifiedAt": "2026-12-23T00:36:16.295Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:31.048Z",
-      "verifiedAt": "2026-12-22T19:30:31.048Z"
+      "reportedAt": "2026-12-23T00:36:16.524Z",
+      "verifiedAt": "2026-12-23T00:36:16.524Z"
     },
     {
       "id": "tech-ccwei",
@@ -609,21 +609,21 @@
       "cityCountry": "Hsinchu, Taiwan",
       "displayLocation": "TSMC Fab 12 HQ, Hsinchu, Taiwan",
       "locationName": "TSMC Fab 12 HQ, Hsinchu, Taiwan",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 24.7736,
       "lon": 121.0102,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: TSMC Fab 12 HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "TSMC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
-      "headline": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
-      "evidenceSummary": "TSMC release (17 Dec): TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas.",
+      "sourceType": "Default",
+      "sourceName": "pr.tsmc.com",
+      "sourceUrl": "https://pr.tsmc.com/english/latest-news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-17T12:00:00.000Z",
-      "reportedAt": "2026-12-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-22T19:30:31.052Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-23T00:36:16.620Z",
+      "verifiedAt": "2026-12-23T00:36:16.620Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T11:46:43.000Z",
       "reportedAt": "2026-12-22T11:46:43.000Z",
-      "verifiedAt": "2026-12-22T19:30:31.055Z"
+      "verifiedAt": "2026-12-23T00:36:16.656Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:31.070Z",
-      "verifiedAt": "2026-12-22T19:30:31.070Z"
+      "reportedAt": "2026-12-23T00:36:16.715Z",
+      "verifiedAt": "2026-12-23T00:36:16.715Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:31.228Z",
-      "verifiedAt": "2026-12-22T19:30:31.228Z"
+      "reportedAt": "2026-12-23T00:36:16.728Z",
+      "verifiedAt": "2026-12-23T00:36:16.728Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:31.258Z",
-      "verifiedAt": "2026-12-22T19:30:31.258Z"
+      "reportedAt": "2026-12-23T00:36:16.795Z",
+      "verifiedAt": "2026-12-23T00:36:16.795Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-22T19:30:31.357Z",
-      "verifiedAt": "2026-12-22T19:30:31.357Z"
+      "reportedAt": "2026-12-23T00:36:16.850Z",
+      "verifiedAt": "2026-12-23T00:36:16.850Z"
     }
   ]
 }
