@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T00:33:18.667Z",
+  "updatedAt": "2026-12-24T11:47:21.024Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 11,
+  "confirmedCount": 13,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -31,10 +31,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmszaElxUG1CNlBOMko4YVZpRXZwSFFzOU1RT05pQV9KNUNhREdPQWNIVkFjajl5WC1HWkRSbW9mWmJ2Y3J1TDE1NGMwc3VLU1ZHUmtEV1I4WTBpeDVQSzdGSGpEYndoSnZxY0llTXJ5UUZzVHhSTE9YbmNQSHNjTXZzajU1Tlk3alhBeg?oc=5",
       "headline": "Sam altman should step down alongside his cfo",
       "evidenceSummary": "OpenAI Developer Community release (21 Dec): Sam altman should step down alongside his cfo.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-21T05:29:42.000Z",
       "reportedAt": "2026-12-21T05:29:42.000Z",
-      "verifiedAt": "2026-12-24T00:33:16.643Z"
+      "verifiedAt": "2026-12-24T11:47:18.130Z"
     },
     {
       "id": "tech-amodei",
@@ -51,21 +51,21 @@
       "cityCountry": "San Francisco, USA",
       "displayLocation": "Anthropic HQ, San Francisco, USA",
       "locationName": "Anthropic HQ, San Francisco, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 37.7905,
       "lon": -122.4005,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Anthropic HQ).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "anthropic.com",
-      "sourceUrl": "https://www.anthropic.com/news",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUktuOXd6bjE1eXVCY1ZXQ21jaUstTlU3RjFoSldrQzNfTW5MTjhWMmQwOHJvUG44b2tYSHFETmRKWHpnUDZRWHIwYlV4MzFMXzk0MzJVMmFZUUhkS2ljQUpERkdPaV9Wem1sandKRFhBSi1ya194UXRoSDBwR2U2VjRB?oc=5",
+      "headline": "Dario Amodei told staff Sam Altman wasn't a good guy, former Anthropic researcher says",
+      "evidenceSummary": "Business Insider report (18 Dec): Dario Amodei told staff Sam Altman wasn't a good guy, former Anthropic researcher says.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:16.643Z",
-      "verifiedAt": "2026-12-24T00:33:16.643Z"
+      "confirmedAt": "2026-12-18T18:04:00.000Z",
+      "reportedAt": "2026-12-18T18:04:00.000Z",
+      "verifiedAt": "2026-12-24T11:47:18.130Z"
     },
     {
       "id": "tech-huang",
@@ -86,17 +86,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.3708,
       "lon": -122.0375,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: NVIDIA Voyager Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 23 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Semafor",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tT2NhZDNaQmNWRXQ4QUxhREVZM3h3dUNXVnc5RVhXZUxhMmI0ekZZUkk5N1hlcjAtV0x5YUQ5WVNHMTliMXZjZFJjSElmYzktM0hBOXUzWUd2WWh5OURpWXliNzNhV2R4cl9ORElVcFVaM0FKS2RfTTlDM3RkSzA?oc=5",
-      "headline": "Jensen Huang breaks silence, addresses succession plan",
-      "evidenceSummary": "Semafor report (22 Dec): Jensen Huang breaks silence, addresses succession plan.",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0x5RnItenZ6dFVHTFBnblUzNFpjd3RBNEotN2NNYjNWbUdFZ1J4NFZ3NFg1dUV3V3RBMHZLQjFjc2VzaDJTMHZMQjA5WDI2U0lXTFVVME9IdVlQLUlYcFY3VEpiZ19ya2FOWlgzeUVtc3dXcUJaZ1A5b1MtMjUxOXQ1eDVQV002OGpGRFJXazFkenBvV0hQbGVqUQ?oc=5",
+      "headline": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
+      "evidenceSummary": "Yahoo Finance report (23 Dec): PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-22T22:50:00.000Z",
-      "reportedAt": "2026-12-22T22:50:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:16.644Z"
+      "confirmedAt": "2026-12-23T17:54:10.000Z",
+      "reportedAt": "2026-12-23T17:54:10.000Z",
+      "verifiedAt": "2026-12-24T11:47:18.131Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T02:38:00.000Z",
       "reportedAt": "2026-12-18T02:38:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:16.644Z"
+      "verifiedAt": "2026-12-24T11:47:18.131Z"
     },
     {
       "id": "tech-hassabis",
@@ -158,7 +158,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T08:00:00.000Z",
       "reportedAt": "2026-12-18T08:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:16.644Z"
+      "verifiedAt": "2026-12-24T11:47:18.131Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:16.644Z",
-      "verifiedAt": "2026-12-24T00:33:16.644Z"
+      "reportedAt": "2026-12-24T11:47:18.131Z",
+      "verifiedAt": "2026-12-24T11:47:18.131Z"
     },
     {
       "id": "tech-nadella",
@@ -206,21 +206,21 @@
       "cityCountry": "Redmond / Seattle, USA",
       "displayLocation": "Microsoft Redmond Campus, Redmond / Seattle, USA",
       "locationName": "Microsoft Redmond Campus, Redmond / Seattle, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 47.674,
       "lon": -122.1215,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: Microsoft Redmond Campus).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "news.microsoft.com",
-      "sourceUrl": "https://news.microsoft.com/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.028Z",
-      "verifiedAt": "2026-12-24T00:33:17.028Z"
+      "sourceType": "News",
+      "sourceName": "Hindustan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYktSMGJCaUJxVndJSUdkMHluY3BzbDY0S011dFBrdEZtZ2Iyb1diYjZqRnJjbllLZGU3b2cyekpaNGJqWGJGMzVXYUdUWUZXV0NuTTZ2Mi1UNG4tQkswUG9PczNUUWJZS25fMWRuUFUyc1hudXdOT3FqWmN3a21FZWpqd05vUGIyVk9CMDBnZjkxYnlJWHR1VU1kdVlVaGxHRkNRLXlFWkxyM0psR3haTEpVU0ZBT0Z6ODN6WlNKSEdqbl9NWGlUWXhBWjRuQjF0cVNrSlBqN0pkaFRkSVk3Q0ozZm8yTGpmeUZMT3o3al9zMzdfQXU2Qng5eXpHbUxCSUNWSGZLMEhPTzVnWmpQTlZaZ9IBmAJBVV95cUxOTEtnSXBoUnVnX0kzbTBlZXhSemwzczh3LTdOTE0xUzloRzcwZEhiZDZ5d0NHREJ2V1d2ZVlOWFRsbTFXakhEaVY2MmdYQkRWZWM2WkZURFVyUHNublZ6b0N4aFFvWXNwVkJTTEpWZjRKd09QSlNUZEhadTg3OHRoOE1vZWg3OXRkTDhXWUh1TXR6NGhFbk12d3BjY2steTBsM19hRUJtOXdyQ3BkcF9ZQkRQN2FmOUJ2cGxSYmxHZ2pHTEdqb2ZhcWFlV2J2dmdRcWJzQnowZjdXWFRzNXlBVGJULTZlN2pwVkxGa0dCX0JvS2FpY092WmV0SVBDVnFKS29lbnl4SWxlU3lPRURGcnlCam9zcmtt?oc=5",
+      "headline": "Microsoft CEO Satya Nadella raises alarm over AI-driven cybersecurity threats, warns of ‘permanent tax’ on businesses | Hindustan Times",
+      "evidenceSummary": "Hindustan Times report (22 Dec): Microsoft CEO Satya Nadella raises alarm over AI-driven cybersecurity threats, warns of ‘permanent tax’ on businesses | Hindustan Times.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-22T10:02:30.000Z",
+      "reportedAt": "2026-12-22T10:02:30.000Z",
+      "verifiedAt": "2026-12-24T11:47:18.608Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:17.110Z"
+      "verifiedAt": "2026-12-24T11:47:18.632Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.120Z",
-      "verifiedAt": "2026-12-24T00:33:17.120Z"
+      "reportedAt": "2026-12-24T11:47:19.107Z",
+      "verifiedAt": "2026-12-24T11:47:19.107Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.127Z",
-      "verifiedAt": "2026-12-24T00:33:17.127Z"
+      "reportedAt": "2026-12-24T11:47:19.123Z",
+      "verifiedAt": "2026-12-24T11:47:19.123Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.183Z",
-      "verifiedAt": "2026-12-24T00:33:17.183Z"
+      "reportedAt": "2026-12-24T11:47:19.124Z",
+      "verifiedAt": "2026-12-24T11:47:19.124Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T15:51:00.000Z",
       "reportedAt": "2026-12-21T15:51:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:17.199Z"
+      "verifiedAt": "2026-12-24T11:47:19.520Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.536Z",
-      "verifiedAt": "2026-12-24T00:33:17.536Z"
+      "reportedAt": "2026-12-24T11:47:19.579Z",
+      "verifiedAt": "2026-12-24T11:47:19.579Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.598Z",
-      "verifiedAt": "2026-12-24T00:33:17.598Z"
+      "reportedAt": "2026-12-24T11:47:19.779Z",
+      "verifiedAt": "2026-12-24T11:47:19.779Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-24T00:33:17.639Z"
+      "verifiedAt": "2026-12-24T11:47:19.908Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T06:00:07.000Z",
       "reportedAt": "2026-12-18T06:00:07.000Z",
-      "verifiedAt": "2026-12-24T00:33:17.651Z"
+      "verifiedAt": "2026-12-24T11:47:19.987Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.703Z",
-      "verifiedAt": "2026-12-24T00:33:17.703Z"
+      "reportedAt": "2026-12-24T11:47:20.011Z",
+      "verifiedAt": "2026-12-24T11:47:20.011Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T10:12:32.000Z",
       "reportedAt": "2026-12-23T10:12:32.000Z",
-      "verifiedAt": "2026-12-24T00:33:17.711Z"
+      "verifiedAt": "2026-12-24T11:47:20.018Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:17.994Z",
-      "verifiedAt": "2026-12-24T00:33:17.994Z"
+      "reportedAt": "2026-12-24T11:47:20.027Z",
+      "verifiedAt": "2026-12-24T11:47:20.027Z"
     },
     {
       "id": "tech-ccwei",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-17T12:00:00.000Z",
       "reportedAt": "2026-12-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:18.034Z"
+      "verifiedAt": "2026-12-24T11:47:20.318Z"
     },
     {
       "id": "tech-fouquet",
@@ -644,17 +644,17 @@
       "locationMode": "verified_in_capital",
       "lat": 51.406,
       "lon": 5.4125,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: ASML Veldhoven Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: ASML Veldhoven Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNR1ZmMTEtSXFCdEkwMkpHY3FpVGlkcEVLY25zN0hZXy1ySC1jZmV5dXVyYTdWYUF5N0VwVEdvSGVlX0UtWTQyWFVKUzVqb3NBenhZaGZ2WC1BOEFFTnRNazZfN29zX3A1cFRHcGtyVnFFZi1JbWh6cDJMY3FtLVdqSWZGdjFJYW1YMHM5Rk9qdkRUZS1HN0pFN2pYU3ZYVUp0bWYzQmIzNXJ5N1p2Qjl3TV9CeDBuYlZvR1pvdnl3OHMtdU05SUh2WUZBd1VvTTNRZVZ0ZTcwUS0wX1ExYy1pREhsUlJJSFpjSzBlcFphU2daSDJLbFZhbHd0T2V0VjhBUXZiM2g0QUxuRWhJX0JLMkVPYUU3WGotanln?oc=5",
-      "headline": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
-      "evidenceSummary": "Tom's Hardware report (22 Dec): ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk.",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
+      "headline": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
+      "evidenceSummary": "Yahoo Finance report (24 Dec): ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-22T13:20:00.000Z",
-      "reportedAt": "2026-12-22T13:20:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:18.091Z"
+      "confirmedAt": "2026-12-24T10:09:48.000Z",
+      "reportedAt": "2026-12-24T10:09:48.000Z",
+      "verifiedAt": "2026-12-24T11:47:20.360Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:18.107Z",
-      "verifiedAt": "2026-12-24T00:33:18.107Z"
+      "reportedAt": "2026-12-24T11:47:20.368Z",
+      "verifiedAt": "2026-12-24T11:47:20.368Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:18.210Z",
-      "verifiedAt": "2026-12-24T00:33:18.210Z"
+      "reportedAt": "2026-12-24T11:47:20.372Z",
+      "verifiedAt": "2026-12-24T11:47:20.372Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:18.259Z",
-      "verifiedAt": "2026-12-24T00:33:18.259Z"
+      "reportedAt": "2026-12-24T11:47:20.471Z",
+      "verifiedAt": "2026-12-24T11:47:20.471Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:18.285Z",
-      "verifiedAt": "2026-12-24T00:33:18.285Z"
+      "reportedAt": "2026-12-24T11:47:20.636Z",
+      "verifiedAt": "2026-12-24T11:47:20.636Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T00:33:18.667Z",
+  "updatedAt": "2026-12-24T11:47:21.024Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 29,
+  "confirmedCount": 28,
   "verifiedTravelCount": 1,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T22:11:25.000Z",
       "reportedAt": "2026-12-23T22:11:25.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.585Z"
+      "verifiedAt": "2026-12-24T11:47:14.350Z"
     },
     {
       "id": "vip-uk",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T11:55:57.000Z",
       "reportedAt": "2026-12-22T11:55:57.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.609Z"
+      "verifiedAt": "2026-12-24T11:47:14.375Z"
     },
     {
       "id": "vip-fr",
@@ -87,7 +87,7 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "lastSeenText": "Last seen at Élysée Palace on 22 December; event time unspecified.",
-      "nextScheduledText": "Next: Reported schedule (21 December) — France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "nextScheduledText": "Next: Reported schedule (21 December) — Macron to visit French UN peacekeepers in Lebanon: sources",
       "sourceType": "News",
       "sourceName": "France 24",
       "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHdDZFRGbG1mTHk4ejIwQloxM0RmU3MxbnNPRHZId09FYkRxeElFQUNNYUFoVGZ6bEJHQnVmT2RlemFHcXdSLXpPaFczaWlKdktmM3FaMDdnTWVqSUtLellXMm1mMktrcENkb2tTOXBqSW9iRGdVZFB5OXdrX2lEWQ?oc=5",
@@ -96,7 +96,7 @@
       "confidence": "High",
       "confirmedAt": "2026-12-22T09:09:56.000Z",
       "reportedAt": "2026-12-22T09:09:56.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.611Z"
+      "verifiedAt": "2026-12-24T11:47:14.377Z"
     },
     {
       "id": "vip-de",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 52.52,
       "lon": 13.3694,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 23 December (base: Federal Chancellery).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: Federal Chancellery).",
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "DW.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT01ycXNZM3licXJzTlcwTk8zWEVpbWUxa1VWZXNmcDh0NXJLWXpjdGFGMGdxU1ZOd2otLUsxMUNwenRkeFBCWWpXejRVM3ltcTdfY2U0VnlaaVo3cmF5RlRRaWFFd1AySVljSW55dXV3UzhPaWZwaUpJaVlyaFBaVHhYS0YtUkFrTjk1VGE0LXUzUThGRlE4?oc=5",
       "headline": "Merz rejects joint federal-state working group on banning AfD, says states can act alone",
-      "evidenceSummary": "DW.com report (23 Dec): Merz rejects joint federal-state working group on banning AfD, says states can act alone.",
+      "evidenceSummary": "DW.com report (22 Dec): Merz rejects joint federal-state working group on banning AfD, says states can act alone.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-23T04:55:44.000Z",
-      "reportedAt": "2026-12-23T04:55:44.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.614Z"
+      "confirmedAt": "2026-12-22T18:41:54.000Z",
+      "reportedAt": "2026-12-22T18:41:54.000Z",
+      "verifiedAt": "2026-12-24T11:47:14.381Z"
     },
     {
       "id": "vip-it",
@@ -152,13 +152,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "Governo.it",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZnZySjlMWFJQTi05YTlRc3h0NUxlZjdGc0p6UlNDZWpROGRFS2hMdG5wVGowNG5MNm80eHF0YWFldm9MU29HVmdSeWFyMjVRelhYVjdOb0gzREpyaVp5akZEblBGWnpHOUpvYlE2Zk04WGVSZ0pYWVY1bS1rUUdQWmxneXE2UkYxSkVUejdiVHY0TTRJb3FOUWZqbGxBUnVXQ21GSEN6QzIyQldSVUxYeHh4R1VQZ0RTZjJJ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmNlcHlkbFAzb3hmdzVoU25jRV9hNWlZWXpBWnY1NUU2N1VYT281QkRCMWlfSXJZN0o3LXJWZEJPQWxGLXlwZVIxM1NLbVNtS2tkbUd0c3RZam1uNHN5TjhZalJWbzBId1EwbVZ0ZE9CUWVZc2NtWWVXYy1QVGgxaHRxMkJmOEx2N21FRDZMVkZPM3pTSjVWTnRScFE1U3Q3YVJYZF9UdjZKV3hUWWIwdkZvd3NJM28?oc=5",
       "headline": "President Meloni presents honours to the first responders to the explosion in Via dei Gordiani in Rome",
       "evidenceSummary": "Governo.it release (22 Dec): President Meloni presents honours to the first responders to the explosion in Via dei Gordiani in Rome.",
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T08:00:00.000Z",
       "reportedAt": "2026-12-22T08:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.616Z"
+      "verifiedAt": "2026-12-24T11:47:14.382Z"
     },
     {
       "id": "vip-eu",
@@ -179,17 +179,17 @@
       "locationMode": "verified_in_capital",
       "lat": 50.8438,
       "lon": 4.3826,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: Berlaymont Building).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 20 December (base: Berlaymont Building).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "EEAS",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVnZ6ejQwcERncUJYNFZ6eGZZbllZN1l0QV9xUEhfN2hONndkSExNTE12U1pKSkk3b3ZzZjFaVXlhbjhMRk0wdE1oNE9NRmk3SmpaRG5UMjVNQlkxYzlLLVJHMm1ZcWF6RDFEOWxvcEFrNEFCVXdubkMxWUVhUkZ1U0Q3YXhYOUozYzVXTVBTejJCWW83cWN0QmNOdnd5ZEpzd0l0SjVIdEFMSk1oZk5yLVFvbGlVVFZNZ1BJSWhjZm1wQU45TVhKUXZXcjE?oc=5",
-      "headline": "Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation",
-      "evidenceSummary": "EEAS release (21 Dec): Statement by President von der Leyen at the G20 Summit – Session I: Growth and Deregulation.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-21T05:47:51.000Z",
-      "reportedAt": "2026-12-21T05:47:51.000Z",
-      "verifiedAt": "2026-12-24T00:33:12.617Z"
+      "sourceName": "Audiovisual Service",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZZUxOT291MGpjRkxfRGdNZS1kbDlCbm9Jb1pEdXluZ0Z5ZS05c1JYNkozQ28xbHUxVW04N0xaWUFBUjVkMlRHa0pPY2tCeXZRU0g5RGVaQ094TDRta0ZNUno3S3VYTEgtb1FQUmt4dw?oc=5",
+      "headline": "Participation of Ursula von der Leyen, President of the European Commission, in the G20 Summit, in USA",
+      "evidenceSummary": "Audiovisual Service release (20 Dec): Participation of Ursula von der Leyen, President of the European Commission, in the G20 Summit, in USA.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-20T03:55:41.000Z",
+      "reportedAt": "2026-12-20T03:55:41.000Z",
+      "verifiedAt": "2026-12-24T11:47:14.383Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T05:40:35.000Z",
       "reportedAt": "2026-12-23T05:40:35.000Z",
-      "verifiedAt": "2026-12-24T00:33:13.556Z"
+      "verifiedAt": "2026-12-24T11:47:15.006Z"
     },
     {
       "id": "vip-ru",
@@ -244,14 +244,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 20 December (base: The Kremlin).",
       "nextScheduledText": "Next: Reported schedule (19 December) — On December 21–22, Vladimir Putin will take part in an informal meeting of the CIS leaders and a meeting of the Supreme Eurasian Economic Council in St Petersburg",
       "sourceType": "News",
-      "sourceName": "Anadolu Ajansı",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMzlJSFRyUEMzR3YwMFNpc051NnVyZ1BoWkVMMTFLdWFvWEZ1bHhmckd3ejJtSXNqSWdMSm51RDFvUGMyZnV1ZVNMQlZHcXVHaGpKRVJVN2dFeExCSWM4VkpZOE4yYk5odTAxd2FMb2ZQRnRNdm9aZmVBZHpIdHFpSEVldldyaDBfVTJmYzZRT1d5R25VVHFQdTFZSF82bFQtMXZYcjQ1UlBleXhnQ290Wlp1dGY1Q01UTWxUNnNxVGs?oc=5",
-      "headline": "Putin warned Trump of tensions over Russian leader's G20 participation, Kremlin says",
-      "evidenceSummary": "Anadolu Ajansı report (20 Dec): Putin warned Trump of tensions over Russian leader's G20 participation, Kremlin says.",
+      "sourceName": "Kyiv Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0Z0FkdFlqNXRubkNtTGJMSndnWGFOcnVmcHlJTXV4ZHF3VXRyVGtIZWxRTzZfaVNWTDRZTEdzWURGQWhqLUZ6V2xMUQ?oc=5",
+      "headline": "Kremlin Says Putin Warned Trump His G20 Appearance Would Spark Tension",
+      "evidenceSummary": "Kyiv Post report (20 Dec): Kremlin Says Putin Warned Trump His G20 Appearance Would Spark Tension.",
       "confidence": "Low",
-      "confirmedAt": "2026-12-20T10:41:04.000Z",
-      "reportedAt": "2026-12-20T10:41:04.000Z",
-      "verifiedAt": "2026-12-24T00:33:13.585Z"
+      "confirmedAt": "2026-12-20T12:06:30.000Z",
+      "reportedAt": "2026-12-20T12:06:30.000Z",
+      "verifiedAt": "2026-12-24T11:47:15.026Z"
     },
     {
       "id": "vip-cn",
@@ -272,17 +272,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.9042,
       "lon": 116.4074,
-      "lastSeenText": "Last seen returning to in Beijing, China on 17 December; city-level location (event time unspecified).",
+      "lastSeenText": "Last seen hosting talks in Beijing, China on 21 December; city-level location (event time unspecified).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "驻斐济大使馆",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VMHBZYWl3QUJub0YzTzZwMTdfUUZFSmlzUmlPY0IwUDh5clVhUVZLWnZlbDB6Yjl4aVhsYTFWOG12aWg0Sy1kU2JuNDB5cFhJM3BudWJIczhWMkZ6R2NsUEZSREl0MXZsYUR2cUJVblA5S1RvRGlrQVZR?oc=5",
-      "headline": "Xi Jinping Returns to Beijing after Attendance at the 21st G20 Summit",
-      "evidenceSummary": "驻斐济大使馆 release (17 Dec): Xi Jinping Returns to Beijing after Attendance at the 21st G20 Summit.",
+      "sourceName": "驻加纳大使馆",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ckMyamxaUlhOYkgwU1hrdFo4Y203UjBhZ3ZrQkVBOExGUnNpbko2M2M4REtfaDdMZTM4aFNnNTJBZWlTb3hxWFFlRm9LaWdkTmNwNjVLVHNHUV94Y3RnaXNwdWl2Tzh6R3lYRUZOSUFuZG1kQlc5S0Nn?oc=5",
+      "headline": "Chinese Embassy in Ghana Hosts the Promotion Event for the First Volume of China’s Governance Under Xi Jinping's Leadership_Embassy of the People's Republic of China in the Republic of Ghana",
+      "evidenceSummary": "驻加纳大使馆 release (21 Dec): Chinese Embassy in Ghana Hosts the Promotion Event for the First Volume of China’s Governance Under Xi Jinping's Leadership_Embassy of the People's Republic of China in the Republic of Ghana.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-17T07:33:00.000Z",
-      "reportedAt": "2026-12-17T07:33:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:13.587Z"
+      "confirmedAt": "2026-12-21T14:32:00.000Z",
+      "reportedAt": "2026-12-21T14:32:00.000Z",
+      "verifiedAt": "2026-12-24T11:47:15.028Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T09:32:00.000Z",
       "reportedAt": "2026-12-22T09:32:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:13.591Z"
+      "verifiedAt": "2026-12-24T11:47:15.031Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T07:57:00.000Z",
       "reportedAt": "2026-12-23T07:57:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:13.596Z"
+      "verifiedAt": "2026-12-24T11:47:15.049Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:13.602Z",
-      "verifiedAt": "2026-12-24T00:33:13.602Z"
+      "reportedAt": "2026-12-24T11:47:15.062Z",
+      "verifiedAt": "2026-12-24T11:47:15.062Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T14:15:00.000Z",
       "reportedAt": "2026-12-23T14:15:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.041Z"
+      "verifiedAt": "2026-12-24T11:47:15.523Z"
     },
     {
       "id": "vip-au",
@@ -427,17 +427,17 @@
       "locationMode": "verified_in_capital",
       "lat": -35.3081,
       "lon": 149.1244,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Parliament House).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: Parliament House).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
-      "headline": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
-      "evidenceSummary": "Reuters report (21 Dec): Australia probes criminal links to cyberattacks as Albanese urges AI safeguards.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-21T08:00:00.000Z",
-      "reportedAt": "2026-12-21T08:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.075Z"
+      "sourceName": "Euronews.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHREUUsyMVYzYmVnQ2xNRTdvUnhPeXhVQjRPb3hqODd6dW9nWm9EMnhhZjhuZlBwQlhESEg2SkJ6SUpEOFYtV2piU1pRbVFYendfVGVPX3Vidy1kdm5QMDFsQkZjeG9xQmJYdVhwbkwxdXc4dTZHMDctUGphdks3ejQtWW45NFZFU2hPR2FvTUd5bE1KeDEwNHVDV1VHYnBNMjgtd0F0M0g0cjZhc3ItWF84VmJFNEowTkFkTEFWVQ?oc=5",
+      "headline": "Video. Australian PM Albanese warns cyberattacks 'are increasing in speed and sophistication'",
+      "evidenceSummary": "Euronews.com report (22 Dec): Video. Australian PM Albanese warns cyberattacks 'are increasing in speed and sophistication'.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-22T09:01:20.000Z",
+      "reportedAt": "2026-12-22T09:01:20.000Z",
+      "verifiedAt": "2026-12-24T11:47:15.533Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:11:00.000Z",
       "reportedAt": "2026-12-23T18:11:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.096Z"
+      "verifiedAt": "2026-12-24T11:47:15.544Z"
     },
     {
       "id": "vip-il",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T07:25:31.000Z",
       "reportedAt": "2026-12-23T07:25:31.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.149Z"
+      "verifiedAt": "2026-12-24T11:47:15.580Z"
     },
     {
       "id": "vip-sa",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:14.175Z",
-      "verifiedAt": "2026-12-24T00:33:14.175Z"
+      "reportedAt": "2026-12-24T11:47:15.607Z",
+      "verifiedAt": "2026-12-24T11:47:15.607Z"
     },
     {
       "id": "vip-ae",
@@ -560,8 +560,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:14.179Z",
-      "verifiedAt": "2026-12-24T00:33:14.179Z"
+      "reportedAt": "2026-12-24T11:47:15.643Z",
+      "verifiedAt": "2026-12-24T11:47:15.643Z"
     },
     {
       "id": "vip-ir",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:14.555Z",
-      "verifiedAt": "2026-12-24T00:33:14.555Z"
+      "reportedAt": "2026-12-24T11:47:16.027Z",
+      "verifiedAt": "2026-12-24T11:47:16.027Z"
     },
     {
       "id": "vip-tr",
@@ -614,7 +614,7 @@
       "lat": 39.931,
       "lon": 32.7995,
       "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Presidential Complex (Beştepe)).",
-      "nextScheduledText": "Next: Reported schedule (17 December) — Erdoğan set to visit İzmir, announce investment plans",
+      "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Hürriyet Daily News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWhRem5iWEtfeEVkMGdDemd2RU9IMGg1dWt5N0hFOTRQRzJhcWxFS1J0c3BkenQtUGNZUm8yTjVsbkZrRUQzcnNYcGYxbkliWmowdGtuRHNKLVFya0pkNEVsZUQtaTFUOEljY0VlRXBCX0N3NTA4V0k5R0Fqa3VCYWt2dzd3SjRXN3BRTGdFZlkzUQ?oc=5",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-21T09:30:45.000Z",
       "reportedAt": "2026-12-21T09:30:45.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.558Z"
+      "verifiedAt": "2026-12-24T11:47:16.031Z"
     },
     {
       "id": "vip-br",
@@ -653,8 +653,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:14.562Z",
-      "verifiedAt": "2026-12-24T00:33:14.562Z"
+      "reportedAt": "2026-12-24T11:47:16.088Z",
+      "verifiedAt": "2026-12-24T11:47:16.088Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-21T18:20:00.000Z",
       "reportedAt": "2026-12-21T18:20:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.689Z"
+      "verifiedAt": "2026-12-24T11:47:16.107Z"
     },
     {
       "id": "vip-ar",
@@ -710,13 +710,13 @@
       "nextScheduledText": "Next: Reported schedule (21 December) — Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
       "sourceType": "News",
       "sourceName": "Buenos Aires Herald",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbE5VYzU1eXdha0dUZ3pwcUhXUl8tZTViVzRRRC1RNFdQMThsQ3BCbWlRd3VwRVNDbDkzSGVsWXlBX0dCdDRvUTFNZEVoMEVwZmEwMVVNWXJDTHVjWGc5QnBKelUwN2QtcndWbXRScVV1STVmX2JJakZzNjJnZk5HdHVhS3JUMW1RXzB1c3BzMy1uOEVhV3ZYNGhaMU5IOEtRQl8tbGNNcEJicVRyYnc?oc=5",
-      "headline": "Milei says he has enough funds to face potential currency runs in 2027",
-      "evidenceSummary": "Buenos Aires Herald report (23 Dec): Milei says he has enough funds to face potential currency runs in 2027.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVE4TzRSYkVkOGx1NzMtaDhqcWxsVEw3V0lvZEQzSmo0MVV1NVZxX2tNY2c1UmdNVFBnUDNoS1FseFB4RFhRdzZkNGVGYzlQRnJqdjJFeUpubktCemVxb2ZkZ1hOdUJDZllQOTNZamZvQmg1aEpWcnpYNGdsdXV6clNkZHQwQk0tUGpsaGV4SjdtcUdrejRCS3g0VklrUk1OSmoyUEpLR3E4blFtQ1NldWlkOF9VbENLZktpNTQ1VS0xT1hw?oc=5",
+      "headline": "Milei talks corruption, Malvinas, and $LIBRA in viral interview with opposition journalist",
+      "evidenceSummary": "Buenos Aires Herald report (23 Dec): Milei talks corruption, Malvinas, and $LIBRA in viral interview with opposition journalist.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-23T14:18:50.000Z",
-      "reportedAt": "2026-12-23T14:18:50.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.714Z"
+      "confirmedAt": "2026-12-23T23:12:52.000Z",
+      "reportedAt": "2026-12-23T23:12:52.000Z",
+      "verifiedAt": "2026-12-24T11:47:16.160Z"
     },
     {
       "id": "vip-cl",
@@ -747,7 +747,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T13:17:14.000Z",
       "reportedAt": "2026-12-18T13:17:14.000Z",
-      "verifiedAt": "2026-12-24T00:33:14.767Z"
+      "verifiedAt": "2026-12-24T11:47:16.507Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:15.001Z",
-      "verifiedAt": "2026-12-24T00:33:15.001Z"
+      "reportedAt": "2026-12-24T11:47:16.511Z",
+      "verifiedAt": "2026-12-24T11:47:16.511Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-19T12:00:00.000Z",
       "reportedAt": "2026-12-19T12:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.057Z"
+      "verifiedAt": "2026-12-24T11:47:16.534Z"
     },
     {
       "id": "vip-ng",
@@ -831,7 +831,7 @@
       "lat": 6.5244,
       "lon": 3.3792,
       "lastSeenText": "Last seen arriving in Lagos, Nigeria on 23 December; city-level location (event time unspecified).",
-      "nextScheduledText": "Next: Reported schedule (17 December) — Tinubu to visit Kano for two days, commission projects",
+      "nextScheduledText": "Next: Reported schedule (23 December) — Nigeria's Obi accuses Tinubu of tolerating violence ahead of key January vote",
       "sourceType": "Official",
       "sourceName": "The State House, Abuja",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXVZZkNfQ1loSzk4eHZqeFBZX3lJNzhnN3F6RV8tWk91STJIQ0hDcUpLakZUSFhQV0NZQkFZMEt0cU9TdFpxeWdzdElnYkxwa09PSUVrX0pkaC0zdF9sMzJnYkF1eUhJRmFlQkppUkVCeUJQU2hzWFRxQnM3ZlYtR1BpNndCWEFyc0ZhVHJLWGxQSXNVaXk3STNsR2c?oc=5",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:17:33.000Z",
       "reportedAt": "2026-12-23T18:17:33.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.080Z"
+      "verifiedAt": "2026-12-24T11:47:16.544Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T12:57:00.000Z",
       "reportedAt": "2026-12-22T12:57:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.123Z"
+      "verifiedAt": "2026-12-24T11:47:16.581Z"
     },
     {
       "id": "vip-ke",
@@ -901,8 +901,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:15.166Z",
-      "verifiedAt": "2026-12-24T00:33:15.166Z"
+      "reportedAt": "2026-12-24T11:47:16.666Z",
+      "verifiedAt": "2026-12-24T11:47:16.666Z"
     },
     {
       "id": "vip-et",
@@ -919,21 +919,21 @@
       "cityCountry": "Addis Ababa, Ethiopia",
       "displayLocation": "Office of the Prime Minister, Addis Ababa, Ethiopia",
       "locationName": "Office of the Prime Minister, Addis Ababa, Ethiopia",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 9.032,
       "lon": 38.7469,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: Office of the Prime Minister).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Digital Ethiopia 2030",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yTVR0YTFVSzcwZXJjVXJNUTloeVVKNWZpcmpnckhpM3h1R1liTHFUZkd4VU5MeldFSm5SV3cwQ09VWEVEc05rellObXl5RUxSaEtyc1JUaDJ3NGxudDBncWVld2tGSDRfTlJiNk84VzAyVFNsNlE?oc=5",
-      "headline": "Turning Wealth into National Capability: Prime Minister Abiy Ahmed on Sovereignty in Food, Clothing and Medicine",
-      "evidenceSummary": "Digital Ethiopia 2030 release (17 Dec): Turning Wealth into National Capability: Prime Minister Abiy Ahmed on Sovereignty in Food, Clothing and Medicine.",
+      "sourceType": "Default",
+      "sourceName": "pmo.gov.et",
+      "sourceUrl": "https://www.pmo.gov.et/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-17T08:00:00.000Z",
-      "reportedAt": "2026-12-17T08:00:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.290Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-24T11:47:16.865Z",
+      "verifiedAt": "2026-12-24T11:47:16.865Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T01:53:52.000Z",
       "reportedAt": "2026-12-18T01:53:52.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.398Z"
+      "verifiedAt": "2026-12-24T11:47:16.987Z"
     },
     {
       "id": "vip-id",
@@ -995,7 +995,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T16:52:00.000Z",
       "reportedAt": "2026-12-23T16:52:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.501Z"
+      "verifiedAt": "2026-12-24T11:47:17.048Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:15.580Z",
-      "verifiedAt": "2026-12-24T00:33:15.580Z"
+      "reportedAt": "2026-12-24T11:47:17.098Z",
+      "verifiedAt": "2026-12-24T11:47:17.098Z"
     },
     {
       "id": "vip-my",
@@ -1057,7 +1057,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-21T12:38:42.000Z",
       "reportedAt": "2026-12-21T12:38:42.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.640Z"
+      "verifiedAt": "2026-12-24T11:47:17.248Z"
     },
     {
       "id": "vip-sg",
@@ -1074,21 +1074,21 @@
       "cityCountry": "Singapore",
       "displayLocation": "The Istana, Singapore",
       "locationName": "The Istana, Singapore",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 1.3521,
       "lon": 103.8198,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: The Istana).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "Prime Minister of Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjFvY0Q5UVhzWDRlRlgwOTg2aUJFcDdFR20yN01NU2ZRQmdzckktb2kxaWFMVG9yLXFmemhIVFFTM1BCVzJpa0FlME1oMTdrZWNpcnZsTWVyemVDUU1FUzZnWHNhYmN6WkgtalF2MWJRN2pOVVFFYW1mYUIwQWROT0hmT3N5WXNiYzE2TGY3dldFQ004S3RFNmlic1NyMlJzRFlUQnZRWUtvUUdGb2ZIekpMQjVUQQ?oc=5",
-      "headline": "Prime Minister Carney meets with Prime Minister of Singapore Lawrence Wong",
-      "evidenceSummary": "Prime Minister of Canada release (17 Dec): Prime Minister Carney meets with Prime Minister of Singapore Lawrence Wong.",
+      "sourceType": "Default",
+      "sourceName": "pmo.gov.sg",
+      "sourceUrl": "https://www.pmo.gov.sg/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-17T01:49:12.000Z",
-      "reportedAt": "2026-12-17T01:49:12.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.689Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-24T11:47:17.406Z",
+      "verifiedAt": "2026-12-24T11:47:17.406Z"
     },
     {
       "id": "vip-ph",
@@ -1119,7 +1119,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T04:23:41.000Z",
       "reportedAt": "2026-12-18T04:23:41.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.841Z"
+      "verifiedAt": "2026-12-24T11:47:17.419Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-21T22:13:00.000Z",
       "reportedAt": "2026-12-21T22:13:00.000Z",
-      "verifiedAt": "2026-12-24T00:33:15.893Z"
+      "verifiedAt": "2026-12-24T11:47:17.554Z"
     },
     {
       "id": "vip-pk",
@@ -1180,8 +1180,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:15.914Z",
-      "verifiedAt": "2026-12-24T00:33:15.914Z"
+      "reportedAt": "2026-12-24T11:47:17.607Z",
+      "verifiedAt": "2026-12-24T11:47:17.607Z"
     },
     {
       "id": "vip-bd",
@@ -1198,21 +1198,21 @@
       "cityCountry": "Dhaka, Bangladesh",
       "displayLocation": "Prime Minister’s Office, Dhaka, Bangladesh",
       "locationName": "Prime Minister’s Office, Dhaka, Bangladesh",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 23.8103,
       "lon": 90.4125,
-      "lastSeenText": "Unable to determine current location.",
-      "nextScheduledText": "Next: Reported schedule (17 December) — Tarique Rahman's Visit To India In 'Pipeline', Says Bangladesh Minister",
-      "sourceType": "Default",
-      "sourceName": "pmo.gov.bd",
-      "sourceUrl": "https://pmo.gov.bd/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Prime Minister’s Office).",
+      "nextScheduledText": null,
+      "sourceType": "News",
+      "sourceName": "The Daily Star",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNG9lQVgwUk51WDlrcXV2UkZROFloODJNMV9majhFT2dBaHNiaHRpTUF0ZUdVaVVnTlFqWGV4SU9JcTM1ZDk2akZJZVRRUHIwTkE0SUZoTVN5VVdOVUNKN3U0c2g3ajZ4VzlxVDlYaTFMS2xDRTNIalc0UGxmUU81TWdqVDlJSnot?oc=5",
+      "headline": "Tarique Rahman Speech At Defence Services Graduation Ceremony | No compromise on national security: PM",
+      "evidenceSummary": "The Daily Star report (24 Dec): Tarique Rahman Speech At Defence Services Graduation Ceremony | No compromise on national security: PM.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-24T00:33:16.134Z",
-      "verifiedAt": "2026-12-24T00:33:16.134Z"
+      "confirmedAt": "2026-12-24T10:32:40.000Z",
+      "reportedAt": "2026-12-24T10:32:40.000Z",
+      "verifiedAt": "2026-12-24T11:47:17.655Z"
     }
   ]
 }
