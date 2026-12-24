@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T11:47:21.024Z",
+  "updatedAt": "2026-12-24T19:01:50.252Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 13,
+  "confirmedCount": 10,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -24,17 +24,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.7749,
       "lon": -122.4194,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 21 December (base: OpenAI HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: OpenAI HQ).",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "OpenAI Developer Community",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmszaElxUG1CNlBOMko4YVZpRXZwSFFzOU1RT05pQV9KNUNhREdPQWNIVkFjajl5WC1HWkRSbW9mWmJ2Y3J1TDE1NGMwc3VLU1ZHUmtEV1I4WTBpeDVQSzdGSGpEYndoSnZxY0llTXJ5UUZzVHhSTE9YbmNQSHNjTXZzajU1Tlk3alhBeg?oc=5",
-      "headline": "Sam altman should step down alongside his cfo",
-      "evidenceSummary": "OpenAI Developer Community release (21 Dec): Sam altman should step down alongside his cfo.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-21T05:29:42.000Z",
-      "reportedAt": "2026-12-21T05:29:42.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.130Z"
+      "sourceType": "News",
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
+      "headline": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "evidenceSummary": "MarketWatch report (24 Dec): AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-24T13:05:00.000Z",
+      "reportedAt": "2026-12-24T13:05:00.000Z",
+      "verifiedAt": "2026-12-24T19:01:48.206Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T18:04:00.000Z",
       "reportedAt": "2026-12-18T18:04:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.130Z"
+      "verifiedAt": "2026-12-24T19:01:48.207Z"
     },
     {
       "id": "tech-huang",
@@ -86,17 +86,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.3708,
       "lon": -122.0375,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 23 December (base: NVIDIA Voyager Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
       "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0x5RnItenZ6dFVHTFBnblUzNFpjd3RBNEotN2NNYjNWbUdFZ1J4NFZ3NFg1dUV3V3RBMHZLQjFjc2VzaDJTMHZMQjA5WDI2U0lXTFVVME9IdVlQLUlYcFY3VEpiZ19ya2FOWlgzeUVtc3dXcUJaZ1A5b1MtMjUxOXQ1eDVQV002OGpGRFJXazFkenBvV0hQbGVqUQ?oc=5",
-      "headline": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process",
-      "evidenceSummary": "Yahoo Finance report (23 Dec): PwC boss downed whiskey with Jensen Huang, appeared to slur during speech — sparking concern over Nvidia auditing process.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
+      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+      "evidenceSummary": "Yahoo Finance report (24 Dec): Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-23T17:54:10.000Z",
-      "reportedAt": "2026-12-23T17:54:10.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.131Z"
+      "confirmedAt": "2026-12-24T13:32:53.000Z",
+      "reportedAt": "2026-12-24T13:32:53.000Z",
+      "verifiedAt": "2026-12-24T19:01:48.207Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T02:38:00.000Z",
       "reportedAt": "2026-12-18T02:38:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.131Z"
+      "verifiedAt": "2026-12-24T19:01:48.207Z"
     },
     {
       "id": "tech-hassabis",
@@ -144,21 +144,21 @@
       "cityCountry": "London, UK",
       "displayLocation": "Google DeepMind King’s Cross HQ, London, UK",
       "locationName": "Google DeepMind King’s Cross HQ, London, UK",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 51.532,
       "lon": -0.1233,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 18 December (base: Google DeepMind King’s Cross HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "blog.google",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IRU5DYzBFU2EzLTFTTEdfSlJTSlhOVlJpaHpVVWF4T2hVUkI1aHltR2x3RnlzOVA2WTA0UkItSTJGRWROTnJFVnk4Uk45NTFzQ2RnLXVB?oc=5",
-      "headline": "Demis Hassabis",
-      "evidenceSummary": "blog.google release (18 Dec): Demis Hassabis.",
+      "sourceType": "Default",
+      "sourceName": "deepmind.google",
+      "sourceUrl": "https://deepmind.google/discover/blog/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-18T08:00:00.000Z",
-      "reportedAt": "2026-12-18T08:00:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.131Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-24T19:01:48.207Z",
+      "verifiedAt": "2026-12-24T19:01:48.207Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:18.131Z",
-      "verifiedAt": "2026-12-24T11:47:18.131Z"
+      "reportedAt": "2026-12-24T19:01:48.207Z",
+      "verifiedAt": "2026-12-24T19:01:48.207Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T10:02:30.000Z",
       "reportedAt": "2026-12-22T10:02:30.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.608Z"
+      "verifiedAt": "2026-12-24T19:01:48.629Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:18.632Z"
+      "verifiedAt": "2026-12-24T19:01:48.655Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:19.107Z",
-      "verifiedAt": "2026-12-24T11:47:19.107Z"
+      "reportedAt": "2026-12-24T19:01:48.707Z",
+      "verifiedAt": "2026-12-24T19:01:48.707Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:19.123Z",
-      "verifiedAt": "2026-12-24T11:47:19.123Z"
+      "reportedAt": "2026-12-24T19:01:48.719Z",
+      "verifiedAt": "2026-12-24T19:01:48.719Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:19.124Z",
-      "verifiedAt": "2026-12-24T11:47:19.124Z"
+      "reportedAt": "2026-12-24T19:01:48.725Z",
+      "verifiedAt": "2026-12-24T19:01:48.725Z"
     },
     {
       "id": "tech-karp",
@@ -365,17 +365,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.7392,
       "lon": -104.9903,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 21 December (base: Palantir HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Palantir HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Business Insider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
-      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "evidenceSummary": "Business Insider report (21 Dec): Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
+      "sourceName": "Barron's",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVY2dGJEOVQ1QzVsWDQ5cG5HSnN5R3NkNm55WlljeTNMcnRNVzVzSXp1dy1sUmhQZlZ4WDA1UThJbFhBMm13djAtaHNjMkJ1VmdJUUc4Q2tQNS1kbm53RjJ3R3NnVHhvaGhybW1ubFpZa2NtVnZqZ3hkVkxNdGlkNXJ0NHI0Zw?oc=5",
+      "headline": "Why Palantir Stock Is Roaring Back After a Rocky 2026",
+      "evidenceSummary": "Barron's report (24 Dec): Why Palantir Stock Is Roaring Back After a Rocky 2026.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-21T15:51:00.000Z",
-      "reportedAt": "2026-12-21T15:51:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:19.520Z"
+      "confirmedAt": "2026-12-24T16:25:00.000Z",
+      "reportedAt": "2026-12-24T16:25:00.000Z",
+      "verifiedAt": "2026-12-24T19:01:48.728Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:19.579Z",
-      "verifiedAt": "2026-12-24T11:47:19.579Z"
+      "reportedAt": "2026-12-24T19:01:49.100Z",
+      "verifiedAt": "2026-12-24T19:01:49.100Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:19.779Z",
-      "verifiedAt": "2026-12-24T11:47:19.779Z"
+      "reportedAt": "2026-12-24T19:01:49.133Z",
+      "verifiedAt": "2026-12-24T19:01:49.133Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-24T11:47:19.908Z"
+      "verifiedAt": "2026-12-24T19:01:49.156Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T06:00:07.000Z",
       "reportedAt": "2026-12-18T06:00:07.000Z",
-      "verifiedAt": "2026-12-24T11:47:19.987Z"
+      "verifiedAt": "2026-12-24T19:01:49.182Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.011Z",
-      "verifiedAt": "2026-12-24T11:47:20.011Z"
+      "reportedAt": "2026-12-24T19:01:49.187Z",
+      "verifiedAt": "2026-12-24T19:01:49.187Z"
     },
     {
       "id": "tech-robinli",
@@ -547,21 +547,21 @@
       "cityCountry": "Beijing, China",
       "displayLocation": "Baidu Campus, Beijing, China",
       "locationName": "Baidu Campus, Beijing, China",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 23 December (base: Baidu Campus).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03cExJNHFuNUI5U0dtOGcxdXhnRmFpN01wWEMyYTRIREN3ZHRKRVhfMy10YVlPcUJmNjdNc0d4UVRXYVl4TkVCWHZ6emhJbjJQM1JEMHZDRklkeE13TnJPUkoxNjBJVk0?oc=5",
-      "headline": "Li Na Studio_Baiduwiki",
-      "evidenceSummary": "百度百科 release (23 Dec): Li Na Studio_Baiduwiki.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-23T10:12:32.000Z",
-      "reportedAt": "2026-12-23T10:12:32.000Z",
-      "verifiedAt": "2026-12-24T11:47:20.018Z"
+      "sourceType": "Default",
+      "sourceName": "ir.baidu.com",
+      "sourceUrl": "https://ir.baidu.com/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
+      "confidence": "Low",
+      "confirmedAt": null,
+      "reportedAt": "2026-12-24T19:01:49.312Z",
+      "verifiedAt": "2026-12-24T19:01:49.312Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.027Z",
-      "verifiedAt": "2026-12-24T11:47:20.027Z"
+      "reportedAt": "2026-12-24T19:01:49.507Z",
+      "verifiedAt": "2026-12-24T19:01:49.507Z"
     },
     {
       "id": "tech-ccwei",
@@ -609,21 +609,21 @@
       "cityCountry": "Hsinchu, Taiwan",
       "displayLocation": "TSMC Fab 12 HQ, Hsinchu, Taiwan",
       "locationName": "TSMC Fab 12 HQ, Hsinchu, Taiwan",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 24.7736,
       "lon": 121.0102,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 17 December (base: TSMC Fab 12 HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "TSMC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
-      "headline": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
-      "evidenceSummary": "TSMC release (17 Dec): TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas.",
+      "sourceType": "Default",
+      "sourceName": "pr.tsmc.com",
+      "sourceUrl": "https://pr.tsmc.com/english/latest-news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-17T12:00:00.000Z",
-      "reportedAt": "2026-12-17T12:00:00.000Z",
-      "verifiedAt": "2026-12-24T11:47:20.318Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-24T19:01:49.516Z",
+      "verifiedAt": "2026-12-24T19:01:49.516Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-24T11:47:20.360Z"
+      "verifiedAt": "2026-12-24T19:01:49.550Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.368Z",
-      "verifiedAt": "2026-12-24T11:47:20.368Z"
+      "reportedAt": "2026-12-24T19:01:49.573Z",
+      "verifiedAt": "2026-12-24T19:01:49.573Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.372Z",
-      "verifiedAt": "2026-12-24T11:47:20.372Z"
+      "reportedAt": "2026-12-24T19:01:49.626Z",
+      "verifiedAt": "2026-12-24T19:01:49.626Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.471Z",
-      "verifiedAt": "2026-12-24T11:47:20.471Z"
+      "reportedAt": "2026-12-24T19:01:49.782Z",
+      "verifiedAt": "2026-12-24T19:01:49.782Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T11:47:20.636Z",
-      "verifiedAt": "2026-12-24T11:47:20.636Z"
+      "reportedAt": "2026-12-24T19:01:49.817Z",
+      "verifiedAt": "2026-12-24T19:01:49.817Z"
     }
   ]
 }
