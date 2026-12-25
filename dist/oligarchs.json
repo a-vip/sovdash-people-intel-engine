@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T19:01:50.252Z",
+  "updatedAt": "2026-12-25T00:26:34.569Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 10,
+  "confirmedCount": 12,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T13:05:00.000Z",
       "reportedAt": "2026-12-24T13:05:00.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.206Z"
+      "verifiedAt": "2026-12-25T00:26:32.540Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T18:04:00.000Z",
       "reportedAt": "2026-12-18T18:04:00.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.207Z"
+      "verifiedAt": "2026-12-25T00:26:32.541Z"
     },
     {
       "id": "tech-huang",
@@ -86,17 +86,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.3708,
       "lon": -122.0375,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: NVIDIA Voyager Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
-      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-      "evidenceSummary": "Yahoo Finance report (24 Dec): Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking.",
+      "sourceName": "Semafor",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tT2NhZDNaQmNWRXQ4QUxhREVZM3h3dUNXVnc5RVhXZUxhMmI0ekZZUkk5N1hlcjAtV0x5YUQ5WVNHMTliMXZjZFJjSElmYzktM0hBOXUzWUd2WWh5OURpWXliNzNhV2R4cl9ORElVcFVaM0FKS2RfTTlDM3RkSzA?oc=5",
+      "headline": "Jensen Huang breaks silence, addresses succession plan",
+      "evidenceSummary": "Semafor report (22 Dec): Jensen Huang breaks silence, addresses succession plan.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-24T13:32:53.000Z",
-      "reportedAt": "2026-12-24T13:32:53.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.207Z"
+      "confirmedAt": "2026-12-22T22:50:00.000Z",
+      "reportedAt": "2026-12-22T22:50:00.000Z",
+      "verifiedAt": "2026-12-25T00:26:32.541Z"
     },
     {
       "id": "tech-musk",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 30.2672,
       "lon": -97.7431,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 18 December (base: Gigafactory Texas).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
-      "headline": "Elon Musk says SpaceX and he will donate incremental shares monthly",
-      "evidenceSummary": "Reuters report (18 Dec): Elon Musk says SpaceX and he will donate incremental shares monthly.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-18T02:38:00.000Z",
-      "reportedAt": "2026-12-18T02:38:00.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.207Z"
+      "sourceName": "Fortune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUpIZXNjYnREMk93N3FsREpzTkl3TUxqSTlCdFM1Qzg5bWxMXzNEZk1kUndfVVRYMm5jeDkwcWRoTHRyS2hLeWN5S1RzTUZmZ251ZXowRkJnVTNVcDRWem5rWmtBekswck5YQ1BwcGZVSk5vdmxReTNnSUV2OTE2SHhRUi11SDctZVgzWUxtMy1wSE52b0s0TG82bE40TnZ5MWxjTnRHdUxHVXYwVFprMjJ0TTdGclg3bGZmM25vTEdQWHJhOXRmNmxsanhpZ3c4eEcw?oc=5",
+      "headline": "Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’",
+      "evidenceSummary": "Fortune report (24 Dec): Cofounder of bankrupt robot vacuum maker iRobot says Elon Musk’s vision of robots is ‘pure fantasy’.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-24T12:10:00.000Z",
+      "reportedAt": "2026-12-24T12:10:00.000Z",
+      "verifiedAt": "2026-12-25T00:26:32.541Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:48.207Z",
-      "verifiedAt": "2026-12-24T19:01:48.207Z"
+      "reportedAt": "2026-12-25T00:26:32.541Z",
+      "verifiedAt": "2026-12-25T00:26:32.541Z"
     },
     {
       "id": "tech-pichai",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:48.207Z",
-      "verifiedAt": "2026-12-24T19:01:48.207Z"
+      "reportedAt": "2026-12-25T00:26:32.541Z",
+      "verifiedAt": "2026-12-25T00:26:32.541Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T10:02:30.000Z",
       "reportedAt": "2026-12-22T10:02:30.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.629Z"
+      "verifiedAt": "2026-12-25T00:26:32.934Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.655Z"
+      "verifiedAt": "2026-12-25T00:26:32.955Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:48.707Z",
-      "verifiedAt": "2026-12-24T19:01:48.707Z"
+      "reportedAt": "2026-12-25T00:26:33.066Z",
+      "verifiedAt": "2026-12-25T00:26:33.066Z"
     },
     {
       "id": "tech-bezos",
@@ -299,21 +299,21 @@
       "cityCountry": "Miami, Florida, USA",
       "displayLocation": "Blue Origin / Miami HQ, Miami, Florida, USA",
       "locationName": "Blue Origin / Miami HQ, Miami, Florida, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 25.7907,
       "lon": -80.13,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Blue Origin / Miami HQ).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "aboutamazon.com",
-      "sourceUrl": "https://www.aboutamazon.com/news",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:48.719Z",
-      "verifiedAt": "2026-12-24T19:01:48.719Z"
+      "sourceType": "News",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3VuWXp5bXFmVDQ3X21lVFlqeDQwLVBZSzRSaUtaY2JvWXpqNFRkcEJMcFpSS0ZCVkYxbVF1ODJyTENQVl90NGJXNXd6cHRBS2E5MkxrVml2RDFveUlpc2s0MXdkektVX2NaYVQ3T2JXYnVvQVpKZS1QalUtdXVRS2I3cmx6U0t5NmRIUDhRWnViLU9YUG1SYzZiYnRUaDR2YmxXMXppaUVadw?oc=5",
+      "headline": "Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party",
+      "evidenceSummary": "Yahoo report (24 Dec): Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-24T22:30:55.000Z",
+      "reportedAt": "2026-12-24T22:30:55.000Z",
+      "verifiedAt": "2026-12-25T00:26:33.075Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:48.725Z",
-      "verifiedAt": "2026-12-24T19:01:48.725Z"
+      "reportedAt": "2026-12-25T00:26:33.079Z",
+      "verifiedAt": "2026-12-25T00:26:33.079Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T16:25:00.000Z",
       "reportedAt": "2026-12-24T16:25:00.000Z",
-      "verifiedAt": "2026-12-24T19:01:48.728Z"
+      "verifiedAt": "2026-12-25T00:26:33.144Z"
     },
     {
       "id": "tech-thiel",
@@ -405,8 +405,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.100Z",
-      "verifiedAt": "2026-12-24T19:01:49.100Z"
+      "reportedAt": "2026-12-25T00:26:33.450Z",
+      "verifiedAt": "2026-12-25T00:26:33.450Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.133Z",
-      "verifiedAt": "2026-12-24T19:01:49.133Z"
+      "reportedAt": "2026-12-25T00:26:33.504Z",
+      "verifiedAt": "2026-12-25T00:26:33.504Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-24T19:01:49.156Z"
+      "verifiedAt": "2026-12-25T00:26:33.519Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-18T06:00:07.000Z",
       "reportedAt": "2026-12-18T06:00:07.000Z",
-      "verifiedAt": "2026-12-24T19:01:49.182Z"
+      "verifiedAt": "2026-12-25T00:26:33.612Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.187Z",
-      "verifiedAt": "2026-12-24T19:01:49.187Z"
+      "reportedAt": "2026-12-25T00:26:33.629Z",
+      "verifiedAt": "2026-12-25T00:26:33.629Z"
     },
     {
       "id": "tech-robinli",
@@ -547,21 +547,21 @@
       "cityCountry": "Beijing, China",
       "displayLocation": "Baidu Campus, Beijing, China",
       "locationName": "Baidu Campus, Beijing, China",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 23 December (base: Baidu Campus).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "ir.baidu.com",
-      "sourceUrl": "https://ir.baidu.com/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.312Z",
-      "verifiedAt": "2026-12-24T19:01:49.312Z"
+      "sourceType": "Official",
+      "sourceName": "百度百科",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03cExJNHFuNUI5U0dtOGcxdXhnRmFpN01wWEMyYTRIREN3ZHRKRVhfMy10YVlPcUJmNjdNc0d4UVRXYVl4TkVCWHZ6emhJbjJQM1JEMHZDRklkeE13TnJPUkoxNjBJVk0?oc=5",
+      "headline": "Li Na Studio_Baiduwiki",
+      "evidenceSummary": "百度百科 release (23 Dec): Li Na Studio_Baiduwiki.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-23T10:12:32.000Z",
+      "reportedAt": "2026-12-23T10:12:32.000Z",
+      "verifiedAt": "2026-12-25T00:26:33.649Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.507Z",
-      "verifiedAt": "2026-12-24T19:01:49.507Z"
+      "reportedAt": "2026-12-25T00:26:33.901Z",
+      "verifiedAt": "2026-12-25T00:26:33.901Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.516Z",
-      "verifiedAt": "2026-12-24T19:01:49.516Z"
+      "reportedAt": "2026-12-25T00:26:33.912Z",
+      "verifiedAt": "2026-12-25T00:26:33.912Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-24T19:01:49.550Z"
+      "verifiedAt": "2026-12-25T00:26:33.943Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.573Z",
-      "verifiedAt": "2026-12-24T19:01:49.573Z"
+      "reportedAt": "2026-12-25T00:26:34.020Z",
+      "verifiedAt": "2026-12-25T00:26:34.020Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.626Z",
-      "verifiedAt": "2026-12-24T19:01:49.626Z"
+      "reportedAt": "2026-12-25T00:26:34.099Z",
+      "verifiedAt": "2026-12-25T00:26:34.099Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.782Z",
-      "verifiedAt": "2026-12-24T19:01:49.782Z"
+      "reportedAt": "2026-12-25T00:26:34.128Z",
+      "verifiedAt": "2026-12-25T00:26:34.128Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-24T19:01:49.817Z",
-      "verifiedAt": "2026-12-24T19:01:49.817Z"
+      "reportedAt": "2026-12-25T00:26:34.214Z",
+      "verifiedAt": "2026-12-25T00:26:34.214Z"
     }
   ]
 }
