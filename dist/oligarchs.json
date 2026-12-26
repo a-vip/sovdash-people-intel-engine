@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T00:20:26.760Z",
+  "updatedAt": "2026-12-26T06:24:19.080Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 11,
+  "confirmedCount": 12,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T13:05:00.000Z",
       "reportedAt": "2026-12-24T13:05:00.000Z",
-      "verifiedAt": "2026-12-26T00:20:24.727Z"
+      "verifiedAt": "2026-12-26T06:24:17.278Z"
     },
     {
       "id": "tech-amodei",
@@ -64,8 +64,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:24.728Z",
-      "verifiedAt": "2026-12-26T00:20:24.728Z"
+      "reportedAt": "2026-12-26T06:24:17.278Z",
+      "verifiedAt": "2026-12-26T06:24:17.278Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T15:48:03.000Z",
       "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-26T00:20:24.728Z"
+      "verifiedAt": "2026-12-26T06:24:17.278Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T14:00:00.000Z",
       "reportedAt": "2026-12-25T14:00:00.000Z",
-      "verifiedAt": "2026-12-26T00:20:24.728Z"
+      "verifiedAt": "2026-12-26T06:24:17.279Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:24.728Z",
-      "verifiedAt": "2026-12-26T00:20:24.728Z"
+      "reportedAt": "2026-12-26T06:24:17.279Z",
+      "verifiedAt": "2026-12-26T06:24:17.279Z"
     },
     {
       "id": "tech-pichai",
@@ -175,21 +175,21 @@
       "cityCountry": "Mountain View, California, USA",
       "displayLocation": "Googleplex, Mountain View, California, USA",
       "locationName": "Googleplex, Mountain View, California, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 37.422,
       "lon": -122.0841,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 26 December (base: Googleplex).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "blog.google",
-      "sourceUrl": "https://blog.google/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Hindustan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWHFVOVV2MmEyN2hoV21UZ2N4b1ItbEFjb1VXdjdVX0xVd1J2WmNmS0cyTC05d2JsN3EzVnppUnZMQnF2QUoxcWFNay1vODFTUi1yWUI5czhPV2FFVUVxODV6Ylh3SVdrSVBQQnI5UGtJVnhWZUR1Tk1RYjZQOUxiLWdieHZRUzBHajVRcHd1NV9wNGpDVENxU0hEUEpVVi1wcVVKR2VablNQdWF3eHQ0RWc3VnlqSmxRX2NySU5iYzZQc3BmUXVEQldJbm9UOVp2Y3FiclV1RHc4N2RJTmUwamNZdWI1Q1lSXzNVbmlDdWLSAfYBQVVfeXFMUHV0eWJiVWNUYlFvT012RVhCWkw0X2ZDSWg4TW1pV2twV3h3UTl6NXVqcjNsSFNKVHZyUUF5OEI0aFR3bGM2cjZtdDhWZ2hoYlU4d3oza09vTlV3NHpDdTEwWkg4NkhOZUFQMHA1eEwyVGFRVDJOUmJOMFJfTExmbVdpb3Z1NkFoZ1lRNmdJRmt3M25iR25jWWRzaFh2cS1GTW9tbndwYnVvaFlTSjMwYkZQSWxfUWdEQjRUWXBEOHNuMk43YUdGSGhTZVlpdHdubFZJQU1nSTZUd1BWcE1mRmdXd2NabWk5RWYtVmJVV0JrNDByeVln?oc=5",
+      "headline": "Sundar Pichai says ‘Hope you’re enjoying some quiet time’ as he highlights the 2026 Christmas Doodle | Trending",
+      "evidenceSummary": "Hindustan Times report (26 Dec): Sundar Pichai says ‘Hope you’re enjoying some quiet time’ as he highlights the 2026 Christmas Doodle | Trending.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:24.728Z",
-      "verifiedAt": "2026-12-26T00:20:24.728Z"
+      "confirmedAt": "2026-12-26T01:02:29.000Z",
+      "reportedAt": "2026-12-26T01:02:29.000Z",
+      "verifiedAt": "2026-12-26T06:24:17.279Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T10:02:30.000Z",
       "reportedAt": "2026-12-22T10:02:30.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.155Z"
+      "verifiedAt": "2026-12-26T06:24:17.590Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.164Z"
+      "verifiedAt": "2026-12-26T06:24:17.680Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.184Z",
-      "verifiedAt": "2026-12-26T00:20:25.184Z"
+      "reportedAt": "2026-12-26T06:24:17.715Z",
+      "verifiedAt": "2026-12-26T06:24:17.715Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.243Z",
-      "verifiedAt": "2026-12-26T00:20:25.243Z"
+      "reportedAt": "2026-12-26T06:24:17.736Z",
+      "verifiedAt": "2026-12-26T06:24:17.736Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.250Z",
-      "verifiedAt": "2026-12-26T00:20:25.250Z"
+      "reportedAt": "2026-12-26T06:24:17.752Z",
+      "verifiedAt": "2026-12-26T06:24:17.752Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T07:08:00.000Z",
       "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.293Z"
+      "verifiedAt": "2026-12-26T06:24:17.786Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.609Z"
+      "verifiedAt": "2026-12-26T06:24:18.037Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.677Z",
-      "verifiedAt": "2026-12-26T00:20:25.677Z"
+      "reportedAt": "2026-12-26T06:24:18.136Z",
+      "verifiedAt": "2026-12-26T06:24:18.136Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.728Z"
+      "verifiedAt": "2026-12-26T06:24:18.154Z"
     },
     {
       "id": "tech-liang",
@@ -498,8 +498,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.754Z",
-      "verifiedAt": "2026-12-26T00:20:25.754Z"
+      "reportedAt": "2026-12-26T06:24:18.229Z",
+      "verifiedAt": "2026-12-26T06:24:18.229Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:25.787Z",
-      "verifiedAt": "2026-12-26T00:20:25.787Z"
+      "reportedAt": "2026-12-26T06:24:18.240Z",
+      "verifiedAt": "2026-12-26T06:24:18.240Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T09:02:27.000Z",
       "reportedAt": "2026-12-25T09:02:27.000Z",
-      "verifiedAt": "2026-12-26T00:20:25.854Z"
+      "verifiedAt": "2026-12-26T06:24:18.247Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:26.019Z",
-      "verifiedAt": "2026-12-26T00:20:26.019Z"
+      "reportedAt": "2026-12-26T06:24:18.418Z",
+      "verifiedAt": "2026-12-26T06:24:18.418Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:26.087Z",
-      "verifiedAt": "2026-12-26T00:20:26.087Z"
+      "reportedAt": "2026-12-26T06:24:18.502Z",
+      "verifiedAt": "2026-12-26T06:24:18.502Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-26T00:20:26.114Z"
+      "verifiedAt": "2026-12-26T06:24:18.509Z"
     },
     {
       "id": "tech-son",
@@ -685,7 +685,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T13:10:43.000Z",
       "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-26T00:20:26.146Z"
+      "verifiedAt": "2026-12-26T06:24:18.543Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:26.301Z",
-      "verifiedAt": "2026-12-26T00:20:26.301Z"
+      "reportedAt": "2026-12-26T06:24:18.689Z",
+      "verifiedAt": "2026-12-26T06:24:18.689Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:26.326Z",
-      "verifiedAt": "2026-12-26T00:20:26.326Z"
+      "reportedAt": "2026-12-26T06:24:18.708Z",
+      "verifiedAt": "2026-12-26T06:24:18.708Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T00:20:26.371Z",
-      "verifiedAt": "2026-12-26T00:20:26.371Z"
+      "reportedAt": "2026-12-26T06:24:18.730Z",
+      "verifiedAt": "2026-12-26T06:24:18.730Z"
     }
   ]
 }
