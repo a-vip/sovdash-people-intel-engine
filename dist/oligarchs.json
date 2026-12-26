@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:24:19.080Z",
+  "updatedAt": "2026-12-26T15:00:49.610Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 12,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T13:05:00.000Z",
       "reportedAt": "2026-12-24T13:05:00.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.278Z"
+      "verifiedAt": "2026-12-26T15:00:47.665Z"
     },
     {
       "id": "tech-amodei",
@@ -64,8 +64,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:17.278Z",
-      "verifiedAt": "2026-12-26T06:24:17.278Z"
+      "reportedAt": "2026-12-26T15:00:47.666Z",
+      "verifiedAt": "2026-12-26T15:00:47.666Z"
     },
     {
       "id": "tech-huang",
@@ -94,9 +94,9 @@
       "headline": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
       "evidenceSummary": "Yahoo Finance report (24 Dec): Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-24T15:48:03.000Z",
-      "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.278Z"
+      "confirmedAt": "2026-12-24T13:32:53.000Z",
+      "reportedAt": "2026-12-24T13:32:53.000Z",
+      "verifiedAt": "2026-12-26T15:00:47.666Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T14:00:00.000Z",
       "reportedAt": "2026-12-25T14:00:00.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.279Z"
+      "verifiedAt": "2026-12-26T15:00:47.666Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:17.279Z",
-      "verifiedAt": "2026-12-26T06:24:17.279Z"
+      "reportedAt": "2026-12-26T15:00:47.667Z",
+      "verifiedAt": "2026-12-26T15:00:47.667Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-26T01:02:29.000Z",
       "reportedAt": "2026-12-26T01:02:29.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.279Z"
+      "verifiedAt": "2026-12-26T15:00:47.667Z"
     },
     {
       "id": "tech-nadella",
@@ -210,17 +210,17 @@
       "locationMode": "verified_in_capital",
       "lat": 47.674,
       "lon": -122.1215,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 22 December (base: Microsoft Redmond Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Microsoft Redmond Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Hindustan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYktSMGJCaUJxVndJSUdkMHluY3BzbDY0S011dFBrdEZtZ2Iyb1diYjZqRnJjbllLZGU3b2cyekpaNGJqWGJGMzVXYUdUWUZXV0NuTTZ2Mi1UNG4tQkswUG9PczNUUWJZS25fMWRuUFUyc1hudXdOT3FqWmN3a21FZWpqd05vUGIyVk9CMDBnZjkxYnlJWHR1VU1kdVlVaGxHRkNRLXlFWkxyM0psR3haTEpVU0ZBT0Z6ODN6WlNKSEdqbl9NWGlUWXhBWjRuQjF0cVNrSlBqN0pkaFRkSVk3Q0ozZm8yTGpmeUZMT3o3al9zMzdfQXU2Qng5eXpHbUxCSUNWSGZLMEhPTzVnWmpQTlZaZ9IBmAJBVV95cUxOTEtnSXBoUnVnX0kzbTBlZXhSemwzczh3LTdOTE0xUzloRzcwZEhiZDZ5d0NHREJ2V1d2ZVlOWFRsbTFXakhEaVY2MmdYQkRWZWM2WkZURFVyUHNublZ6b0N4aFFvWXNwVkJTTEpWZjRKd09QSlNUZEhadTg3OHRoOE1vZWg3OXRkTDhXWUh1TXR6NGhFbk12d3BjY2steTBsM19hRUJtOXdyQ3BkcF9ZQkRQN2FmOUJ2cGxSYmxHZ2pHTEdqb2ZhcWFlV2J2dmdRcWJzQnowZjdXWFRzNXlBVGJULTZlN2pwVkxGa0dCX0JvS2FpY092WmV0SVBDVnFKS29lbnl4SWxlU3lPRURGcnlCam9zcmtt?oc=5",
-      "headline": "Microsoft CEO Satya Nadella raises alarm over AI-driven cybersecurity threats, warns of ‘permanent tax’ on businesses | Hindustan Times",
-      "evidenceSummary": "Hindustan Times report (22 Dec): Microsoft CEO Satya Nadella raises alarm over AI-driven cybersecurity threats, warns of ‘permanent tax’ on businesses | Hindustan Times.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-22T10:02:30.000Z",
-      "reportedAt": "2026-12-22T10:02:30.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.590Z"
+      "sourceName": "NDTV",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0ZvZnI3N0xvczQ0OWVhOG9sd3ozN0pyYW9NVVZESkFCMnpVcnpuRUxNUWFDVFhLcDZ2ZUpuTFhiQklpbTA1MmhHNGZfRVZlNkc0dnZHTUxoYmVMZGRIeVpTakFhRkhXYUZDRU1HRFU4RHVoUFlqX0cxZTF3bFZmT2tLdzJBMDgzbHJ1ck1BczlVUjVJb0tyNjNkaG1aazRLbDlWY3IyMG1WZEpwd0k0aElFNnhSc1lSc2xZ0gHDAUFVX3lxTE1McnNDVGtSdXc0c3hxWVNLbDd3RDRzYlpQc1BkSkQyNnpMb3dqLVZGcjJldGNHTGZxcWRfV0pMQTJ5VEtycEJmTEtLNW91RlVMMUFBWHpUSjI5UENTRjJLYmhidVU4N245WGtOTHdSeFc0dXU1WkZrLTE0SHBDQ3R0aFlsUjBPRjVLNkgxalFqZzJCak80eWd5TGtBSEV3dTJfU2tING1SVGl0MUpIZDJoVnJlbnEzY2hnRndNWU5YVk5WZw?oc=5",
+      "headline": "Hackers Can Start Fires But Can't Control Them, Warns Satya Nadella",
+      "evidenceSummary": "NDTV report (24 Dec): Hackers Can Start Fires But Can't Control Them, Warns Satya Nadella.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-24T07:10:46.000Z",
+      "reportedAt": "2026-12-24T07:10:46.000Z",
+      "verifiedAt": "2026-12-26T15:00:48.066Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.680Z"
+      "verifiedAt": "2026-12-26T15:00:48.103Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:17.715Z",
-      "verifiedAt": "2026-12-26T06:24:17.715Z"
+      "reportedAt": "2026-12-26T15:00:48.156Z",
+      "verifiedAt": "2026-12-26T15:00:48.156Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:17.736Z",
-      "verifiedAt": "2026-12-26T06:24:17.736Z"
+      "reportedAt": "2026-12-26T15:00:48.189Z",
+      "verifiedAt": "2026-12-26T15:00:48.189Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:17.752Z",
-      "verifiedAt": "2026-12-26T06:24:17.752Z"
+      "reportedAt": "2026-12-26T15:00:48.196Z",
+      "verifiedAt": "2026-12-26T15:00:48.196Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T07:08:00.000Z",
       "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-26T06:24:17.786Z"
+      "verifiedAt": "2026-12-26T15:00:48.200Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-26T06:24:18.037Z"
+      "verifiedAt": "2026-12-26T15:00:48.589Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.136Z",
-      "verifiedAt": "2026-12-26T06:24:18.136Z"
+      "reportedAt": "2026-12-26T15:00:48.599Z",
+      "verifiedAt": "2026-12-26T15:00:48.599Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-26T06:24:18.154Z"
+      "verifiedAt": "2026-12-26T15:00:48.611Z"
     },
     {
       "id": "tech-liang",
@@ -498,8 +498,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.229Z",
-      "verifiedAt": "2026-12-26T06:24:18.229Z"
+      "reportedAt": "2026-12-26T15:00:48.672Z",
+      "verifiedAt": "2026-12-26T15:00:48.672Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.240Z",
-      "verifiedAt": "2026-12-26T06:24:18.240Z"
+      "reportedAt": "2026-12-26T15:00:48.675Z",
+      "verifiedAt": "2026-12-26T15:00:48.675Z"
     },
     {
       "id": "tech-robinli",
@@ -555,13 +555,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2SUVhUm9oZ0NCVExMYkZvcWNLUFRhdmcwUTFaanpkRVNWdEFpR3lXLUZWZ2lMMGZCckFSM2FaV3dVc0ItUnh6SXVQbnhaZnNqNGx5d2pKVVdyRU9CVERKaVln?oc=5",
-      "headline": "Li Zhenjie（Head of AI-generated content at OST Media）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (25 Dec): Li Zhenjie（Head of AI-generated content at OST Media）_Baiduwiki.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wWGRwekVPUTkxbWVGWlNqOWo2ZXpha1Bmb0xCWmR3dHVnME9SeVd0azlsQ0NwSkswNzZhZXM1UUZibHlaUWRsamFMTGRmeUFxU1pqVHVkSFl1WEd3RDhscUp3?oc=5",
+      "headline": "Li Yuanhua（Employee of Sinopec Zhongyuan Petroleum Engineering Co., Ltd.）_Baiduwiki",
+      "evidenceSummary": "百度百科 release (25 Dec): Li Yuanhua（Employee of Sinopec Zhongyuan Petroleum Engineering Co., Ltd.）_Baiduwiki.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-25T09:02:27.000Z",
-      "reportedAt": "2026-12-25T09:02:27.000Z",
-      "verifiedAt": "2026-12-26T06:24:18.247Z"
+      "confirmedAt": "2026-12-25T06:00:06.000Z",
+      "reportedAt": "2026-12-25T06:00:06.000Z",
+      "verifiedAt": "2026-12-26T15:00:48.693Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.418Z",
-      "verifiedAt": "2026-12-26T06:24:18.418Z"
+      "reportedAt": "2026-12-26T15:00:48.985Z",
+      "verifiedAt": "2026-12-26T15:00:48.985Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.502Z",
-      "verifiedAt": "2026-12-26T06:24:18.502Z"
+      "reportedAt": "2026-12-26T15:00:49.008Z",
+      "verifiedAt": "2026-12-26T15:00:49.008Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-26T06:24:18.509Z"
+      "verifiedAt": "2026-12-26T15:00:49.020Z"
     },
     {
       "id": "tech-son",
@@ -682,10 +682,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamtabUFyVVZkZFpFUy1HX1UyZi1lbUVoVUxNYm1oRnBqM0xlYXhWeFZOMWpsNHdnUFBYdjJtRDN6VUIxRW81WGVfaXJrckNjWnZkd0xoZkhDbmJfdUhEVzItS2U1WVl6SkxaeHlDQVhiOEx2alNuamtrbWZtTVJFWEtZVF9aZnZ3bW4yakJ1NDdFd1V5eXBqVDQ2UQ?oc=5",
       "headline": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips",
       "evidenceSummary": "Yahoo Finance report (23 Dec): SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-23T13:10:43.000Z",
       "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-26T06:24:18.543Z"
+      "verifiedAt": "2026-12-26T15:00:49.058Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.689Z",
-      "verifiedAt": "2026-12-26T06:24:18.689Z"
+      "reportedAt": "2026-12-26T15:00:49.124Z",
+      "verifiedAt": "2026-12-26T15:00:49.124Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.708Z",
-      "verifiedAt": "2026-12-26T06:24:18.708Z"
+      "reportedAt": "2026-12-26T15:00:49.158Z",
+      "verifiedAt": "2026-12-26T15:00:49.158Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T06:24:18.730Z",
-      "verifiedAt": "2026-12-26T06:24:18.730Z"
+      "reportedAt": "2026-12-26T15:00:49.277Z",
+      "verifiedAt": "2026-12-26T15:00:49.277Z"
     }
   ]
 }
