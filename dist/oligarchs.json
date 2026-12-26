@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:00:49.610Z",
+  "updatedAt": "2026-12-26T20:14:52.239Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 12,
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T13:05:00.000Z",
       "reportedAt": "2026-12-24T13:05:00.000Z",
-      "verifiedAt": "2026-12-26T15:00:47.665Z"
+      "verifiedAt": "2026-12-26T20:14:50.454Z"
     },
     {
       "id": "tech-amodei",
@@ -64,8 +64,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:47.666Z",
-      "verifiedAt": "2026-12-26T15:00:47.666Z"
+      "reportedAt": "2026-12-26T20:14:50.454Z",
+      "verifiedAt": "2026-12-26T20:14:50.454Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T13:32:53.000Z",
       "reportedAt": "2026-12-24T13:32:53.000Z",
-      "verifiedAt": "2026-12-26T15:00:47.666Z"
+      "verifiedAt": "2026-12-26T20:14:50.455Z"
     },
     {
       "id": "tech-musk",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 30.2672,
       "lon": -97.7431,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 25 December (base: Gigafactory Texas).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 26 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVN5UWxfVEpsWFA2NWlSMDNBZ3RYY3AyZzliNEU2UkVxZC1TTlZwOHhDMkdjMnFEbHBWM2Z1bkhIMlppdlpMUW9TXzEzeXZGMmxMYmJsbUxaQ2d1azFnSUZrQ3pSblg1b3NxUTl5TWRic3ZqMHU2S05RVm5QUndNWm0tSkQ0VDVCNi1pellIcXdOaDR4dUlNX2Fn?oc=5",
-      "headline": "Elon Musk says he's bankrolled his father since the '90s — with one condition that was broken",
-      "evidenceSummary": "Yahoo Finance report (25 Dec): Elon Musk says he's bankrolled his father since the '90s — with one condition that was broken.",
+      "sourceName": "Fortune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW1LMEhEdUJuOVVmMGIxajBjS1N3QXBTZnY4VWRLeTVWdERVbVQxWVBGS29za1V5U2NUZGdPUVUtNHhuVk9OSWw1RkhRb1FCZUxMb3lLeDBuYjVRSWFtUHJJNld4ZE5GUFYzNmlGXzYyNFQ4Y2J3MWI4algwZ2dxSUw3ZHJ6eHMyY2lfR2xSSDdKX2dJQTN0VW00ZjdPT0M1WHlYSDEzSQ?oc=5",
+      "headline": "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says",
+      "evidenceSummary": "Fortune report (26 Dec): 1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-25T14:00:00.000Z",
-      "reportedAt": "2026-12-25T14:00:00.000Z",
-      "verifiedAt": "2026-12-26T15:00:47.666Z"
+      "confirmedAt": "2026-12-26T14:28:00.000Z",
+      "reportedAt": "2026-12-26T14:28:00.000Z",
+      "verifiedAt": "2026-12-26T20:14:50.455Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:47.667Z",
-      "verifiedAt": "2026-12-26T15:00:47.667Z"
+      "reportedAt": "2026-12-26T20:14:50.455Z",
+      "verifiedAt": "2026-12-26T20:14:50.455Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-26T01:02:29.000Z",
       "reportedAt": "2026-12-26T01:02:29.000Z",
-      "verifiedAt": "2026-12-26T15:00:47.667Z"
+      "verifiedAt": "2026-12-26T20:14:50.455Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T07:10:46.000Z",
       "reportedAt": "2026-12-24T07:10:46.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.066Z"
+      "verifiedAt": "2026-12-26T20:14:50.797Z"
     },
     {
       "id": "tech-zuck",
@@ -248,10 +248,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSzdIUHdYUHJTdkNqZHBRVVhLNG5DV1RQWlZZZUdqVWZfbDFJS014TnFXVTQyM2lGOGxVVy1sbHdPV0JMZzlpblVDSnlCbVhPQ285SzdKVWRKRDRFYXlCOFQwakFiREtSMTJHeG9uUEVYWlRfVUFNSGEyMkdHQXB5dzN2MjdDcWM?oc=5",
       "headline": "Elon Musk wanted a cage fight with Mark Zuckerberg, but Joe Rogan says he was 'delusional' to think he could win",
       "evidenceSummary": "Yahoo Sports report (23 Dec): Elon Musk wanted a cage fight with Mark Zuckerberg, but Joe Rogan says he was 'delusional' to think he could win.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.103Z"
+      "verifiedAt": "2026-12-26T20:14:50.870Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.156Z",
-      "verifiedAt": "2026-12-26T15:00:48.156Z"
+      "reportedAt": "2026-12-26T20:14:50.902Z",
+      "verifiedAt": "2026-12-26T20:14:50.902Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.189Z",
-      "verifiedAt": "2026-12-26T15:00:48.189Z"
+      "reportedAt": "2026-12-26T20:14:50.931Z",
+      "verifiedAt": "2026-12-26T20:14:50.931Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.196Z",
-      "verifiedAt": "2026-12-26T15:00:48.196Z"
+      "reportedAt": "2026-12-26T20:14:50.951Z",
+      "verifiedAt": "2026-12-26T20:14:50.951Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T07:08:00.000Z",
       "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.200Z"
+      "verifiedAt": "2026-12-26T20:14:51.030Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.589Z"
+      "verifiedAt": "2026-12-26T20:14:51.244Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.599Z",
-      "verifiedAt": "2026-12-26T15:00:48.599Z"
+      "reportedAt": "2026-12-26T20:14:51.339Z",
+      "verifiedAt": "2026-12-26T20:14:51.339Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.611Z"
+      "verifiedAt": "2026-12-26T20:14:51.358Z"
     },
     {
       "id": "tech-liang",
@@ -498,8 +498,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.672Z",
-      "verifiedAt": "2026-12-26T15:00:48.672Z"
+      "reportedAt": "2026-12-26T20:14:51.363Z",
+      "verifiedAt": "2026-12-26T20:14:51.363Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.675Z",
-      "verifiedAt": "2026-12-26T15:00:48.675Z"
+      "reportedAt": "2026-12-26T20:14:51.394Z",
+      "verifiedAt": "2026-12-26T20:14:51.394Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T06:00:06.000Z",
       "reportedAt": "2026-12-25T06:00:06.000Z",
-      "verifiedAt": "2026-12-26T15:00:48.693Z"
+      "verifiedAt": "2026-12-26T20:14:51.494Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:48.985Z",
-      "verifiedAt": "2026-12-26T15:00:48.985Z"
+      "reportedAt": "2026-12-26T20:14:51.628Z",
+      "verifiedAt": "2026-12-26T20:14:51.628Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:49.008Z",
-      "verifiedAt": "2026-12-26T15:00:49.008Z"
+      "reportedAt": "2026-12-26T20:14:51.664Z",
+      "verifiedAt": "2026-12-26T20:14:51.664Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-26T15:00:49.020Z"
+      "verifiedAt": "2026-12-26T20:14:51.762Z"
     },
     {
       "id": "tech-son",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T13:10:43.000Z",
       "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-26T15:00:49.058Z"
+      "verifiedAt": "2026-12-26T20:14:51.782Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:49.124Z",
-      "verifiedAt": "2026-12-26T15:00:49.124Z"
+      "reportedAt": "2026-12-26T20:14:51.806Z",
+      "verifiedAt": "2026-12-26T20:14:51.806Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:49.158Z",
-      "verifiedAt": "2026-12-26T15:00:49.158Z"
+      "reportedAt": "2026-12-26T20:14:51.880Z",
+      "verifiedAt": "2026-12-26T20:14:51.880Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-26T15:00:49.277Z",
-      "verifiedAt": "2026-12-26T15:00:49.277Z"
+      "reportedAt": "2026-12-26T20:14:51.927Z",
+      "verifiedAt": "2026-12-26T20:14:51.927Z"
     }
   ]
 }
