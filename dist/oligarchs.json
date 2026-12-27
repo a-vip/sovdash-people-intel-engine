@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T15:30:24.965Z",
+  "updatedAt": "2026-12-27T20:50:29.796Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 14,
+  "confirmedCount": 13,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T10:17:00.000Z",
       "reportedAt": "2026-12-25T10:17:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.041Z"
+      "verifiedAt": "2026-12-27T20:50:27.971Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-27T10:02:00.000Z",
       "reportedAt": "2026-12-27T10:02:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.041Z"
+      "verifiedAt": "2026-12-27T20:50:27.972Z"
     },
     {
       "id": "tech-huang",
@@ -93,10 +93,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw?oc=5",
       "headline": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
       "evidenceSummary": "Yahoo Finance report (24 Dec): Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-24T15:48:03.000Z",
       "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.042Z"
+      "verifiedAt": "2026-12-27T20:50:27.972Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-26T14:28:00.000Z",
       "reportedAt": "2026-12-26T14:28:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.042Z"
+      "verifiedAt": "2026-12-27T20:50:27.972Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:23.042Z",
-      "verifiedAt": "2026-12-27T15:30:23.042Z"
+      "reportedAt": "2026-12-27T20:50:27.972Z",
+      "verifiedAt": "2026-12-27T20:50:27.972Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-26T01:02:29.000Z",
       "reportedAt": "2026-12-26T01:02:29.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.042Z"
+      "verifiedAt": "2026-12-27T20:50:27.972Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-26T21:05:00.000Z",
       "reportedAt": "2026-12-26T21:05:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.413Z"
+      "verifiedAt": "2026-12-27T20:50:28.294Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.434Z"
+      "verifiedAt": "2026-12-27T20:50:28.360Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:23.506Z",
-      "verifiedAt": "2026-12-27T15:30:23.506Z"
+      "reportedAt": "2026-12-27T20:50:28.453Z",
+      "verifiedAt": "2026-12-27T20:50:28.453Z"
     },
     {
       "id": "tech-bezos",
@@ -299,21 +299,21 @@
       "cityCountry": "Miami, Florida, USA",
       "displayLocation": "Blue Origin / Miami HQ, Miami, Florida, USA",
       "locationName": "Blue Origin / Miami HQ, Miami, Florida, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 25.7907,
       "lon": -80.13,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Blue Origin / Miami HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3VuWXp5bXFmVDQ3X21lVFlqeDQwLVBZSzRSaUtaY2JvWXpqNFRkcEJMcFpSS0ZCVkYxbVF1ODJyTENQVl90NGJXNXd6cHRBS2E5MkxrVml2RDFveUlpc2s0MXdkektVX2NaYVQ3T2JXYnVvQVpKZS1QalUtdXVRS2I3cmx6U0t5NmRIUDhRWnViLU9YUG1SYzZiYnRUaDR2YmxXMXppaUVadw?oc=5",
-      "headline": "Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party",
-      "evidenceSummary": "Yahoo report (24 Dec): Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-24T22:30:55.000Z",
-      "reportedAt": "2026-12-24T22:30:55.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.527Z"
+      "sourceType": "Default",
+      "sourceName": "aboutamazon.com",
+      "sourceUrl": "https://www.aboutamazon.com/news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
+      "confidence": "Low",
+      "confirmedAt": null,
+      "reportedAt": "2026-12-27T20:50:28.468Z",
+      "verifiedAt": "2026-12-27T20:50:28.468Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:23.577Z",
-      "verifiedAt": "2026-12-27T15:30:23.577Z"
+      "reportedAt": "2026-12-27T20:50:28.478Z",
+      "verifiedAt": "2026-12-27T20:50:28.478Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T07:08:00.000Z",
       "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.584Z"
+      "verifiedAt": "2026-12-27T20:50:28.486Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.873Z"
+      "verifiedAt": "2026-12-27T20:50:28.780Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:23.966Z",
-      "verifiedAt": "2026-12-27T15:30:23.966Z"
+      "reportedAt": "2026-12-27T20:50:28.861Z",
+      "verifiedAt": "2026-12-27T20:50:28.861Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-27T15:30:23.973Z"
+      "verifiedAt": "2026-12-27T20:50:28.900Z"
     },
     {
       "id": "tech-liang",
@@ -498,8 +498,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.015Z",
-      "verifiedAt": "2026-12-27T15:30:24.015Z"
+      "reportedAt": "2026-12-27T20:50:28.919Z",
+      "verifiedAt": "2026-12-27T20:50:28.919Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.053Z",
-      "verifiedAt": "2026-12-27T15:30:24.053Z"
+      "reportedAt": "2026-12-27T20:50:28.962Z",
+      "verifiedAt": "2026-12-27T20:50:28.962Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-25T09:02:27.000Z",
       "reportedAt": "2026-12-25T09:02:27.000Z",
-      "verifiedAt": "2026-12-27T15:30:24.132Z"
+      "verifiedAt": "2026-12-27T20:50:28.973Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.303Z",
-      "verifiedAt": "2026-12-27T15:30:24.303Z"
+      "reportedAt": "2026-12-27T20:50:29.224Z",
+      "verifiedAt": "2026-12-27T20:50:29.224Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.328Z",
-      "verifiedAt": "2026-12-27T15:30:24.328Z"
+      "reportedAt": "2026-12-27T20:50:29.242Z",
+      "verifiedAt": "2026-12-27T20:50:29.242Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-27T15:30:24.362Z"
+      "verifiedAt": "2026-12-27T20:50:29.246Z"
     },
     {
       "id": "tech-son",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T13:10:43.000Z",
       "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-27T15:30:24.380Z"
+      "verifiedAt": "2026-12-27T20:50:29.261Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.489Z",
-      "verifiedAt": "2026-12-27T15:30:24.489Z"
+      "reportedAt": "2026-12-27T20:50:29.366Z",
+      "verifiedAt": "2026-12-27T20:50:29.366Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.598Z",
-      "verifiedAt": "2026-12-27T15:30:24.598Z"
+      "reportedAt": "2026-12-27T20:50:29.420Z",
+      "verifiedAt": "2026-12-27T20:50:29.420Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T15:30:24.600Z",
-      "verifiedAt": "2026-12-27T15:30:24.600Z"
+      "reportedAt": "2026-12-27T20:50:29.480Z",
+      "verifiedAt": "2026-12-27T20:50:29.480Z"
     }
   ]
 }
