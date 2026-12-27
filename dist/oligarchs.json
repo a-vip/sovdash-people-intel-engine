@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T06:09:53.118Z",
+  "updatedAt": "2026-12-27T15:30:24.965Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 12,
+  "confirmedCount": 14,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -24,17 +24,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.7749,
       "lon": -122.4194,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: OpenAI HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 25 December (base: OpenAI HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "MarketWatch",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
-      "headline": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-      "evidenceSummary": "MarketWatch report (24 Dec): AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails.",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzFsbU9BeWItcGhwX0ZoQTZTSjdyaXhvbV9paWNOYkVKVEpPbEpaM1F6WmlPejlOekd5bUJmb1R2cnEzRERLWFBzRGNsc2s4TktqRGFKRDRKTEtmYkRyaFY1dWZiWXpza1lzdDJWZVZ1R3NUbkkzUUk5RmY3XzJuYlZ4WnZBRjVqdnd0VGR1dzVSWEMyd0Nid1lIdzE5RU1BUGZ0dktfQQ?oc=5",
+      "headline": "Here’s what the real people portrayed in the new Sam Altman movie have said about it",
+      "evidenceSummary": "Business Insider report (25 Dec): Here’s what the real people portrayed in the new Sam Altman movie have said about it.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-24T13:05:00.000Z",
-      "reportedAt": "2026-12-24T13:05:00.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "confirmedAt": "2026-12-25T10:17:00.000Z",
+      "reportedAt": "2026-12-25T10:17:00.000Z",
+      "verifiedAt": "2026-12-27T15:30:23.041Z"
     },
     {
       "id": "tech-amodei",
@@ -51,21 +51,21 @@
       "cityCountry": "San Francisco, USA",
       "displayLocation": "Anthropic HQ, San Francisco, USA",
       "locationName": "Anthropic HQ, San Francisco, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 37.7905,
       "lon": -122.4005,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 27 December (base: Anthropic HQ).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "anthropic.com",
-      "sourceUrl": "https://www.anthropic.com/news",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
+      "sourceType": "News",
+      "sourceName": "Yahoo Lifestyle Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NenZlM25KbGhGdGFMMWlSTTZDRkhTZm05MThkQVMtUkdLdFVnZVRfWkNzRnJXYVZfN0dVeXdhX1RkVjhDV0lXVGZrY1NHVzJvd1pMQ3NBV0pfcTBxem54NFp0b1dRTTgzRzJjU3NpVW5hT3o2c3FkTw?oc=5",
+      "headline": "‘SNL' Mocks TIME Person of the Year Dario Amodei After He Said Public Figures Are ‘Fair Game,' and PR Expert Says His Response ‘Was a Dare'",
+      "evidenceSummary": "Yahoo Lifestyle Canada report (27 Dec): ‘SNL' Mocks TIME Person of the Year Dario Amodei After He Said Public Figures Are ‘Fair Game,' and PR Expert Says His Response ‘Was a Dare'.",
       "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:51.366Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "confirmedAt": "2026-12-27T10:02:00.000Z",
+      "reportedAt": "2026-12-27T10:02:00.000Z",
+      "verifiedAt": "2026-12-27T15:30:23.041Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-24T15:48:03.000Z",
       "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "verifiedAt": "2026-12-27T15:30:23.042Z"
     },
     {
       "id": "tech-musk",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-26T14:28:00.000Z",
       "reportedAt": "2026-12-26T14:28:00.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "verifiedAt": "2026-12-27T15:30:23.042Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:51.366Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "reportedAt": "2026-12-27T15:30:23.042Z",
+      "verifiedAt": "2026-12-27T15:30:23.042Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-26T01:02:29.000Z",
       "reportedAt": "2026-12-26T01:02:29.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.366Z"
+      "verifiedAt": "2026-12-27T15:30:23.042Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-26T21:05:00.000Z",
       "reportedAt": "2026-12-26T21:05:00.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.656Z"
+      "verifiedAt": "2026-12-27T15:30:23.413Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T18:00:00.000Z",
       "reportedAt": "2026-12-23T18:00:00.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.762Z"
+      "verifiedAt": "2026-12-27T15:30:23.434Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:51.777Z",
-      "verifiedAt": "2026-12-27T06:09:51.777Z"
+      "reportedAt": "2026-12-27T15:30:23.506Z",
+      "verifiedAt": "2026-12-27T15:30:23.506Z"
     },
     {
       "id": "tech-bezos",
@@ -299,21 +299,21 @@
       "cityCountry": "Miami, Florida, USA",
       "displayLocation": "Blue Origin / Miami HQ, Miami, Florida, USA",
       "locationName": "Blue Origin / Miami HQ, Miami, Florida, USA",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 25.7907,
       "lon": -80.13,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Blue Origin / Miami HQ).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "aboutamazon.com",
-      "sourceUrl": "https://www.aboutamazon.com/news",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:51.789Z",
-      "verifiedAt": "2026-12-27T06:09:51.789Z"
+      "sourceType": "News",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3VuWXp5bXFmVDQ3X21lVFlqeDQwLVBZSzRSaUtaY2JvWXpqNFRkcEJMcFpSS0ZCVkYxbVF1ODJyTENQVl90NGJXNXd6cHRBS2E5MkxrVml2RDFveUlpc2s0MXdkektVX2NaYVQ3T2JXYnVvQVpKZS1QalUtdXVRS2I3cmx6U0t5NmRIUDhRWnViLU9YUG1SYzZiYnRUaDR2YmxXMXppaUVadw?oc=5",
+      "headline": "Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party",
+      "evidenceSummary": "Yahoo report (24 Dec): Diego Boneta Reveals the Wildest Moments From Jeff Bezos’ Star-Studded Christmas Party.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-24T22:30:55.000Z",
+      "reportedAt": "2026-12-24T22:30:55.000Z",
+      "verifiedAt": "2026-12-27T15:30:23.527Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:51.803Z",
-      "verifiedAt": "2026-12-27T06:09:51.803Z"
+      "reportedAt": "2026-12-27T15:30:23.577Z",
+      "verifiedAt": "2026-12-27T15:30:23.577Z"
     },
     {
       "id": "tech-karp",
@@ -365,17 +365,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.7392,
       "lon": -104.9903,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: Palantir HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 25 December (base: Palantir HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Barron's",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSVY2dGJEOVQ1QzVsWDQ5cG5HSnN5R3NkNm55WlljeTNMcnRNVzVzSXp1dy1sUmhQZlZ4WDA1UThJbFhBMm13djAtaHNjMkJ1VmdJUUc4Q2tQNS1kbm53RjJ3R3NnVHhvaGhybW1ubFpZa2NtVnZqZ3hkVkxNdGlkNXJ0NHI0Zw?oc=5",
-      "headline": "Why Palantir Stock Is Roaring Back After a Rocky 2026",
-      "evidenceSummary": "Barron's report (24 Dec): Why Palantir Stock Is Roaring Back After a Rocky 2026.",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWVEUVV6R29rWmNlWDdQN1RSb0RzLS1RZWlaaWhyMjd0Q29Zcl9DeW45OFd0OWFIQ0VfZTcweWQtcDBZYjFzaGZwYWR5c0t2VXBjcGYyOEdTS3ZmN0xCbFVIQlRYRDE2ZDV0bllCUHZDZWVFUGdpOHZHUzFhakVuRVdHU3puLXdlMlVwT3EzMlJyREFEMGdraU9JSGdBamFhNFc0?oc=5",
+      "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+      "evidenceSummary": "Yahoo Finance report (25 Dec): Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-24T16:25:00.000Z",
-      "reportedAt": "2026-12-24T16:25:00.000Z",
-      "verifiedAt": "2026-12-27T06:09:51.814Z"
+      "confirmedAt": "2026-12-25T07:08:00.000Z",
+      "reportedAt": "2026-12-25T07:08:00.000Z",
+      "verifiedAt": "2026-12-27T15:30:23.584Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-27T06:09:52.061Z"
+      "verifiedAt": "2026-12-27T15:30:23.873Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.144Z",
-      "verifiedAt": "2026-12-27T06:09:52.144Z"
+      "reportedAt": "2026-12-27T15:30:23.966Z",
+      "verifiedAt": "2026-12-27T15:30:23.966Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-22T15:34:38.000Z",
       "reportedAt": "2026-12-22T15:34:38.000Z",
-      "verifiedAt": "2026-12-27T06:09:52.164Z"
+      "verifiedAt": "2026-12-27T15:30:23.973Z"
     },
     {
       "id": "tech-liang",
@@ -498,8 +498,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.232Z",
-      "verifiedAt": "2026-12-27T06:09:52.232Z"
+      "reportedAt": "2026-12-27T15:30:24.015Z",
+      "verifiedAt": "2026-12-27T15:30:24.015Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.236Z",
-      "verifiedAt": "2026-12-27T06:09:52.236Z"
+      "reportedAt": "2026-12-27T15:30:24.053Z",
+      "verifiedAt": "2026-12-27T15:30:24.053Z"
     },
     {
       "id": "tech-robinli",
@@ -555,13 +555,13 @@
       "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wWGRwekVPUTkxbWVGWlNqOWo2ZXpha1Bmb0xCWmR3dHVnME9SeVd0azlsQ0NwSkswNzZhZXM1UUZibHlaUWRsamFMTGRmeUFxU1pqVHVkSFl1WEd3RDhscUp3?oc=5",
-      "headline": "Li Yuanhua（Employee of Sinopec Zhongyuan Petroleum Engineering Co., Ltd.）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (25 Dec): Li Yuanhua（Employee of Sinopec Zhongyuan Petroleum Engineering Co., Ltd.）_Baiduwiki.",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2SUVhUm9oZ0NCVExMYkZvcWNLUFRhdmcwUTFaanpkRVNWdEFpR3lXLUZWZ2lMMGZCckFSM2FaV3dVc0ItUnh6SXVQbnhaZnNqNGx5d2pKVVdyRU9CVERKaVln?oc=5",
+      "headline": "Li Zhenjie（Head of AI-generated content at OST Media）_Baiduwiki",
+      "evidenceSummary": "百度百科 release (25 Dec): Li Zhenjie（Head of AI-generated content at OST Media）_Baiduwiki.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-25T06:00:06.000Z",
-      "reportedAt": "2026-12-25T06:00:06.000Z",
-      "verifiedAt": "2026-12-27T06:09:52.290Z"
+      "confirmedAt": "2026-12-25T09:02:27.000Z",
+      "reportedAt": "2026-12-25T09:02:27.000Z",
+      "verifiedAt": "2026-12-27T15:30:24.132Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.428Z",
-      "verifiedAt": "2026-12-27T06:09:52.428Z"
+      "reportedAt": "2026-12-27T15:30:24.303Z",
+      "verifiedAt": "2026-12-27T15:30:24.303Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.510Z",
-      "verifiedAt": "2026-12-27T06:09:52.510Z"
+      "reportedAt": "2026-12-27T15:30:24.328Z",
+      "verifiedAt": "2026-12-27T15:30:24.328Z"
     },
     {
       "id": "tech-fouquet",
@@ -651,10 +651,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
       "headline": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
       "evidenceSummary": "Yahoo Finance report (24 Dec): ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-27T06:09:52.541Z"
+      "verifiedAt": "2026-12-27T15:30:24.362Z"
     },
     {
       "id": "tech-son",
@@ -685,7 +685,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-23T13:10:43.000Z",
       "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-27T06:09:52.632Z"
+      "verifiedAt": "2026-12-27T15:30:24.380Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.670Z",
-      "verifiedAt": "2026-12-27T06:09:52.670Z"
+      "reportedAt": "2026-12-27T15:30:24.489Z",
+      "verifiedAt": "2026-12-27T15:30:24.489Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.672Z",
-      "verifiedAt": "2026-12-27T06:09:52.672Z"
+      "reportedAt": "2026-12-27T15:30:24.598Z",
+      "verifiedAt": "2026-12-27T15:30:24.598Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-27T06:09:52.788Z",
-      "verifiedAt": "2026-12-27T06:09:52.788Z"
+      "reportedAt": "2026-12-27T15:30:24.600Z",
+      "verifiedAt": "2026-12-27T15:30:24.600Z"
     }
   ]
 }
