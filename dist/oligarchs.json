@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T06:49:57.241Z",
+  "updatedAt": "2026-12-30T15:18:45.908Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 15,
+  "confirmedCount": 13,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T18:08:00.000Z",
       "reportedAt": "2026-12-29T18:08:00.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.240Z"
+      "verifiedAt": "2026-12-30T15:18:43.922Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.241Z"
+      "verifiedAt": "2026-12-30T15:18:43.923Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-24T15:48:03.000Z",
       "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.241Z"
+      "verifiedAt": "2026-12-30T15:18:43.923Z"
     },
     {
       "id": "tech-musk",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 30.2672,
       "lon": -97.7431,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 29 December (base: Gigafactory Texas).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Tom's Hardware",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUElmWUEzNVVLcWl6bWJoQmRvR3dPR19yNThZLTZTcEtITzlqOG85ZXlIRDRvcEJNUV9iSGVEc005QUNabWZIM3ZHWnZjUHFRRjF5ZnVPdFJnMm82VGFOWkJQV2xEUFpwSTVESkxuMHQxbncwb25CQnhzQjNzWjZZbUhPOHU5empCQktjRWMtVHFjdElxRzRaRWdxS2lka2d0dUZZdWZqRTJHZlh5ZkRLNXFySmFSTGdia3R1UWU3blhNTHpQWG1ZZk1vaEZIQmRFNjlVWWdvRzROTHlySUktSmpadVZxdE8tTWpNVUE1aGxkV3pVUWpUWGFyYXFlT01GYVZtSU54Z0xXVFp2YUdxbXBXbmJZMW9IVzE5UmE1ckpIOUxGMEljNWYwTVFwcWVJVzFaQWdDRkItYXZsS18wM0tLdw?oc=5",
-      "headline": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "evidenceSummary": "Tom's Hardware report (29 Dec): Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks.",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnBpcW9zRmJPSG81WVJEM1NvNEdaZnRTTTBZNktIX0tnYWk2MTU5VWd2R3Jad0E5QkNfNUZrMGNzcmdXZzhSOXJISV83d0MwdFFPdjZVT2VwVUI5T3A1WWFJYXg2aWN1QjNBWE9Pb3g4b2VYbjc5dmdBeEk5UGlLd2lCX3QxTXlUUHBqX3prNTlrOFJEbVUyVQ?oc=5",
+      "headline": "Elon Musk said Grok would make a full-length version of 'The Odyssey' in 2026. X users are wondering where it is.",
+      "evidenceSummary": "Business Insider report (30 Dec): Elon Musk said Grok would make a full-length version of 'The Odyssey' in 2026. X users are wondering where it is..",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-29T20:49:42.000Z",
-      "reportedAt": "2026-12-29T20:49:42.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.241Z"
+      "confirmedAt": "2026-12-30T12:00:00.000Z",
+      "reportedAt": "2026-12-30T12:00:00.000Z",
+      "verifiedAt": "2026-12-30T15:18:43.923Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:55.241Z",
-      "verifiedAt": "2026-12-30T06:49:55.241Z"
+      "reportedAt": "2026-12-30T15:18:43.923Z",
+      "verifiedAt": "2026-12-30T15:18:43.923Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.241Z"
+      "verifiedAt": "2026-12-30T15:18:43.923Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T16:11:00.000Z",
       "reportedAt": "2026-12-28T16:11:00.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.648Z"
+      "verifiedAt": "2026-12-30T15:18:44.291Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T22:00:04.000Z",
       "reportedAt": "2026-12-29T22:00:04.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.700Z"
+      "verifiedAt": "2026-12-30T15:18:44.363Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:55.746Z",
-      "verifiedAt": "2026-12-30T06:49:55.746Z"
+      "reportedAt": "2026-12-30T15:18:44.391Z",
+      "verifiedAt": "2026-12-30T15:18:44.391Z"
     },
     {
       "id": "tech-bezos",
@@ -299,21 +299,21 @@
       "cityCountry": "Miami, Florida, USA",
       "displayLocation": "Blue Origin / Miami HQ, Miami, Florida, USA",
       "locationName": "Blue Origin / Miami HQ, Miami, Florida, USA",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 25.7907,
       "lon": -80.13,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 29 December (base: Blue Origin / Miami HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Fortune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1UwQmxCYjlxN2wwa2FUQU5KVUpNVXItME1kWkJVNFZhZzNGMWw2cU1CNDZIWWZuRG82aXRQLXpMMThCWmZ4MXdMR0hLeGpYS0RfQUF3TmlXNS1WcEpHOThFbWR3QnNfX2g1NEhpT3BwS3Z1eHl6R21zZzlUX0JnbHFaRjU1MldWTTBUNk9Qam1NSVdERkgxU2ltbC1YaldWdXNGTg?oc=5",
-      "headline": "Jeff Bezos is worth $382 billion, but his Amazon salary was just $80,000 a year. He says taking any more would have felt 'icky'",
-      "evidenceSummary": "Fortune report (29 Dec): Jeff Bezos is worth $382 billion, but his Amazon salary was just $80,000 a year. He says taking any more would have felt 'icky'.",
+      "sourceType": "Default",
+      "sourceName": "aboutamazon.com",
+      "sourceUrl": "https://www.aboutamazon.com/news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-29T12:57:00.000Z",
-      "reportedAt": "2026-12-29T12:57:00.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.763Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-30T15:18:44.428Z",
+      "verifiedAt": "2026-12-30T15:18:44.428Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:55.773Z",
-      "verifiedAt": "2026-12-30T06:49:55.773Z"
+      "reportedAt": "2026-12-30T15:18:44.448Z",
+      "verifiedAt": "2026-12-30T15:18:44.448Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T07:08:00.000Z",
       "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-30T06:49:55.972Z"
+      "verifiedAt": "2026-12-30T15:18:44.527Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.113Z"
+      "verifiedAt": "2026-12-30T15:18:44.858Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.152Z",
-      "verifiedAt": "2026-12-30T06:49:56.152Z"
+      "reportedAt": "2026-12-30T15:18:44.862Z",
+      "verifiedAt": "2026-12-30T15:18:44.862Z"
     },
     {
       "id": "tech-mensch",
@@ -461,14 +461,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 27 December (base: Mistral AI HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Bloomberg",
+      "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
       "headline": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
-      "evidenceSummary": "Bloomberg report (27 Dec): France’s Mistral AI Suffered Cyberattack in November, AFP Says.",
+      "evidenceSummary": "Bloomberg.com report (27 Dec): France’s Mistral AI Suffered Cyberattack in November, AFP Says.",
       "confidence": "Low",
       "confirmedAt": "2026-12-27T23:35:51.000Z",
       "reportedAt": "2026-12-27T23:35:51.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.215Z"
+      "verifiedAt": "2026-12-30T15:18:44.902Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T19:03:48.000Z",
       "reportedAt": "2026-12-29T19:03:48.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.279Z"
+      "verifiedAt": "2026-12-30T15:18:44.913Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.350Z",
-      "verifiedAt": "2026-12-30T06:49:56.350Z"
+      "reportedAt": "2026-12-30T15:18:45.007Z",
+      "verifiedAt": "2026-12-30T15:18:45.007Z"
     },
     {
       "id": "tech-robinli",
@@ -551,17 +551,17 @@
       "locationMode": "verified_in_capital",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 29 December (base: Baidu Campus).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 30 December (base: Baidu Campus).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "百度百科",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IclNYc0pXNjFGcUFEZHM0SHBZZmpsS3dxbmpFbmltU0lveUtCMGYwZk9HMWZzcXM1Rnc1RDZxa2R6WGRYV2RRbG5rUnpXWXl3RFNUTzBDLTJ5dE45YzAxSA?oc=5",
-      "headline": "Li Zirong（Founder and Chief Executive Officer of Orange Recruitment Technology）_Baiduwiki",
-      "evidenceSummary": "百度百科 release (29 Dec): Li Zirong（Founder and Chief Executive Officer of Orange Recruitment Technology）_Baiduwiki.",
+      "sourceName": "Baidu AI Cloud",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84TjFMazBKTk1QbUo5YWNHbXpfSTlFRGZ3YTdkZkVKWkNCUjNKT2hYeVJoVEItYW1Cd1pSYzIzUW1Kd1dyWno5UnB1T2N4SVRyclhBSEtHUQ?oc=5",
+      "headline": "M3 Multimodal Model: Breakthrough Architecture and Token Optimization Strategies",
+      "evidenceSummary": "Baidu AI Cloud release (30 Dec): M3 Multimodal Model: Breakthrough Architecture and Token Optimization Strategies.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-29T07:23:42.000Z",
-      "reportedAt": "2026-12-29T07:23:42.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.446Z"
+      "confirmedAt": "2026-12-30T10:38:48.000Z",
+      "reportedAt": "2026-12-30T10:38:48.000Z",
+      "verifiedAt": "2026-12-30T15:18:45.013Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.486Z",
-      "verifiedAt": "2026-12-30T06:49:56.486Z"
+      "reportedAt": "2026-12-30T15:18:45.275Z",
+      "verifiedAt": "2026-12-30T15:18:45.275Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.578Z",
-      "verifiedAt": "2026-12-30T06:49:56.578Z"
+      "reportedAt": "2026-12-30T15:18:45.327Z",
+      "verifiedAt": "2026-12-30T15:18:45.327Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.632Z"
+      "verifiedAt": "2026-12-30T15:18:45.350Z"
     },
     {
       "id": "tech-son",
@@ -671,21 +671,21 @@
       "cityCountry": "Tokyo, Japan",
       "displayLocation": "SoftBank Takeshiba HQ, Tokyo, Japan",
       "locationName": "SoftBank Takeshiba HQ, Tokyo, Japan",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 35.6619,
       "lon": 139.76,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 23 December (base: SoftBank Takeshiba HQ).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamtabUFyVVZkZFpFUy1HX1UyZi1lbUVoVUxNYm1oRnBqM0xlYXhWeFZOMWpsNHdnUFBYdjJtRDN6VUIxRW81WGVfaXJrckNjWnZkd0xoZkhDbmJfdUhEVzItS2U1WVl6SkxaeHlDQVhiOEx2alNuamtrbWZtTVJFWEtZVF9aZnZ3bW4yakJ1NDdFd1V5eXBqVDQ2UQ?oc=5",
-      "headline": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips",
-      "evidenceSummary": "Yahoo Finance report (23 Dec): SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has ‘Great Opportunity’ In Chips.",
+      "sourceType": "Default",
+      "sourceName": "group.softbank",
+      "sourceUrl": "https://group.softbank/en/news/press",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-23T13:10:43.000Z",
-      "reportedAt": "2026-12-23T13:10:43.000Z",
-      "verifiedAt": "2026-12-30T06:49:56.748Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-30T15:18:45.383Z",
+      "verifiedAt": "2026-12-30T15:18:45.383Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.761Z",
-      "verifiedAt": "2026-12-30T06:49:56.761Z"
+      "reportedAt": "2026-12-30T15:18:45.432Z",
+      "verifiedAt": "2026-12-30T15:18:45.432Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.798Z",
-      "verifiedAt": "2026-12-30T06:49:56.798Z"
+      "reportedAt": "2026-12-30T15:18:45.487Z",
+      "verifiedAt": "2026-12-30T15:18:45.487Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T06:49:56.923Z",
-      "verifiedAt": "2026-12-30T06:49:56.923Z"
+      "reportedAt": "2026-12-30T15:18:45.570Z",
+      "verifiedAt": "2026-12-30T15:18:45.570Z"
     }
   ]
 }
