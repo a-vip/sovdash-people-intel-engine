@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:18:45.908Z",
+  "updatedAt": "2026-12-30T21:29:01.868Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
   "confirmedCount": 13,
@@ -24,17 +24,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.7749,
       "lon": -122.4194,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 29 December (base: OpenAI HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: OpenAI HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "The Straits Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbC1oWmZEWnBEM1Q4MlNNNDZ6YWpwamF5Z3dTeWZucGVuQkhWQzJzWEJyN1FPcDc3VE4tM3dPUG9CeW9JTWtTbjR0YnBNMU5obFZ3RjhsOEF1Skk0ZXBMRzQ2M2pNQlB5dVhrS282cFhoN1ZUenRVYXFoT1hRNmdKMXZlaG43RlZ2SVVYWU1Udm80ekdKcUJzVEhWZUZnMTlaVm1DeUVwV2tjV1VuZmNTWF9GblNGenc?oc=5",
-      "headline": "Elon Musk, Mark Zuckerberg, Sam Altman to face US Congress AI hearing",
-      "evidenceSummary": "The Straits Times report (29 Dec): Elon Musk, Mark Zuckerberg, Sam Altman to face US Congress AI hearing.",
-      "confidence": "Medium",
-      "confirmedAt": "2026-12-29T18:08:00.000Z",
-      "reportedAt": "2026-12-29T18:08:00.000Z",
-      "verifiedAt": "2026-12-30T15:18:43.922Z"
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
+      "headline": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "evidenceSummary": "MarketWatch report (24 Dec): AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails.",
+      "confidence": "Low",
+      "confirmedAt": "2026-12-24T13:05:00.000Z",
+      "reportedAt": "2026-12-24T13:05:00.000Z",
+      "verifiedAt": "2026-12-30T21:28:59.664Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-30T15:18:43.923Z"
+      "verifiedAt": "2026-12-30T21:28:59.665Z"
     },
     {
       "id": "tech-huang",
@@ -86,17 +86,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.3708,
       "lon": -122.0375,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: NVIDIA Voyager Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: NVIDIA Voyager Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw?oc=5",
-      "headline": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking",
-      "evidenceSummary": "Yahoo Finance report (24 Dec): Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-24T15:48:03.000Z",
-      "reportedAt": "2026-12-24T15:48:03.000Z",
-      "verifiedAt": "2026-12-30T15:18:43.923Z"
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEZYbDNxTDM0SHhTdWxHSHBYYTJxUUxaNF9JTmtpVVVYdkdMRGhuZ05WTHlDS1ZLWTlaeER2bmNUbmlYODJuclVLR0U5N1U4UC1rNDQ2OWFzTWxyN3hGZmJwUmFQbVFBdW5Pa3JzcEE1eU9yYWRDS29GWHd0YnJEZ2hLUU1FN0RX?oc=5",
+      "headline": "From Elon Musk’s retirement advice to Jensen Huang’s Senate grilling, these are the finance quotes that stuck with us in 2026.",
+      "evidenceSummary": "Yahoo! Finance Canada report (30 Dec): From Elon Musk’s retirement advice to Jensen Huang’s Senate grilling, these are the finance quotes that stuck with us in 2026..",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-30T20:32:02.000Z",
+      "reportedAt": "2026-12-30T20:32:02.000Z",
+      "verifiedAt": "2026-12-30T21:28:59.665Z"
     },
     {
       "id": "tech-musk",
@@ -120,14 +120,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Business Insider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnBpcW9zRmJPSG81WVJEM1NvNEdaZnRTTTBZNktIX0tnYWk2MTU5VWd2R3Jad0E5QkNfNUZrMGNzcmdXZzhSOXJISV83d0MwdFFPdjZVT2VwVUI5T3A1WWFJYXg2aWN1QjNBWE9Pb3g4b2VYbjc5dmdBeEk5UGlLd2lCX3QxTXlUUHBqX3prNTlrOFJEbVUyVQ?oc=5",
-      "headline": "Elon Musk said Grok would make a full-length version of 'The Odyssey' in 2026. X users are wondering where it is.",
-      "evidenceSummary": "Business Insider report (30 Dec): Elon Musk said Grok would make a full-length version of 'The Odyssey' in 2026. X users are wondering where it is..",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEZYbDNxTDM0SHhTdWxHSHBYYTJxUUxaNF9JTmtpVVVYdkdMRGhuZ05WTHlDS1ZLWTlaeER2bmNUbmlYODJuclVLR0U5N1U4UC1rNDQ2OWFzTWxyN3hGZmJwUmFQbVFBdW5Pa3JzcEE1eU9yYWRDS29GWHd0YnJEZ2hLUU1FN0RX?oc=5",
+      "headline": "From Elon Musk’s retirement advice to Jensen Huang’s Senate grilling, these are the finance quotes that stuck with us in 2026.",
+      "evidenceSummary": "Yahoo! Finance Canada report (30 Dec): From Elon Musk’s retirement advice to Jensen Huang’s Senate grilling, these are the finance quotes that stuck with us in 2026..",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-30T12:00:00.000Z",
-      "reportedAt": "2026-12-30T12:00:00.000Z",
-      "verifiedAt": "2026-12-30T15:18:43.923Z"
+      "confirmedAt": "2026-12-30T20:32:02.000Z",
+      "reportedAt": "2026-12-30T20:32:02.000Z",
+      "verifiedAt": "2026-12-30T21:28:59.665Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:43.923Z",
-      "verifiedAt": "2026-12-30T15:18:43.923Z"
+      "reportedAt": "2026-12-30T21:28:59.665Z",
+      "verifiedAt": "2026-12-30T21:28:59.665Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-30T15:18:43.923Z"
+      "verifiedAt": "2026-12-30T21:28:59.665Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T16:11:00.000Z",
       "reportedAt": "2026-12-28T16:11:00.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.291Z"
+      "verifiedAt": "2026-12-30T21:29:00.037Z"
     },
     {
       "id": "tech-zuck",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T22:00:04.000Z",
       "reportedAt": "2026-12-29T22:00:04.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.363Z"
+      "verifiedAt": "2026-12-30T21:29:00.137Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:44.391Z",
-      "verifiedAt": "2026-12-30T15:18:44.391Z"
+      "reportedAt": "2026-12-30T21:29:00.191Z",
+      "verifiedAt": "2026-12-30T21:29:00.191Z"
     },
     {
       "id": "tech-bezos",
@@ -312,8 +312,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:44.428Z",
-      "verifiedAt": "2026-12-30T15:18:44.428Z"
+      "reportedAt": "2026-12-30T21:29:00.207Z",
+      "verifiedAt": "2026-12-30T21:29:00.207Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:44.448Z",
-      "verifiedAt": "2026-12-30T15:18:44.448Z"
+      "reportedAt": "2026-12-30T21:29:00.259Z",
+      "verifiedAt": "2026-12-30T21:29:00.259Z"
     },
     {
       "id": "tech-karp",
@@ -365,17 +365,17 @@
       "locationMode": "verified_in_capital",
       "lat": 39.7392,
       "lon": -104.9903,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 25 December (base: Palantir HQ).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: Palantir HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWVEUVV6R29rWmNlWDdQN1RSb0RzLS1RZWlaaWhyMjd0Q29Zcl9DeW45OFd0OWFIQ0VfZTcweWQtcDBZYjFzaGZwYWR5c0t2VXBjcGYyOEdTS3ZmN0xCbFVIQlRYRDE2ZDV0bllCUHZDZWVFUGdpOHZHUzFhakVuRVdHU3puLXdlMlVwT3EzMlJyREFEMGdraU9JSGdBamFhNFc0?oc=5",
-      "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-      "evidenceSummary": "Yahoo Finance report (25 Dec): Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-25T07:08:00.000Z",
-      "reportedAt": "2026-12-25T07:08:00.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.527Z"
+      "sourceName": "Yahoo Finance Singapore",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXpISWFaUDRValRoYmUwMVNYU0V1eGRSc1RSb1N4SXp6QlM2YUhSV2dvaG55akp5bjlHdWc3Z0YwR01NV1VBUUdEUEhGQXBJbE5jM192V3dzVVdZeXNSMHlBVmFuY0Ewd2MwTjh5MEphU0NLdlFFdXZOMkJGX1cySFg1bGtKR1Q1WnNCZmpzRjRKVkVOUGIydA?oc=5",
+      "headline": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+      "evidenceSummary": "Yahoo Finance Singapore report (30 Dec): What Do Palantir's Contract Liabilities Reveal About Future Growth?.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-30T17:50:00.000Z",
+      "reportedAt": "2026-12-30T17:50:00.000Z",
+      "verifiedAt": "2026-12-30T21:29:00.270Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.858Z"
+      "verifiedAt": "2026-12-30T21:29:00.556Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:44.862Z",
-      "verifiedAt": "2026-12-30T15:18:44.862Z"
+      "reportedAt": "2026-12-30T21:29:00.660Z",
+      "verifiedAt": "2026-12-30T21:29:00.660Z"
     },
     {
       "id": "tech-mensch",
@@ -461,14 +461,14 @@
       "lastSeenText": "No foreign travel reported; latest news activity logged on 27 December (base: Mistral AI HQ).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Bloomberg.com",
+      "sourceName": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
       "headline": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
-      "evidenceSummary": "Bloomberg.com report (27 Dec): France’s Mistral AI Suffered Cyberattack in November, AFP Says.",
+      "evidenceSummary": "Bloomberg report (27 Dec): France’s Mistral AI Suffered Cyberattack in November, AFP Says.",
       "confidence": "Low",
       "confirmedAt": "2026-12-27T23:35:51.000Z",
       "reportedAt": "2026-12-27T23:35:51.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.902Z"
+      "verifiedAt": "2026-12-30T21:29:00.670Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T19:03:48.000Z",
       "reportedAt": "2026-12-29T19:03:48.000Z",
-      "verifiedAt": "2026-12-30T15:18:44.913Z"
+      "verifiedAt": "2026-12-30T21:29:00.693Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.007Z",
-      "verifiedAt": "2026-12-30T15:18:45.007Z"
+      "reportedAt": "2026-12-30T21:29:00.790Z",
+      "verifiedAt": "2026-12-30T21:29:00.790Z"
     },
     {
       "id": "tech-robinli",
@@ -551,17 +551,17 @@
       "locationMode": "verified_in_capital",
       "lat": 40.0569,
       "lon": 116.3075,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 30 December (base: Baidu Campus).",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 29 December (base: Baidu Campus).",
       "nextScheduledText": null,
       "sourceType": "Official",
-      "sourceName": "Baidu AI Cloud",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84TjFMazBKTk1QbUo5YWNHbXpfSTlFRGZ3YTdkZkVKWkNCUjNKT2hYeVJoVEItYW1Cd1pSYzIzUW1Kd1dyWno5UnB1T2N4SVRyclhBSEtHUQ?oc=5",
-      "headline": "M3 Multimodal Model: Breakthrough Architecture and Token Optimization Strategies",
-      "evidenceSummary": "Baidu AI Cloud release (30 Dec): M3 Multimodal Model: Breakthrough Architecture and Token Optimization Strategies.",
+      "sourceName": "百度百科",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IclNYc0pXNjFGcUFEZHM0SHBZZmpsS3dxbmpFbmltU0lveUtCMGYwZk9HMWZzcXM1Rnc1RDZxa2R6WGRYV2RRbG5rUnpXWXl3RFNUTzBDLTJ5dE45YzAxSA?oc=5",
+      "headline": "Li Zirong（Founder and Chief Executive Officer of Orange Recruitment Technology）_Baiduwiki",
+      "evidenceSummary": "百度百科 release (29 Dec): Li Zirong（Founder and Chief Executive Officer of Orange Recruitment Technology）_Baiduwiki.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-30T10:38:48.000Z",
-      "reportedAt": "2026-12-30T10:38:48.000Z",
-      "verifiedAt": "2026-12-30T15:18:45.013Z"
+      "confirmedAt": "2026-12-29T07:23:42.000Z",
+      "reportedAt": "2026-12-29T07:23:42.000Z",
+      "verifiedAt": "2026-12-30T21:29:00.800Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.275Z",
-      "verifiedAt": "2026-12-30T15:18:45.275Z"
+      "reportedAt": "2026-12-30T21:29:00.999Z",
+      "verifiedAt": "2026-12-30T21:29:00.999Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.327Z",
-      "verifiedAt": "2026-12-30T15:18:45.327Z"
+      "reportedAt": "2026-12-30T21:29:01.090Z",
+      "verifiedAt": "2026-12-30T21:29:01.090Z"
     },
     {
       "id": "tech-fouquet",
@@ -654,7 +654,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-24T10:09:48.000Z",
       "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-30T15:18:45.350Z"
+      "verifiedAt": "2026-12-30T21:29:01.157Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.383Z",
-      "verifiedAt": "2026-12-30T15:18:45.383Z"
+      "reportedAt": "2026-12-30T21:29:01.217Z",
+      "verifiedAt": "2026-12-30T21:29:01.217Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.432Z",
-      "verifiedAt": "2026-12-30T15:18:45.432Z"
+      "reportedAt": "2026-12-30T21:29:01.328Z",
+      "verifiedAt": "2026-12-30T21:29:01.328Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.487Z",
-      "verifiedAt": "2026-12-30T15:18:45.487Z"
+      "reportedAt": "2026-12-30T21:29:01.352Z",
+      "verifiedAt": "2026-12-30T21:29:01.352Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-30T15:18:45.570Z",
-      "verifiedAt": "2026-12-30T15:18:45.570Z"
+      "reportedAt": "2026-12-30T21:29:01.358Z",
+      "verifiedAt": "2026-12-30T21:29:01.358Z"
     }
   ]
 }
