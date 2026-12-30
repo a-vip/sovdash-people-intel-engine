@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T23:46:44.571Z",
+  "updatedAt": "2026-12-30T06:49:57.241Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 26,
+  "confirmedCount": 27,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T16:33:44.000Z",
       "reportedAt": "2026-12-29T16:33:44.000Z",
-      "verifiedAt": "2026-12-29T23:46:38.040Z"
+      "verifiedAt": "2026-12-30T06:49:51.398Z"
     },
     {
       "id": "vip-uk",
@@ -55,17 +55,17 @@
       "locationMode": "verified_in_capital",
       "lat": 51.5034,
       "lon": -0.1276,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 24 December (base: 10 Downing Street).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: 10 Downing Street).",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "GOV.UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92LVpPazBXZ3I2MTJtbE93eVNSclRaOHdYb25qaFd3b2lyVi1qTVp1TUtrSWtMcC1aTW1BZDZ2YXhBWkk1NFk0bTRMVE5aWE5LcE5jX3p3YU5aZWVuVFVfU1A1VXc2ZzRmYWJKZW9RT0RmTDJ5bVZzSUlleGhOOTg?oc=5",
-      "headline": "PM Andy Burnham's Christmas Message 2026",
-      "evidenceSummary": "GOV.UK release (24 Dec): PM Andy Burnham's Christmas Message 2026.",
-      "confidence": "Low",
-      "confirmedAt": "2026-12-24T00:04:58.000Z",
-      "reportedAt": "2026-12-24T00:04:58.000Z",
-      "verifiedAt": "2026-12-29T23:46:38.068Z"
+      "sourceType": "News",
+      "sourceName": "The Independent",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmRydEQ1eWlWRURKWEo0amVQSHR6RXkxSUQ5RHFVbkZqRTZ3aF9ReFFCd0s5dFB5bGl6MVJ2WFhGcVdzajQ5WldOemRoOGFja18zU3AzM0pXdVRpRzNVd3pQSzAyODhiYUVWYXpZcUk2MWZZejRFSnlvR1o4TV9kSDExWXpQWkJuMlVDZjV5Z0hva0NPVEhMMFRKSUN0dw?oc=5",
+      "headline": "Dog charity urges Andy Burnham to ban fireworks from shop shelves",
+      "evidenceSummary": "The Independent report (30 Dec): Dog charity urges Andy Burnham to ban fireworks from shop shelves.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-30T00:01:00.000Z",
+      "reportedAt": "2026-12-30T00:01:00.000Z",
+      "verifiedAt": "2026-12-30T06:49:51.422Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T11:40:55.000Z",
       "reportedAt": "2026-12-29T11:40:55.000Z",
-      "verifiedAt": "2026-12-29T23:46:38.071Z"
+      "verifiedAt": "2026-12-30T06:49:51.425Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T17:45:18.000Z",
       "reportedAt": "2026-12-25T17:45:18.000Z",
-      "verifiedAt": "2026-12-29T23:46:38.075Z"
+      "verifiedAt": "2026-12-30T06:49:51.429Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T21:01:39.000Z",
       "reportedAt": "2026-12-29T21:01:39.000Z",
-      "verifiedAt": "2026-12-29T23:46:38.076Z"
+      "verifiedAt": "2026-12-30T06:49:51.431Z"
     },
     {
       "id": "vip-eu",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:38.078Z",
-      "verifiedAt": "2026-12-29T23:46:38.078Z"
+      "reportedAt": "2026-12-30T06:49:51.432Z",
+      "verifiedAt": "2026-12-30T06:49:51.432Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T12:00:00.000Z",
       "reportedAt": "2026-12-29T12:00:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.039Z"
+      "verifiedAt": "2026-12-30T06:49:52.012Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T16:04:11.000Z",
       "reportedAt": "2026-12-29T16:04:11.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.069Z"
+      "verifiedAt": "2026-12-30T06:49:52.040Z"
     },
     {
       "id": "vip-cn",
@@ -268,21 +268,21 @@
       "cityCountry": "Beijing, China",
       "displayLocation": "Zhongnanhai, Beijing, China",
       "locationName": "Zhongnanhai, Beijing, China",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 39.911,
       "lon": 116.3806,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 30 December (base: Zhongnanhai).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "english.www.gov.cn",
-      "sourceUrl": "https://english.www.gov.cn/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:39.072Z",
-      "verifiedAt": "2026-12-29T23:46:39.072Z"
+      "sourceType": "Official",
+      "sourceName": "English.gov.cn",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUN4SVpqQ3B2QzVXR1JMcHpSeU1ZUlZQbVIya0RvR0Q4aTIxbUZ0elQ0MHVvdEt0VEJ2NVUtWVBsc05yQ25JbHQwVVZsNnZfYUs3M0dWTjh4bURqSkpDRXpYNi04ZU9OVDN0MzloaDZGQng1bDM2SktqNy1LLXNHaGpCQWZsT0NS?oc=5",
+      "headline": "Chinese President Xi Jinping to deliver 2027 New Year message",
+      "evidenceSummary": "English.gov.cn release (30 Dec): Chinese President Xi Jinping to deliver 2027 New Year message.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-30T02:12:00.000Z",
+      "reportedAt": "2026-12-30T02:12:00.000Z",
+      "verifiedAt": "2026-12-30T06:49:52.051Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T11:12:00.000Z",
       "reportedAt": "2026-12-28T11:12:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.081Z"
+      "verifiedAt": "2026-12-30T06:49:52.054Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T14:01:00.000Z",
       "reportedAt": "2026-12-28T14:01:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.085Z"
+      "verifiedAt": "2026-12-30T06:49:52.088Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:39.088Z",
-      "verifiedAt": "2026-12-29T23:46:39.088Z"
+      "reportedAt": "2026-12-30T06:49:52.123Z",
+      "verifiedAt": "2026-12-30T06:49:52.123Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T19:48:44.000Z",
       "reportedAt": "2026-12-29T19:48:44.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.604Z"
+      "verifiedAt": "2026-12-30T06:49:52.525Z"
     },
     {
       "id": "vip-au",
@@ -437,7 +437,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T08:45:24.000Z",
       "reportedAt": "2026-12-29T08:45:24.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.610Z"
+      "verifiedAt": "2026-12-30T06:49:52.597Z"
     },
     {
       "id": "vip-ua",
@@ -458,17 +458,17 @@
       "locationMode": "verified_in_capital",
       "lat": 50.4443,
       "lon": 30.529,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 29 December (base: Bankova Street (Presidential Office)).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 27 December (base: Bankova Street (Presidential Office)).",
       "nextScheduledText": "Next: Reported schedule (29 December) — Zelensky Warns of Air Defense Delays Expected Ahead of Russian Barrage",
       "sourceType": "News",
-      "sourceName": "Kyiv Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wQ3VpMXNLcngzLVp2YkFnVlF4eXdGaUVHY3pvWVZDaHdhRmtQei1JbHBlLWdWQVB5bGptVVQtc3JIeTFZSlJnbFJpUQ?oc=5",
-      "headline": "‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance",
-      "evidenceSummary": "Kyiv Post report (29 Dec): ‘Putin Will Lose This War’: Zelensky Reveals What Could Tip the Balance.",
+      "sourceName": "CNN",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+      "headline": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+      "evidenceSummary": "CNN report (27 Dec): Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-29T18:23:12.000Z",
-      "reportedAt": "2026-12-29T18:23:12.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.625Z"
+      "confirmedAt": "2026-12-27T17:06:55.000Z",
+      "reportedAt": "2026-12-27T17:06:55.000Z",
+      "verifiedAt": "2026-12-30T06:49:52.604Z"
     },
     {
       "id": "vip-il",
@@ -492,14 +492,14 @@
       "lastSeenText": "No foreign travel reported; latest official activity logged on 28 December (base: Prime Minister’s Office).",
       "nextScheduledText": "Next: Reported schedule (29 December) — PM Eisenkot Speaks with Japanese PM Sanae Takaichi and invites her to visit Israel to mark 75 years of diplomatic relations",
       "sourceType": "Official",
-      "sourceName": "GOV.IL",
+      "sourceName": "gov.il",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLZzFqaFJ4OVJRRGg1R0dHQ2RUMl9KS3dqa1lkNTZCYWY0TU45alcybXoxc0hZODdlQVk3UXZ4Z01QS29EaUotT3RkTHFkMkc1dE0xRnhvUkI0ak1vcFE?oc=5",
       "headline": "Joint Statement by Prime Minister Eisenkot and Defense Minister Avigdor Liberman",
-      "evidenceSummary": "GOV.IL release (28 Dec): Joint Statement by Prime Minister Eisenkot and Defense Minister Avigdor Liberman.",
+      "evidenceSummary": "gov.il release (28 Dec): Joint Statement by Prime Minister Eisenkot and Defense Minister Avigdor Liberman.",
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T10:02:42.000Z",
       "reportedAt": "2026-12-28T10:02:42.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.627Z"
+      "verifiedAt": "2026-12-30T06:49:52.607Z"
     },
     {
       "id": "vip-sa",
@@ -530,7 +530,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T14:12:01.000Z",
       "reportedAt": "2026-12-28T14:12:01.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.685Z"
+      "verifiedAt": "2026-12-30T06:49:52.614Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-27T18:46:53.000Z",
       "reportedAt": "2026-12-27T18:46:53.000Z",
-      "verifiedAt": "2026-12-29T23:46:39.716Z"
+      "verifiedAt": "2026-12-30T06:49:52.700Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T15:20:27.000Z",
       "reportedAt": "2026-12-29T15:20:27.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.124Z"
+      "verifiedAt": "2026-12-30T06:49:53.043Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T10:04:09.000Z",
       "reportedAt": "2026-12-29T10:04:09.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.162Z"
+      "verifiedAt": "2026-12-30T06:49:53.156Z"
     },
     {
       "id": "vip-br",
@@ -653,8 +653,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:40.190Z",
-      "verifiedAt": "2026-12-29T23:46:40.190Z"
+      "reportedAt": "2026-12-30T06:49:53.169Z",
+      "verifiedAt": "2026-12-30T06:49:53.169Z"
     },
     {
       "id": "vip-mx",
@@ -682,10 +682,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON1cyaU9HUjlyM0d3TTRzSXRVRzlEblN4dGQxVndaQnlWbXFzejdvZW5idWdlNGpFWUpvSE5YNGktaGxtbHc3SHIxWERVMklLUWlGMFBvOC1Xcmx5SnNUc09DRWZoVTYzVUltVUJyTkZoUmR1LXJaRmZUS2toeWp1SFVZa25DYVRLU2pRSHk2bm8wZkFzYjczVUczTFNQS0ZTZjloS3ZzWndKeGIzb3I4SDJNSURFMVJua0VMYkV4QVZ4TnIwa2M0M0dkVWZmQzE2aTkycU1qYjNzRGQ5YWEtM1ZR?oc=5",
       "headline": "Mexico's Sheinbaum backs Cuba, urges UN action after US strikes",
       "evidenceSummary": "USA Today report (29 Dec): Mexico's Sheinbaum backs Cuba, urges UN action after US strikes.",
-      "confidence": "Low",
+      "confidence": "Medium",
       "confirmedAt": "2026-12-29T18:05:00.000Z",
       "reportedAt": "2026-12-29T18:05:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.237Z"
+      "verifiedAt": "2026-12-30T06:49:53.195Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T17:14:02.000Z",
       "reportedAt": "2026-12-28T17:14:02.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.275Z"
+      "verifiedAt": "2026-12-30T06:49:53.209Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:40.296Z",
-      "verifiedAt": "2026-12-29T23:46:40.296Z"
+      "reportedAt": "2026-12-30T06:49:53.227Z",
+      "verifiedAt": "2026-12-30T06:49:53.227Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:40.718Z",
-      "verifiedAt": "2026-12-29T23:46:40.718Z"
+      "reportedAt": "2026-12-30T06:49:53.586Z",
+      "verifiedAt": "2026-12-30T06:49:53.586Z"
     },
     {
       "id": "vip-za",
@@ -808,8 +808,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:40.755Z",
-      "verifiedAt": "2026-12-29T23:46:40.755Z"
+      "reportedAt": "2026-12-30T06:49:53.740Z",
+      "verifiedAt": "2026-12-30T06:49:53.740Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T21:24:29.000Z",
       "reportedAt": "2026-12-29T21:24:29.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.782Z"
+      "verifiedAt": "2026-12-30T06:49:53.766Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T12:47:00.000Z",
       "reportedAt": "2026-12-29T12:47:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:40.822Z"
+      "verifiedAt": "2026-12-30T06:49:53.825Z"
     },
     {
       "id": "vip-ke",
@@ -901,8 +901,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:40.906Z",
-      "verifiedAt": "2026-12-29T23:46:40.906Z"
+      "reportedAt": "2026-12-30T06:49:53.849Z",
+      "verifiedAt": "2026-12-30T06:49:53.849Z"
     },
     {
       "id": "vip-et",
@@ -932,8 +932,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:41.014Z",
-      "verifiedAt": "2026-12-29T23:46:41.014Z"
+      "reportedAt": "2026-12-30T06:49:53.858Z",
+      "verifiedAt": "2026-12-30T06:49:53.858Z"
     },
     {
       "id": "vip-rw",
@@ -964,7 +964,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-24T16:24:43.000Z",
       "reportedAt": "2026-12-24T16:24:43.000Z",
-      "verifiedAt": "2026-12-29T23:46:41.307Z"
+      "verifiedAt": "2026-12-30T06:49:54.185Z"
     },
     {
       "id": "vip-id",
@@ -995,7 +995,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T12:29:00.000Z",
       "reportedAt": "2026-12-28T12:29:00.000Z",
-      "verifiedAt": "2026-12-29T23:46:41.369Z"
+      "verifiedAt": "2026-12-30T06:49:54.271Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:41.398Z",
-      "verifiedAt": "2026-12-29T23:46:41.398Z"
+      "reportedAt": "2026-12-30T06:49:54.311Z",
+      "verifiedAt": "2026-12-30T06:49:54.311Z"
     },
     {
       "id": "vip-my",
@@ -1043,21 +1043,21 @@
       "cityCountry": "Putrajaya / Kuala Lumpur, Malaysia",
       "displayLocation": "Perdana Putra, Putrajaya / Kuala Lumpur, Malaysia",
       "locationName": "Perdana Putra, Putrajaya / Kuala Lumpur, Malaysia",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 2.9264,
       "lon": 101.6964,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 29 December (base: Perdana Putra).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "CNA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlNWRVg2bU9xeHlpb0JQOFZvLUFwcDgybHg4UGR5dnZPMFFBR3FYUlY2SUllM29HUVpsQlRiSU1mRlMtUWlHNHlTWFpFdEtZZGJPa3VPREgxUmk2Mkprai1ES1d1dnN3NGkyLTlfb0dFSmtQVUJualZjVGxyX0VRT2xybnN2dENvVFdVT054amY3SkkyWnI2V0ZQRWhQSF85d0R2RS1jbWVnWXJ0TlZNcXZ5cW9MNi11eUFTNHQxMA?oc=5",
-      "headline": "Malaysia politics: Prime Minister Anwar Ibrahim announces new cabinet line-up",
-      "evidenceSummary": "CNA report (29 Dec): Malaysia politics: Prime Minister Anwar Ibrahim announces new cabinet line-up.",
+      "sourceType": "Default",
+      "sourceName": "pmo.gov.my",
+      "sourceUrl": "https://www.pmo.gov.my/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-29T12:56:33.000Z",
-      "reportedAt": "2026-12-29T12:56:33.000Z",
-      "verifiedAt": "2026-12-29T23:46:41.422Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-30T06:49:54.348Z",
+      "verifiedAt": "2026-12-30T06:49:54.348Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T02:26:50.000Z",
       "reportedAt": "2026-12-29T02:26:50.000Z",
-      "verifiedAt": "2026-12-29T23:46:41.520Z"
+      "verifiedAt": "2026-12-30T06:49:54.367Z"
     },
     {
       "id": "vip-ph",
@@ -1105,21 +1105,21 @@
       "cityCountry": "Manila, Philippines",
       "displayLocation": "Malacañang Palace, Manila, Philippines",
       "locationName": "Malacañang Palace, Manila, Philippines",
-      "locationPrecision": "default",
-      "locationMode": "official_seat_baseline",
+      "locationPrecision": "seat_inferred",
+      "locationMode": "verified_in_capital",
       "lat": 14.5995,
       "lon": 120.9842,
-      "lastSeenText": "Unable to determine current location.",
+      "lastSeenText": "No foreign travel reported; latest official activity logged on 30 December (base: Malacañang Palace).",
       "nextScheduledText": null,
-      "sourceType": "Default",
-      "sourceName": "op-proper.gov.ph",
-      "sourceUrl": "https://op-proper.gov.ph/",
-      "headline": null,
-      "evidenceSummary": "No recent public confirmation",
-      "confidence": "Low",
-      "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:41.541Z",
-      "verifiedAt": "2026-12-29T23:46:41.541Z"
+      "sourceType": "Official",
+      "sourceName": "Presidential Communications Office – PCO",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFdIa1dkZndJcndRZ01xQ1F1dVJLT09uVFF4cXB1aC1rbVNicHl6WUFTQWI4c0daN3FrWUJGU3J0ajV4eERvMmVoMVF1dFE4aDMwckNOQThibHpxNnZWUGdrdEQxdUR0WkJUaDdpZkdIM2p5UnRrai1HcThQRndCSnB5T296ZDk1cFVDcjY1Njh6NnVnaDFrWWhRa09nSV9XWWZMMFlRbE1rVzg3YnRrdE1ORUpUUQ?oc=5",
+      "headline": "News Releases - Message of President Ferdinand R. Marcos Jr on the commemoration of Rizal Day - Presidential Communications Office",
+      "evidenceSummary": "Presidential Communications Office – PCO release (30 Dec): News Releases - Message of President Ferdinand R. Marcos Jr on the commemoration of Rizal Day - Presidential Communications Office.",
+      "confidence": "Medium",
+      "confirmedAt": "2026-12-30T00:27:21.000Z",
+      "reportedAt": "2026-12-30T00:27:21.000Z",
+      "verifiedAt": "2026-12-30T06:49:54.374Z"
     },
     {
       "id": "vip-th",
@@ -1149,8 +1149,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:41.793Z",
-      "verifiedAt": "2026-12-29T23:46:41.793Z"
+      "reportedAt": "2026-12-30T06:49:54.585Z",
+      "verifiedAt": "2026-12-30T06:49:54.585Z"
     },
     {
       "id": "vip-pk",
@@ -1181,7 +1181,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T18:01:39.000Z",
       "reportedAt": "2026-12-25T18:01:39.000Z",
-      "verifiedAt": "2026-12-29T23:46:41.796Z"
+      "verifiedAt": "2026-12-30T06:49:54.683Z"
     },
     {
       "id": "vip-bd",
@@ -1211,8 +1211,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-29T23:46:41.823Z",
-      "verifiedAt": "2026-12-29T23:46:41.823Z"
+      "reportedAt": "2026-12-30T06:49:54.746Z",
+      "verifiedAt": "2026-12-30T06:49:54.746Z"
     }
   ]
 }
