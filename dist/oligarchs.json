@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T02:50:34.409Z",
+  "updatedAt": "2026-12-31T11:16:58.971Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 25,
-  "confirmedCount": 14,
+  "confirmedCount": 13,
   "verifiedTravelCount": 0,
   "items": [
     {
@@ -34,7 +34,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T10:17:00.000Z",
       "reportedAt": "2026-12-25T10:17:00.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.392Z"
+      "verifiedAt": "2026-12-31T11:16:56.935Z"
     },
     {
       "id": "tech-amodei",
@@ -65,7 +65,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.392Z"
+      "verifiedAt": "2026-12-31T11:16:56.936Z"
     },
     {
       "id": "tech-huang",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T20:32:02.000Z",
       "reportedAt": "2026-12-30T20:32:02.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.393Z"
+      "verifiedAt": "2026-12-31T11:16:56.936Z"
     },
     {
       "id": "tech-musk",
@@ -117,17 +117,17 @@
       "locationMode": "verified_in_capital",
       "lat": 30.2672,
       "lon": -97.7431,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: Gigafactory Texas).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 31 December (base: Gigafactory Texas).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "Bloomberg.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-      "headline": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-      "evidenceSummary": "Bloomberg.com report (30 Dec): Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute.",
+      "sourceName": "Yahoo Finance UK",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hMmxJamJIUjF5U2lzMWhjZW5ia3FJczV5c3JrWHFHN0NWRC1udXpQN2tZQndwRWhmdFZ0MkhnNnk0QmJCeUUtSWZDVkp2ajBXXy1VOEVXWl91OE5ScFlrcFRuQ0NuVUJQem9IRkpRbzNObVRONG40UWRWaw?oc=5",
+      "headline": "'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days",
+      "evidenceSummary": "Yahoo Finance UK report (31 Dec): 'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-30T20:49:05.000Z",
-      "reportedAt": "2026-12-30T20:49:05.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.393Z"
+      "confirmedAt": "2026-12-31T02:44:00.000Z",
+      "reportedAt": "2026-12-31T02:44:00.000Z",
+      "verifiedAt": "2026-12-31T11:16:56.936Z"
     },
     {
       "id": "tech-hassabis",
@@ -157,8 +157,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:32.393Z",
-      "verifiedAt": "2026-12-31T02:50:32.393Z"
+      "reportedAt": "2026-12-31T11:16:56.936Z",
+      "verifiedAt": "2026-12-31T11:16:56.936Z"
     },
     {
       "id": "tech-pichai",
@@ -189,7 +189,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T17:25:31.000Z",
       "reportedAt": "2026-12-29T17:25:31.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.394Z"
+      "verifiedAt": "2026-12-31T11:16:56.936Z"
     },
     {
       "id": "tech-nadella",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-28T16:11:00.000Z",
       "reportedAt": "2026-12-28T16:11:00.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.773Z"
+      "verifiedAt": "2026-12-31T11:16:57.329Z"
     },
     {
       "id": "tech-zuck",
@@ -241,17 +241,17 @@
       "locationMode": "verified_in_capital",
       "lat": 37.4848,
       "lon": -122.1484,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 30 December (base: Meta Menlo Park Campus).",
+      "lastSeenText": "No foreign travel reported; latest news activity logged on 31 December (base: Meta Menlo Park Campus).",
       "nextScheduledText": null,
       "sourceType": "News",
-      "sourceName": "The Hill",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXdBY0wxNWhBenBIRE1FZWNiTFFOTEhoSUI1ZVppbE1UVFBDX2NvQkRQT011dTZYWVhnVEZhaXdxQ2tnTlhPcm5fQlFFLWRON3Z3M2VJQXlzX0E4ZTROOS1fckFvbU1oRjRMMkV1NUl1LVNqNEZsUTlNeXBBOXdxSGRhNGtlMEZxalJkb25Qak1RbGdOU0tmX1JjUVhJOUQ0SGstN0NVSk9FMXpP?oc=5",
-      "headline": "Zuckerberg, Musk, Altman among tech CEOs called to testify before Congress",
-      "evidenceSummary": "The Hill report (30 Dec): Zuckerberg, Musk, Altman among tech CEOs called to testify before Congress.",
+      "sourceName": "Hindustan Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTEdxM2VYZF9WcFFpTkRzTGxaTFFuWjlpd2JmVlpKa01Na1B2d3p1T0hVN2hubEVYdzlmWEpSTlhCRF9ZNjJzUk12Rk53UGtRS1Qxa01GSlZTcE5qNDN0d3IxNXpaSDhXOGx1azRRYkE0d3Z4WExoVkFCZ0xWU2E3TkhHMmxXdVozaUNOd05ZUmtXTVBQUkpRRHFyMUV3OFRxQmFaMmFVMkpYY0x6WEVVTDdiUjh5cERqSzVLRDl3XzRqTW96UDRaQW9pRFlmV2VJd2FGcmtMbVp1MVZSeWdtcVpSelZQZTJST0ZJeTN3OGdVVGNka2ZHaERMQmNuRTZkNFhZY3cxS1pvbTJDQk1R0gGUAkFVX3lxTE9nbHN0NU95Q2FfeFNFalN3WTg2YkJjczA2Q0w1RVYySUNNSjRNc3JySVZubzY5YTJRUGdBWnJsc1pxWllSaldmZVhNNUhEMWliRmJkdUgxbjI2U1hLTXUyUGhFZS1ORHg0YUVhbGszSjR5QXhPUWRNbHVpUUFJX1Q3RDBhWnEtX1R5V0VPeGFObUdKVEdjRFBYekF6a1VpV3VweUVkbmx3U2Y0V3hIVUNmdVZyMXlBM0E3dVdyVU12UlRrXzNoTVF6UGkwT1JrNE15empIT1Z1S2xwMjZDLWl5LWRQdWNyVzJDbTJ2eW90a2JuVHQ1QmFOZkRBYUZUc0kxRl9UWXdvYjlSMkJSZE5odXRrVA?oc=5",
+      "headline": "Ro Khanna calls for Alexandr Wang's removal from Meta AI role over controversial remarks, says 'Zuckerberg must apologise' | Hindustan Times",
+      "evidenceSummary": "Hindustan Times report (31 Dec): Ro Khanna calls for Alexandr Wang's removal from Meta AI role over controversial remarks, says 'Zuckerberg must apologise' | Hindustan Times.",
       "confidence": "Medium",
-      "confirmedAt": "2026-12-30T19:25:00.000Z",
-      "reportedAt": "2026-12-30T19:25:00.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.822Z"
+      "confirmedAt": "2026-12-31T09:37:15.000Z",
+      "reportedAt": "2026-12-31T09:37:15.000Z",
+      "verifiedAt": "2026-12-31T11:16:57.377Z"
     },
     {
       "id": "tech-cook",
@@ -281,8 +281,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:32.873Z",
-      "verifiedAt": "2026-12-31T02:50:32.873Z"
+      "reportedAt": "2026-12-31T11:16:57.439Z",
+      "verifiedAt": "2026-12-31T11:16:57.439Z"
     },
     {
       "id": "tech-bezos",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T15:00:06.000Z",
       "reportedAt": "2026-12-30T15:00:06.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.915Z"
+      "verifiedAt": "2026-12-31T11:16:57.456Z"
     },
     {
       "id": "tech-ellison",
@@ -343,8 +343,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:32.945Z",
-      "verifiedAt": "2026-12-31T02:50:32.945Z"
+      "reportedAt": "2026-12-31T11:16:57.477Z",
+      "verifiedAt": "2026-12-31T11:16:57.477Z"
     },
     {
       "id": "tech-karp",
@@ -375,7 +375,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T17:50:00.000Z",
       "reportedAt": "2026-12-30T17:50:00.000Z",
-      "verifiedAt": "2026-12-31T02:50:32.973Z"
+      "verifiedAt": "2026-12-31T11:16:57.482Z"
     },
     {
       "id": "tech-thiel",
@@ -406,7 +406,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-25T21:30:05.000Z",
       "reportedAt": "2026-12-25T21:30:05.000Z",
-      "verifiedAt": "2026-12-31T02:50:33.281Z"
+      "verifiedAt": "2026-12-31T11:16:57.791Z"
     },
     {
       "id": "tech-luckey",
@@ -436,8 +436,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.370Z",
-      "verifiedAt": "2026-12-31T02:50:33.370Z"
+      "reportedAt": "2026-12-31T11:16:57.909Z",
+      "verifiedAt": "2026-12-31T11:16:57.909Z"
     },
     {
       "id": "tech-mensch",
@@ -468,7 +468,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-27T23:35:51.000Z",
       "reportedAt": "2026-12-27T23:35:51.000Z",
-      "verifiedAt": "2026-12-31T02:50:33.377Z"
+      "verifiedAt": "2026-12-31T11:16:57.997Z"
     },
     {
       "id": "tech-liang",
@@ -499,7 +499,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T19:03:48.000Z",
       "reportedAt": "2026-12-29T19:03:48.000Z",
-      "verifiedAt": "2026-12-31T02:50:33.420Z"
+      "verifiedAt": "2026-12-31T11:16:58.040Z"
     },
     {
       "id": "tech-ma",
@@ -529,8 +529,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.536Z",
-      "verifiedAt": "2026-12-31T02:50:33.536Z"
+      "reportedAt": "2026-12-31T11:16:58.045Z",
+      "verifiedAt": "2026-12-31T11:16:58.045Z"
     },
     {
       "id": "tech-robinli",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-29T07:23:42.000Z",
       "reportedAt": "2026-12-29T07:23:42.000Z",
-      "verifiedAt": "2026-12-31T02:50:33.542Z"
+      "verifiedAt": "2026-12-31T11:16:58.048Z"
     },
     {
       "id": "tech-renzhengfei",
@@ -591,8 +591,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.686Z",
-      "verifiedAt": "2026-12-31T02:50:33.686Z"
+      "reportedAt": "2026-12-31T11:16:58.229Z",
+      "verifiedAt": "2026-12-31T11:16:58.229Z"
     },
     {
       "id": "tech-ccwei",
@@ -622,8 +622,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.816Z",
-      "verifiedAt": "2026-12-31T02:50:33.816Z"
+      "reportedAt": "2026-12-31T11:16:58.390Z",
+      "verifiedAt": "2026-12-31T11:16:58.390Z"
     },
     {
       "id": "tech-fouquet",
@@ -640,21 +640,21 @@
       "cityCountry": "Veldhoven, Netherlands",
       "displayLocation": "ASML Veldhoven Campus, Veldhoven, Netherlands",
       "locationName": "ASML Veldhoven Campus, Veldhoven, Netherlands",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": 51.406,
       "lon": 5.4125,
-      "lastSeenText": "No foreign travel reported; latest news activity logged on 24 December (base: ASML Veldhoven Campus).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "News",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEdvUVlFYURIS3pXdV9DaVFEMTlOdktFODZPbEluTGhCR2dLUnRLTUlrSWU1aU1za0s1am91SmdmcHFQMElEcUltaGxLMVBhU0dpQVRnVkQtaDZBZldRNHdfblBxZnFFbC1ycU02djY2OGxzSnZad0xBYXVndTV2WVVFU0FTN3FNY3plc1BOU0tocHc5VThrNV9Vby1FeDZ1?oc=5",
-      "headline": "ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs",
-      "evidenceSummary": "Yahoo Finance report (24 Dec): ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs.",
+      "sourceType": "Default",
+      "sourceName": "asml.com",
+      "sourceUrl": "https://www.asml.com/en/news",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-24T10:09:48.000Z",
-      "reportedAt": "2026-12-24T10:09:48.000Z",
-      "verifiedAt": "2026-12-31T02:50:33.820Z"
+      "confirmedAt": null,
+      "reportedAt": "2026-12-31T11:16:58.434Z",
+      "verifiedAt": "2026-12-31T11:16:58.434Z"
     },
     {
       "id": "tech-son",
@@ -684,8 +684,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.865Z",
-      "verifiedAt": "2026-12-31T02:50:33.865Z"
+      "reportedAt": "2026-12-31T11:16:58.487Z",
+      "verifiedAt": "2026-12-31T11:16:58.487Z"
     },
     {
       "id": "tech-ambani",
@@ -715,8 +715,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.949Z",
-      "verifiedAt": "2026-12-31T02:50:33.949Z"
+      "reportedAt": "2026-12-31T11:16:58.512Z",
+      "verifiedAt": "2026-12-31T11:16:58.512Z"
     },
     {
       "id": "tech-leejy",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:33.973Z",
-      "verifiedAt": "2026-12-31T02:50:33.973Z"
+      "reportedAt": "2026-12-31T11:16:58.518Z",
+      "verifiedAt": "2026-12-31T11:16:58.518Z"
     },
     {
       "id": "tech-durov",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2026-12-31T02:50:34.033Z",
-      "verifiedAt": "2026-12-31T02:50:34.033Z"
+      "reportedAt": "2026-12-31T11:16:58.526Z",
+      "verifiedAt": "2026-12-31T11:16:58.526Z"
     }
   ]
 }
