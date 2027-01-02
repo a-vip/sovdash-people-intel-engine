@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T23:51:41.007Z",
+  "updatedAt": "2027-01-02T06:46:31.289Z",
   "engineRepo": "https://github.com/a-vip/sovdash-people-intel-engine",
   "count": 39,
-  "confirmedCount": 30,
+  "confirmedCount": 29,
   "verifiedTravelCount": 2,
   "items": [
     {
@@ -25,7 +25,7 @@
       "lat": 38.8977,
       "lon": -77.0365,
       "lastSeenText": "No foreign travel reported; latest official activity logged on 1 January (base: The White House).",
-      "nextScheduledText": "Next: Reported schedule (31 December) — President Trump meets with top advisers to discuss Iran conflict",
+      "nextScheduledText": null,
       "sourceType": "Official",
       "sourceName": "The White House",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWEtdTk0SktDb1hxY0l5bW15YTZ5Y1hEcEdzd2hQc0pQUzBvZGt4WEQyWkJSQjRDbngxVGNxNkV6clVoOHhLend5TEQzS3dLQWNyWjVoM1ZXYnN5TThfdmdxb3ZKT0pMOTVPalRiLTAyaF9vREFTSHl3VHJ0SW52RThKanVzYkRZYlFQOFVkcw?oc=5",
@@ -34,7 +34,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T12:33:39.000Z",
       "reportedAt": "2027-01-01T12:33:39.000Z",
-      "verifiedAt": "2027-01-01T23:51:35.393Z"
+      "verifiedAt": "2027-01-02T06:46:25.366Z"
     },
     {
       "id": "vip-uk",
@@ -62,10 +62,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmRydEQ1eWlWRURKWEo0amVQSHR6RXkxSUQ5RHFVbkZqRTZ3aF9ReFFCd0s5dFB5bGl6MVJ2WFhGcVdzajQ5WldOemRoOGFja18zU3AzM0pXdVRpRzNVd3pQSzAyODhiYUVWYXpZcUk2MWZZejRFSnlvR1o4TV9kSDExWXpQWkJuMlVDZjV5Z0hva0NPVEhMMFRKSUN0dw?oc=5",
       "headline": "Dog charity urges Andy Burnham to ban fireworks from shop shelves",
       "evidenceSummary": "The Independent report (30 Dec): Dog charity urges Andy Burnham to ban fireworks from shop shelves.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-30T00:01:00.000Z",
       "reportedAt": "2026-12-30T00:01:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:35.429Z"
+      "verifiedAt": "2027-01-02T06:46:25.403Z"
     },
     {
       "id": "vip-fr",
@@ -96,7 +96,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T08:19:20.000Z",
       "reportedAt": "2027-01-01T08:19:20.000Z",
-      "verifiedAt": "2027-01-01T23:51:35.433Z"
+      "verifiedAt": "2027-01-02T06:46:25.408Z"
     },
     {
       "id": "vip-de",
@@ -127,7 +127,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T15:48:21.000Z",
       "reportedAt": "2026-12-31T15:48:21.000Z",
-      "verifiedAt": "2027-01-01T23:51:35.439Z"
+      "verifiedAt": "2027-01-02T06:46:25.412Z"
     },
     {
       "id": "vip-it",
@@ -158,7 +158,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T11:08:43.000Z",
       "reportedAt": "2026-12-31T11:08:43.000Z",
-      "verifiedAt": "2027-01-01T23:51:35.441Z"
+      "verifiedAt": "2027-01-02T06:46:25.414Z"
     },
     {
       "id": "vip-eu",
@@ -188,8 +188,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:35.444Z",
-      "verifiedAt": "2027-01-01T23:51:35.444Z"
+      "reportedAt": "2027-01-02T06:46:25.416Z",
+      "verifiedAt": "2027-01-02T06:46:25.416Z"
     },
     {
       "id": "vip-un",
@@ -220,7 +220,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T12:00:00.000Z",
       "reportedAt": "2026-12-30T12:00:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.063Z"
+      "verifiedAt": "2027-01-02T06:46:26.038Z"
     },
     {
       "id": "vip-ru",
@@ -251,7 +251,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T06:49:15.000Z",
       "reportedAt": "2026-12-31T06:49:15.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.101Z"
+      "verifiedAt": "2027-01-02T06:46:26.072Z"
     },
     {
       "id": "vip-cn",
@@ -282,7 +282,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T07:26:59.000Z",
       "reportedAt": "2027-01-01T07:26:59.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.107Z"
+      "verifiedAt": "2027-01-02T06:46:26.079Z"
     },
     {
       "id": "vip-in",
@@ -313,7 +313,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T23:36:30.000Z",
       "reportedAt": "2026-12-30T23:36:30.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.110Z"
+      "verifiedAt": "2027-01-02T06:46:26.089Z"
     },
     {
       "id": "vip-jp",
@@ -344,7 +344,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T15:09:36.000Z",
       "reportedAt": "2026-12-31T15:09:36.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.121Z"
+      "verifiedAt": "2027-01-02T06:46:26.098Z"
     },
     {
       "id": "vip-kr",
@@ -374,8 +374,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:36.198Z",
-      "verifiedAt": "2027-01-01T23:51:36.198Z"
+      "reportedAt": "2027-01-02T06:46:26.135Z",
+      "verifiedAt": "2027-01-02T06:46:26.135Z"
     },
     {
       "id": "vip-ca",
@@ -406,7 +406,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T14:00:00.000Z",
       "reportedAt": "2027-01-01T14:00:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.557Z"
+      "verifiedAt": "2027-01-02T06:46:26.570Z"
     },
     {
       "id": "vip-au",
@@ -434,10 +434,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5",
       "headline": "Australia does not support US strikes on Cuba, PM Albanese says",
       "evidenceSummary": "Reuters report (30 Dec): Australia does not support US strikes on Cuba, PM Albanese says.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-30T03:18:53.000Z",
       "reportedAt": "2026-12-30T03:18:53.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.588Z"
+      "verifiedAt": "2027-01-02T06:46:26.579Z"
     },
     {
       "id": "vip-ua",
@@ -468,7 +468,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T21:34:00.000Z",
       "reportedAt": "2026-12-31T21:34:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.607Z"
+      "verifiedAt": "2027-01-02T06:46:26.584Z"
     },
     {
       "id": "vip-il",
@@ -489,17 +489,17 @@
       "locationMode": "verified_travel",
       "lat": 26.6771,
       "lon": -80.037,
-      "lastSeenText": "Last seen at Mar-a-Lago on 1 January; event time unspecified.",
+      "lastSeenText": "Last seen at Mar-a-Lago on 2 January; event time unspecified.",
       "nextScheduledText": "Next: Reported schedule (1 January) — Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
       "sourceType": "News",
-      "sourceName": "The Jerusalem Post",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYdjRDdXc3dlpfanNnSVpjWkFfOXk1WmVGbktsWWY0SzhwSVNIbnRiekU5S19zRkpPOUs1SExlSDktRHplN0E2STRNNkNkQTUwOWdOY21Dekkybi1vdWdUUnlWa1BKUUpORVE?oc=5",
-      "headline": "US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say",
-      "evidenceSummary": "The Jerusalem Post report (1 Jan): US-Israeli strikes on Iran planned during Trump-Eisenkot Mar-a-Lago meeting, sources say.",
-      "confidence": "Medium",
-      "confirmedAt": "2027-01-01T23:39:41.000Z",
-      "reportedAt": "2027-01-01T23:39:41.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.644Z"
+      "sourceName": "The Times of Israel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYlpDSVBhM25uNERPNkZxNUZlOG80dDZMODRMSTJDV2hHdk9ocnNQMG5oWmRETnRwcmRxSXZtdU1yWnJEUDJSU0d5WlJfZk1Wc2RGLUE0ZEdPSEI2UE53alR3RTF5T2IxRGQ5bWxLUHloeE84NlhvbWwtQ0s1LVVkUDJPUkNFaXp3dHVkaG54TjVDV3l2U0thVmNKSVBSTlZOaDBOR3hOek1wYkRMQ2psd25lTWw2Y3ZDWm50Mk9JMlhwSmdWeVU1eEhxWUstQnhFc2owc0p4WEVZZzZHeXpOQzdWeVlGWkE4NFdrY0tMMGtxcS1IRHVsVEJxU2tkRFg2QktYeVQ0LW1oT3JXMDdXYkwxNUs?oc=5",
+      "headline": "Israeli sources: Joint attack on Iran was agreed on by Trump and Eisenkot at Mar-a-Lago; Iran was advancing nuclear and other weapons programs",
+      "evidenceSummary": "The Times of Israel report (2 Jan): Israeli sources: Joint attack on Iran was agreed on by Trump and Eisenkot at Mar-a-Lago; Iran was advancing nuclear and other weapons programs.",
+      "confidence": "High",
+      "confirmedAt": "2027-01-02T00:26:39.000Z",
+      "reportedAt": "2027-01-02T00:26:39.000Z",
+      "verifiedAt": "2027-01-02T06:46:26.616Z"
     },
     {
       "id": "vip-sa",
@@ -521,7 +521,7 @@
       "lat": 24.7136,
       "lon": 46.6753,
       "lastSeenText": "No foreign travel reported; latest official activity logged on 28 December (base: Al-Yamamah Palace).",
-      "nextScheduledText": null,
+      "nextScheduledText": "Next: Reported schedule (2 January) — Saudi Arabia’s Mohammed bin Salman was alerted ahead of joint US-Israel strikes on Iran",
       "sourceType": "Official",
       "sourceName": "中国驻伊朗大使馆",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EaW9KSFQxU2JrODNFNDF5a3NvUFlmaTE2UlJvYmJiS1VEakVVcC1MNmpITUVrbjJyRmZzTmkxS0ZkdXg5RmRhVzEydVNoNEtuVGhyOW5tSFhYVlUzOWx0Mkg3YXFpSGoyNE5IU3ViWTUxRFlETGFxRUh3?oc=5",
@@ -530,7 +530,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-28T14:12:01.000Z",
       "reportedAt": "2026-12-28T14:12:01.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.671Z"
+      "verifiedAt": "2027-01-02T06:46:26.628Z"
     },
     {
       "id": "vip-ae",
@@ -561,7 +561,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T21:41:33.000Z",
       "reportedAt": "2026-12-30T21:41:33.000Z",
-      "verifiedAt": "2027-01-01T23:51:36.729Z"
+      "verifiedAt": "2027-01-02T06:46:26.659Z"
     },
     {
       "id": "vip-ir",
@@ -592,7 +592,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T20:22:55.000Z",
       "reportedAt": "2026-12-30T20:22:55.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.038Z"
+      "verifiedAt": "2027-01-02T06:46:27.107Z"
     },
     {
       "id": "vip-tr",
@@ -623,7 +623,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T10:04:09.000Z",
       "reportedAt": "2026-12-29T10:04:09.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.139Z"
+      "verifiedAt": "2027-01-02T06:46:27.154Z"
     },
     {
       "id": "vip-br",
@@ -653,8 +653,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:37.159Z",
-      "verifiedAt": "2027-01-01T23:51:37.159Z"
+      "reportedAt": "2027-01-02T06:46:27.159Z",
+      "verifiedAt": "2027-01-02T06:46:27.159Z"
     },
     {
       "id": "vip-mx",
@@ -685,7 +685,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T02:43:00.000Z",
       "reportedAt": "2026-12-31T02:43:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.191Z"
+      "verifiedAt": "2027-01-02T06:46:27.192Z"
     },
     {
       "id": "vip-ar",
@@ -716,7 +716,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T14:18:54.000Z",
       "reportedAt": "2026-12-30T14:18:54.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.218Z"
+      "verifiedAt": "2027-01-02T06:46:27.195Z"
     },
     {
       "id": "vip-cl",
@@ -746,8 +746,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:37.249Z",
-      "verifiedAt": "2027-01-01T23:51:37.249Z"
+      "reportedAt": "2027-01-02T06:46:27.237Z",
+      "verifiedAt": "2027-01-02T06:46:27.237Z"
     },
     {
       "id": "vip-co",
@@ -777,8 +777,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:37.664Z",
-      "verifiedAt": "2027-01-01T23:51:37.664Z"
+      "reportedAt": "2027-01-02T06:46:27.708Z",
+      "verifiedAt": "2027-01-02T06:46:27.708Z"
     },
     {
       "id": "vip-za",
@@ -809,7 +809,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T10:02:16.000Z",
       "reportedAt": "2027-01-01T10:02:16.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.664Z"
+      "verifiedAt": "2027-01-02T06:46:27.711Z"
     },
     {
       "id": "vip-ng",
@@ -840,7 +840,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T17:07:09.000Z",
       "reportedAt": "2027-01-01T17:07:09.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.669Z"
+      "verifiedAt": "2027-01-02T06:46:27.714Z"
     },
     {
       "id": "vip-eg",
@@ -871,7 +871,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-31T18:24:00.000Z",
       "reportedAt": "2026-12-31T18:24:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.718Z"
+      "verifiedAt": "2027-01-02T06:46:27.756Z"
     },
     {
       "id": "vip-ke",
@@ -901,8 +901,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:37.751Z",
-      "verifiedAt": "2027-01-01T23:51:37.751Z"
+      "reportedAt": "2027-01-02T06:46:27.776Z",
+      "verifiedAt": "2027-01-02T06:46:27.776Z"
     },
     {
       "id": "vip-et",
@@ -933,7 +933,7 @@
       "confidence": "Medium",
       "confirmedAt": "2026-12-30T08:00:00.000Z",
       "reportedAt": "2026-12-30T08:00:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:37.763Z"
+      "verifiedAt": "2027-01-02T06:46:27.824Z"
     },
     {
       "id": "vip-rw",
@@ -950,21 +950,21 @@
       "cityCountry": "Kigali, Rwanda",
       "displayLocation": "Urugwiro Village, Kigali, Rwanda",
       "locationName": "Urugwiro Village, Kigali, Rwanda",
-      "locationPrecision": "seat_inferred",
-      "locationMode": "verified_in_capital",
+      "locationPrecision": "default",
+      "locationMode": "official_seat_baseline",
       "lat": -1.9441,
       "lon": 30.0619,
-      "lastSeenText": "No foreign travel reported; latest official activity logged on 28 December (base: Urugwiro Village).",
+      "lastSeenText": "Unable to determine current location.",
       "nextScheduledText": null,
-      "sourceType": "Official",
-      "sourceName": "rwandanationalarchives.gov.rw",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQVJfb2V3dUg3RzBNa0hqWVhzd1dFQVo1ZzNOZFVuN1VESEgwZllOY2plMDYtcWpNaGxMUERBT0NTSl9INlVwN1I5OGtDSkxrMzBJZGZGaE92T3lfbEdTblBldW9UWlAwRjBwM2NZNlItbGhjRFJ3VXQxQjRhdUFJVFM0RkhGYWVhTm1Qa0ZJRDBPeG5ISXNmNUJzcHJhS19JbURkVzNFM3JJSW9Cbmxmb2tLcy04N256Z09mb1N6SUNHbV9WZ0E?oc=5",
-      "headline": "Request a document copy: Rapport du Colloque International Alexis Kagame",
-      "evidenceSummary": "rwandanationalarchives.gov.rw release (28 Dec): Request a document copy: Rapport du Colloque International Alexis Kagame.",
+      "sourceType": "Default",
+      "sourceName": "paulkagame.com",
+      "sourceUrl": "https://www.paulkagame.com/",
+      "headline": null,
+      "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
-      "confirmedAt": "2026-12-28T13:58:50.000Z",
-      "reportedAt": "2026-12-28T13:58:50.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.163Z"
+      "confirmedAt": null,
+      "reportedAt": "2027-01-02T06:46:28.243Z",
+      "verifiedAt": "2027-01-02T06:46:28.243Z"
     },
     {
       "id": "vip-id",
@@ -986,7 +986,7 @@
       "lat": -6.1702,
       "lon": 106.824,
       "lastSeenText": "No foreign travel reported; latest news activity logged on 1 January (base: Merdeka Palace).",
-      "nextScheduledText": null,
+      "nextScheduledText": "Next: Reported schedule (2 January) — Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
       "sourceType": "News",
       "sourceName": "Jakarta Globe",
       "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZlpJZGIzUXAxQS05TkhsVWF2T29pTUtuVXpWWHdYZVdZSTZMN05Ub01oWktDNlRnM2ZuYmVxbDM0bTlWT1ZKdG51dndNVDVZSWhGeXliSkJUSC1DcGlzbEF6LXVCZk5BOFkyNlRvcGFIY2gweUNaTDBDM3RGNFc4X0hhOWFqdmdaTE1SNg?oc=5",
@@ -995,7 +995,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T14:00:00.000Z",
       "reportedAt": "2027-01-01T14:00:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.176Z"
+      "verifiedAt": "2027-01-02T06:46:28.266Z"
     },
     {
       "id": "vip-vn",
@@ -1025,8 +1025,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:38.191Z",
-      "verifiedAt": "2027-01-01T23:51:38.191Z"
+      "reportedAt": "2027-01-02T06:46:28.307Z",
+      "verifiedAt": "2027-01-02T06:46:28.307Z"
     },
     {
       "id": "vip-my",
@@ -1056,8 +1056,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:38.232Z",
-      "verifiedAt": "2027-01-01T23:51:38.232Z"
+      "reportedAt": "2027-01-02T06:46:28.318Z",
+      "verifiedAt": "2027-01-02T06:46:28.318Z"
     },
     {
       "id": "vip-sg",
@@ -1088,7 +1088,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-29T02:26:50.000Z",
       "reportedAt": "2026-12-29T02:26:50.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.237Z"
+      "verifiedAt": "2027-01-02T06:46:28.337Z"
     },
     {
       "id": "vip-ph",
@@ -1116,10 +1116,10 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFdIa1dkZndJcndRZ01xQ1F1dVJLT09uVFF4cXB1aC1rbVNicHl6WUFTQWI4c0daN3FrWUJGU3J0ajV4eERvMmVoMVF1dFE4aDMwckNOQThibHpxNnZWUGdrdEQxdUR0WkJUaDdpZkdIM2p5UnRrai1HcThQRndCSnB5T296ZDk1cFVDcjY1Njh6NnVnaDFrWWhRa09nSV9XWWZMMFlRbE1rVzg3YnRrdE1ORUpUUQ?oc=5",
       "headline": "News Releases - Message of President Ferdinand R. Marcos Jr on the commemoration of Rizal Day - Presidential Communications Office",
       "evidenceSummary": "Presidential Communications Office – PCO release (30 Dec): News Releases - Message of President Ferdinand R. Marcos Jr on the commemoration of Rizal Day - Presidential Communications Office.",
-      "confidence": "Medium",
+      "confidence": "Low",
       "confirmedAt": "2026-12-30T00:27:21.000Z",
       "reportedAt": "2026-12-30T00:27:21.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.274Z"
+      "verifiedAt": "2027-01-02T06:46:28.353Z"
     },
     {
       "id": "vip-th",
@@ -1150,7 +1150,7 @@
       "confidence": "Low",
       "confirmedAt": "2026-12-30T07:11:00.000Z",
       "reportedAt": "2026-12-30T07:11:00.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.518Z"
+      "verifiedAt": "2027-01-02T06:46:28.664Z"
     },
     {
       "id": "vip-pk",
@@ -1181,7 +1181,7 @@
       "confidence": "Medium",
       "confirmedAt": "2027-01-01T10:50:11.000Z",
       "reportedAt": "2027-01-01T10:50:11.000Z",
-      "verifiedAt": "2027-01-01T23:51:38.564Z"
+      "verifiedAt": "2027-01-02T06:46:28.686Z"
     },
     {
       "id": "vip-bd",
@@ -1211,8 +1211,8 @@
       "evidenceSummary": "No recent public confirmation",
       "confidence": "Low",
       "confirmedAt": null,
-      "reportedAt": "2027-01-01T23:51:38.599Z",
-      "verifiedAt": "2027-01-01T23:51:38.599Z"
+      "reportedAt": "2027-01-02T06:46:28.729Z",
+      "verifiedAt": "2027-01-02T06:46:28.729Z"
     }
   ]
 }
